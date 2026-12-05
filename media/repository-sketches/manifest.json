@@ -936,6 +936,655 @@
       }
     },
     {
+      "name": "PromptFusion",
+      "purpose": "Weight and layer agent prompts",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "PromptFusion",
+          "role": "name",
+          "sourceSize": 52,
+          "displaySizeAt108": 13.0,
+          "advanceWidth": 374.16,
+          "baseline": 357
+        },
+        {
+          "text": "Weight and layer",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 350.28,
+          "baseline": 463
+        },
+        {
+          "text": "agent prompts",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 292.98,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-promptfusion-light.svg",
+      "bytes": 56620,
+      "static": false,
+      "motion": {
+        "durationSeconds": 8.8,
+        "activeFraction": 0.31,
+        "gesture": "translateY(-43px)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "PromptFusion",
+      "purpose": "Weight and layer agent prompts",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "PromptFusion",
+          "role": "name",
+          "sourceSize": 52,
+          "displaySizeAt108": 13.0,
+          "advanceWidth": 374.16,
+          "baseline": 357
+        },
+        {
+          "text": "Weight and layer",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 350.28,
+          "baseline": 463
+        },
+        {
+          "text": "agent prompts",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 292.98,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-promptfusion-static-light.svg",
+      "bytes": 56247,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "name": "Planning with Teams",
+      "purpose": "Share team plans across agents",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Planning",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 268.62,
+          "baseline": 327
+        },
+        {
+          "text": "with Teams",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 335.78,
+          "baseline": 384
+        },
+        {
+          "text": "Share team plans",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 363.0,
+          "baseline": 463
+        },
+        {
+          "text": "across agents",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 283.68,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-planning-with-teams-light.svg",
+      "bytes": 51243,
+      "static": false,
+      "motion": {
+        "durationSeconds": 7.6,
+        "activeFraction": 0.36,
+        "gesture": "translate(55px, -7px) rotate(5deg)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "Planning with Teams",
+      "purpose": "Share team plans across agents",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Planning",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 268.62,
+          "baseline": 327
+        },
+        {
+          "text": "with Teams",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 335.78,
+          "baseline": 384
+        },
+        {
+          "text": "Share team plans",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 363.0,
+          "baseline": 463
+        },
+        {
+          "text": "across agents",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 283.68,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-planning-with-teams-static-light.svg",
+      "bytes": 50853,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "name": "Codebase Knowledge Builder",
+      "purpose": "Build source-cited codebase guides",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Codebase",
+          "role": "name",
+          "sourceSize": 46,
+          "displaySizeAt108": 11.5,
+          "advanceWidth": 220.66,
+          "baseline": 311
+        },
+        {
+          "text": "Knowledge",
+          "role": "name",
+          "sourceSize": 46,
+          "displaySizeAt108": 11.5,
+          "advanceWidth": 248.24,
+          "baseline": 347
+        },
+        {
+          "text": "Builder",
+          "role": "name",
+          "sourceSize": 46,
+          "displaySizeAt108": 11.5,
+          "advanceWidth": 193.07,
+          "baseline": 383
+        },
+        {
+          "text": "Build source-cited",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 358.2,
+          "baseline": 463
+        },
+        {
+          "text": "codebase guides",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 315.3,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-codebase-knowledge-builder-light.svg",
+      "bytes": 52572,
+      "static": false,
+      "motion": {
+        "durationSeconds": 8.0,
+        "activeFraction": 0.27,
+        "gesture": "translate(25px, -21px)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "Codebase Knowledge Builder",
+      "purpose": "Build source-cited codebase guides",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Codebase",
+          "role": "name",
+          "sourceSize": 46,
+          "displaySizeAt108": 11.5,
+          "advanceWidth": 220.66,
+          "baseline": 311
+        },
+        {
+          "text": "Knowledge",
+          "role": "name",
+          "sourceSize": 46,
+          "displaySizeAt108": 11.5,
+          "advanceWidth": 248.24,
+          "baseline": 347
+        },
+        {
+          "text": "Builder",
+          "role": "name",
+          "sourceSize": 46,
+          "displaySizeAt108": 11.5,
+          "advanceWidth": 193.07,
+          "baseline": 383
+        },
+        {
+          "text": "Build source-cited",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 358.2,
+          "baseline": 463
+        },
+        {
+          "text": "codebase guides",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 315.3,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-codebase-knowledge-builder-static-light.svg",
+      "bytes": 52194,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "name": "ResearchClaw Skill",
+      "purpose": "Run upstream AutoResearchClaw",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "ResearchClaw",
+          "role": "name",
+          "sourceSize": 52,
+          "displaySizeAt108": 13.0,
+          "advanceWidth": 374.16,
+          "baseline": 327
+        },
+        {
+          "text": "Skill",
+          "role": "name",
+          "sourceSize": 52,
+          "displaySizeAt108": 13.0,
+          "advanceWidth": 155.9,
+          "baseline": 384
+        },
+        {
+          "text": "Run upstream",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 284.16,
+          "baseline": 463
+        },
+        {
+          "text": "AutoResearchClaw",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 381.78,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-researchclaw-skill-light.svg",
+      "bytes": 63235,
+      "static": false,
+      "motion": {
+        "durationSeconds": 8.4,
+        "activeFraction": 0.36,
+        "gesture": "translateX(38px)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "ResearchClaw Skill",
+      "purpose": "Run upstream AutoResearchClaw",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "ResearchClaw",
+          "role": "name",
+          "sourceSize": 52,
+          "displaySizeAt108": 13.0,
+          "advanceWidth": 374.16,
+          "baseline": 327
+        },
+        {
+          "text": "Skill",
+          "role": "name",
+          "sourceSize": 52,
+          "displaySizeAt108": 13.0,
+          "advanceWidth": 155.9,
+          "baseline": 384
+        },
+        {
+          "text": "Run upstream",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 284.16,
+          "baseline": 463
+        },
+        {
+          "text": "AutoResearchClaw",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 381.78,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-researchclaw-skill-static-light.svg",
+      "bytes": 62864,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "name": "BarbersBuddies",
+      "purpose": "Book barbershop appointments",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Barbers",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 235.05,
+          "baseline": 327
+        },
+        {
+          "text": "Buddies",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 235.05,
+          "baseline": 384
+        },
+        {
+          "text": "Book barbershop",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 346.98,
+          "baseline": 463
+        },
+        {
+          "text": "appointments",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 274.14,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-barbersbuddies-light.svg",
+      "bytes": 50625,
+      "static": false,
+      "motion": {
+        "durationSeconds": 8.8,
+        "activeFraction": 0.3,
+        "gesture": "translate(45px, 41px)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "BarbersBuddies",
+      "purpose": "Book barbershop appointments",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Barbers",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 235.05,
+          "baseline": 327
+        },
+        {
+          "text": "Buddies",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 235.05,
+          "baseline": 384
+        },
+        {
+          "text": "Book barbershop",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 346.98,
+          "baseline": 463
+        },
+        {
+          "text": "appointments",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 274.14,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-barbersbuddies-static-light.svg",
+      "bytes": 50248,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "name": "MDDesign",
+      "purpose": "Hand off designs between agents",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "MDDesign",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 268.62,
+          "baseline": 357
+        },
+        {
+          "text": "Hand off designs",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 344.34,
+          "baseline": 463
+        },
+        {
+          "text": "between agents",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 314.94,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-mddesign-light.svg",
+      "bytes": 45210,
+      "static": false,
+      "motion": {
+        "durationSeconds": 7.6,
+        "activeFraction": 0.42,
+        "gesture": "translate(-22px, -17px) rotate(-5deg)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "MDDesign",
+      "purpose": "Hand off designs between agents",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "MDDesign",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 268.62,
+          "baseline": 357
+        },
+        {
+          "text": "Hand off designs",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 344.34,
+          "baseline": 463
+        },
+        {
+          "text": "between agents",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 314.94,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-mddesign-static-light.svg",
+      "bytes": 44817,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "name": "Named Council",
+      "purpose": "Independent review and recheck",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Named",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 167.89,
+          "baseline": 327
+        },
+        {
+          "text": "Council",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 235.05,
+          "baseline": 384
+        },
+        {
+          "text": "Independent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 256.44,
+          "baseline": 463
+        },
+        {
+          "text": "review and recheck",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 385.8,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-named-council-light.svg",
+      "bytes": 47012,
+      "static": false,
+      "motion": {
+        "durationSeconds": 8.0,
+        "activeFraction": 0.16,
+        "gesture": "rotate(-16deg)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "Named Council",
+      "purpose": "Independent review and recheck",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Named",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 167.89,
+          "baseline": 327
+        },
+        {
+          "text": "Council",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 235.05,
+          "baseline": 384
+        },
+        {
+          "text": "Independent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 256.44,
+          "baseline": 463
+        },
+        {
+          "text": "review and recheck",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 385.8,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-named-council-static-light.svg",
+      "bytes": 46642,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
       "name": "Plandeck",
       "purpose": "Find the next ready task",
       "width": 432,
@@ -1863,6 +2512,655 @@
       ],
       "filename": "tile-haircut-static-dark.svg",
       "bytes": 51619,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "name": "PromptFusion",
+      "purpose": "Weight and layer agent prompts",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "PromptFusion",
+          "role": "name",
+          "sourceSize": 52,
+          "displaySizeAt108": 13.0,
+          "advanceWidth": 374.16,
+          "baseline": 357
+        },
+        {
+          "text": "Weight and layer",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 350.28,
+          "baseline": 463
+        },
+        {
+          "text": "agent prompts",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 292.98,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-promptfusion-dark.svg",
+      "bytes": 56620,
+      "static": false,
+      "motion": {
+        "durationSeconds": 8.8,
+        "activeFraction": 0.31,
+        "gesture": "translateY(-43px)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "PromptFusion",
+      "purpose": "Weight and layer agent prompts",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "PromptFusion",
+          "role": "name",
+          "sourceSize": 52,
+          "displaySizeAt108": 13.0,
+          "advanceWidth": 374.16,
+          "baseline": 357
+        },
+        {
+          "text": "Weight and layer",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 350.28,
+          "baseline": 463
+        },
+        {
+          "text": "agent prompts",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 292.98,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-promptfusion-static-dark.svg",
+      "bytes": 56247,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "name": "Planning with Teams",
+      "purpose": "Share team plans across agents",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Planning",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 268.62,
+          "baseline": 327
+        },
+        {
+          "text": "with Teams",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 335.78,
+          "baseline": 384
+        },
+        {
+          "text": "Share team plans",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 363.0,
+          "baseline": 463
+        },
+        {
+          "text": "across agents",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 283.68,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-planning-with-teams-dark.svg",
+      "bytes": 51243,
+      "static": false,
+      "motion": {
+        "durationSeconds": 7.6,
+        "activeFraction": 0.36,
+        "gesture": "translate(55px, -7px) rotate(5deg)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "Planning with Teams",
+      "purpose": "Share team plans across agents",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Planning",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 268.62,
+          "baseline": 327
+        },
+        {
+          "text": "with Teams",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 335.78,
+          "baseline": 384
+        },
+        {
+          "text": "Share team plans",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 363.0,
+          "baseline": 463
+        },
+        {
+          "text": "across agents",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 283.68,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-planning-with-teams-static-dark.svg",
+      "bytes": 50853,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "name": "Codebase Knowledge Builder",
+      "purpose": "Build source-cited codebase guides",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Codebase",
+          "role": "name",
+          "sourceSize": 46,
+          "displaySizeAt108": 11.5,
+          "advanceWidth": 220.66,
+          "baseline": 311
+        },
+        {
+          "text": "Knowledge",
+          "role": "name",
+          "sourceSize": 46,
+          "displaySizeAt108": 11.5,
+          "advanceWidth": 248.24,
+          "baseline": 347
+        },
+        {
+          "text": "Builder",
+          "role": "name",
+          "sourceSize": 46,
+          "displaySizeAt108": 11.5,
+          "advanceWidth": 193.07,
+          "baseline": 383
+        },
+        {
+          "text": "Build source-cited",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 358.2,
+          "baseline": 463
+        },
+        {
+          "text": "codebase guides",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 315.3,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-codebase-knowledge-builder-dark.svg",
+      "bytes": 52572,
+      "static": false,
+      "motion": {
+        "durationSeconds": 8.0,
+        "activeFraction": 0.27,
+        "gesture": "translate(25px, -21px)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "Codebase Knowledge Builder",
+      "purpose": "Build source-cited codebase guides",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Codebase",
+          "role": "name",
+          "sourceSize": 46,
+          "displaySizeAt108": 11.5,
+          "advanceWidth": 220.66,
+          "baseline": 311
+        },
+        {
+          "text": "Knowledge",
+          "role": "name",
+          "sourceSize": 46,
+          "displaySizeAt108": 11.5,
+          "advanceWidth": 248.24,
+          "baseline": 347
+        },
+        {
+          "text": "Builder",
+          "role": "name",
+          "sourceSize": 46,
+          "displaySizeAt108": 11.5,
+          "advanceWidth": 193.07,
+          "baseline": 383
+        },
+        {
+          "text": "Build source-cited",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 358.2,
+          "baseline": 463
+        },
+        {
+          "text": "codebase guides",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 315.3,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-codebase-knowledge-builder-static-dark.svg",
+      "bytes": 52194,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "name": "ResearchClaw Skill",
+      "purpose": "Run upstream AutoResearchClaw",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "ResearchClaw",
+          "role": "name",
+          "sourceSize": 52,
+          "displaySizeAt108": 13.0,
+          "advanceWidth": 374.16,
+          "baseline": 327
+        },
+        {
+          "text": "Skill",
+          "role": "name",
+          "sourceSize": 52,
+          "displaySizeAt108": 13.0,
+          "advanceWidth": 155.9,
+          "baseline": 384
+        },
+        {
+          "text": "Run upstream",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 284.16,
+          "baseline": 463
+        },
+        {
+          "text": "AutoResearchClaw",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 381.78,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-researchclaw-skill-dark.svg",
+      "bytes": 63235,
+      "static": false,
+      "motion": {
+        "durationSeconds": 8.4,
+        "activeFraction": 0.36,
+        "gesture": "translateX(38px)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "ResearchClaw Skill",
+      "purpose": "Run upstream AutoResearchClaw",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "ResearchClaw",
+          "role": "name",
+          "sourceSize": 52,
+          "displaySizeAt108": 13.0,
+          "advanceWidth": 374.16,
+          "baseline": 327
+        },
+        {
+          "text": "Skill",
+          "role": "name",
+          "sourceSize": 52,
+          "displaySizeAt108": 13.0,
+          "advanceWidth": 155.9,
+          "baseline": 384
+        },
+        {
+          "text": "Run upstream",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 284.16,
+          "baseline": 463
+        },
+        {
+          "text": "AutoResearchClaw",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 381.78,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-researchclaw-skill-static-dark.svg",
+      "bytes": 62864,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "name": "BarbersBuddies",
+      "purpose": "Book barbershop appointments",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Barbers",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 235.05,
+          "baseline": 327
+        },
+        {
+          "text": "Buddies",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 235.05,
+          "baseline": 384
+        },
+        {
+          "text": "Book barbershop",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 346.98,
+          "baseline": 463
+        },
+        {
+          "text": "appointments",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 274.14,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-barbersbuddies-dark.svg",
+      "bytes": 50625,
+      "static": false,
+      "motion": {
+        "durationSeconds": 8.8,
+        "activeFraction": 0.3,
+        "gesture": "translate(45px, 41px)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "BarbersBuddies",
+      "purpose": "Book barbershop appointments",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Barbers",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 235.05,
+          "baseline": 327
+        },
+        {
+          "text": "Buddies",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 235.05,
+          "baseline": 384
+        },
+        {
+          "text": "Book barbershop",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 346.98,
+          "baseline": 463
+        },
+        {
+          "text": "appointments",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 274.14,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-barbersbuddies-static-dark.svg",
+      "bytes": 50248,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "name": "MDDesign",
+      "purpose": "Hand off designs between agents",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "MDDesign",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 268.62,
+          "baseline": 357
+        },
+        {
+          "text": "Hand off designs",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 344.34,
+          "baseline": 463
+        },
+        {
+          "text": "between agents",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 314.94,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-mddesign-dark.svg",
+      "bytes": 45210,
+      "static": false,
+      "motion": {
+        "durationSeconds": 7.6,
+        "activeFraction": 0.42,
+        "gesture": "translate(-22px, -17px) rotate(-5deg)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "MDDesign",
+      "purpose": "Hand off designs between agents",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "MDDesign",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 268.62,
+          "baseline": 357
+        },
+        {
+          "text": "Hand off designs",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 344.34,
+          "baseline": 463
+        },
+        {
+          "text": "between agents",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 314.94,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-mddesign-static-dark.svg",
+      "bytes": 44817,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "name": "Named Council",
+      "purpose": "Independent review and recheck",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Named",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 167.89,
+          "baseline": 327
+        },
+        {
+          "text": "Council",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 235.05,
+          "baseline": 384
+        },
+        {
+          "text": "Independent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 256.44,
+          "baseline": 463
+        },
+        {
+          "text": "review and recheck",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 385.8,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-named-council-dark.svg",
+      "bytes": 47012,
+      "static": false,
+      "motion": {
+        "durationSeconds": 8.0,
+        "activeFraction": 0.16,
+        "gesture": "rotate(-16deg)",
+        "groupCount": 1
+      }
+    },
+    {
+      "name": "Named Council",
+      "purpose": "Independent review and recheck",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "Named",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 167.89,
+          "baseline": 327
+        },
+        {
+          "text": "Council",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySizeAt108": 14.0,
+          "advanceWidth": 235.05,
+          "baseline": 384
+        },
+        {
+          "text": "Independent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 256.44,
+          "baseline": 463
+        },
+        {
+          "text": "review and recheck",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySizeAt108": 15.0,
+          "advanceWidth": 385.8,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-named-council-static-dark.svg",
+      "bytes": 46642,
       "static": true,
       "motion": {
         "groupCount": 0

@@ -35,7 +35,25 @@ ITEMS = [
  ('openmark','OpenMark',['OpenMark'],'Connect bookmarks into a graph',['Connect','bookmarks into','a graph'],'linked','rotate(3deg)'),
  ('langsmith-fetch','LangSmith Fetch',['LangSmith','Fetch'],'Read traces. Debug agent runs.',['Read traces.','Debug agent runs.'],'receipt','translate(0px, 7px)'),
  ('haircut','haircut',['haircut'],'Trim agent context with undo',['Trim agent','context with undo'],'scissors','rotate(-8deg)'),
+ ('promptfusion','PromptFusion',['PromptFusion'],'Weight and layer agent prompts',['Weight and layer','agent prompts'],'mixer','translateY(-43px)'),
+ ('planning-with-teams','Planning with Teams',['Planning','with Teams'],'Share team plans across agents',['Share team plans','across agents'],'relay','translate(55px, -7px) rotate(5deg)'),
+ ('codebase-knowledge-builder','Codebase Knowledge Builder',['Codebase','Knowledge','Builder'],'Build source-cited codebase guides',['Build source-cited','codebase guides'],'file-index','translate(25px, -21px)'),
+ ('researchclaw-skill','ResearchClaw Skill',['ResearchClaw','Skill'],'Run upstream AutoResearchClaw',['Run upstream','AutoResearchClaw'],'research-notebook','translateX(38px)'),
+ ('barbersbuddies','BarbersBuddies',['Barbers','Buddies'],'Book barbershop appointments',['Book barbershop','appointments'],'booking-calendar','translate(45px, 41px)'),
+ ('mddesign','MDDesign',['MDDesign'],'Hand off designs between agents',['Hand off designs','between agents'],'tracing-sheet','translate(-22px, -17px) rotate(-5deg)'),
+ ('named-council','Named Council',['Named','Council'],'Independent review and recheck',['Independent','review and recheck'],'review-slips','rotate(-16deg)'),
 ]
+
+# Start, arrival, release and return points of each physical gesture.
+GESTURE_TIMING = {
+    'mixer': (57,69,76,88),
+    'relay': (58,72,78,94),
+    'file-index': (64,72,82,91),
+    'research-notebook': (52,62,78,88),
+    'booking-calendar': (62,73,81,92),
+    'tracing-sheet': (54,69,83,96),
+    'review-slips': (69,73,76,85),
+}
 
 def num(v): return str(round(v,2)).rstrip('0').rstrip('.') if round(v,2)%1 else str(int(round(v)))
 def seed(s): return int.from_bytes(hashlib.sha256(s.encode()).digest()[:8],'big')
@@ -50,11 +68,11 @@ class Pencil:
             a,b,d,e=[v+self.r.uniform(-1.25,1.25) for v in (x1,y1,x2,y2)]
             cx=(a+d)/2+self.r.uniform(-1.8,1.8); cy=(b+e)/2+self.r.uniform(-1.8,1.8)
             self.parts.append(f'<path d="M{num(a)} {num(b)}Q{num(cx)} {num(cy)} {num(d)} {num(e)}" fill="none" stroke="{color}" stroke-width="{num(width*(.8 if j else 1))}" opacity="{num(opacity*(.55 if j else 1))}" stroke-linecap="round"/>')
-    def poly(self,pts,fill=None,hatch=False,color=None,width=4):
+    def poly(self,pts,fill=None,hatch=False,color=None,width=4,fill_opacity='.34'):
         color=color or self.c['pencil']; self.n+=1
         points=' '.join(f'{num(x)},{num(y)}' for x,y in pts)
         if fill:
-            self.parts.append(f'<polygon points="{points}" fill="{fill}" opacity=".34"/>')
+            self.parts.append(f'<polygon points="{points}" fill="{fill}" opacity="{fill_opacity}"/>')
         if hatch:
             cid=f'h{self.n}'
             self.defs.append(f'<clipPath id="{cid}"><polygon points="{points}"/></clipPath>')
@@ -154,6 +172,163 @@ def draw(p,kind):
         p.poly([(106,197),(209,124),(220,139),(140,221)],fill=c['moss'],hatch=True);p.circle(116,217,29,color=c['orange']);p.circle(116,217,17,color=c['orange'],width=3)
         p.move((211,135));p.poly([(131,87),(215,128),(205,144),(119,113)],fill=c['moss'],hatch=True);p.circle(107,94,29,color=c['orange']);p.circle(107,94,17,color=c['orange'],width=3);p.endmove();p.circle(211,135,8,fill=c['ink'])
         p.rect(267,194,77,44,fill=c['wash'],hatch=True);p.line(280,208,330,208,c['soft'],3);p.line(281,222,318,222,c['soft'],3)
+    elif kind=='mixer':
+        # A small mixing console with three separate prompt layers.
+        p.poly([(104,70),(305,59),(331,82),(325,225),(112,242),(89,218)],
+               fill=c['moss'],hatch=True)
+        p.poly([(109,79),(312,67),(315,217),(109,227)],
+               fill=c['stock'],fill_opacity='.87')
+        for x,y in [(150,111),(211,108),(273,105)]:
+            p.circle(x,y-15,11,fill=c['wash'],width=3)
+            p.line(x,y+14,x,y+88,c['ink'],7)
+            for step in (24,41,58,75):
+                p.line(x-25,y+step,x-17,y+step,c['soft'],3)
+        p.rect(132,142,36,16,fill=c['wash'],fill_opacity='.85',width=3)
+        p.rect(255,157,36,16,fill=c['wash'],fill_opacity='.85',width=3)
+        p.move((211,178))
+        p.rect(191,169,40,19,fill=c['orange'],hatch=True,fill_opacity='.92')
+        p.line(200,179,223,179,c['stock'],4)
+        p.endmove()
+        p.line(125,215,298,205,c['soft'],3)
+    elif kind=='relay':
+        # Shared plan underneath, with a loose task slip passing between two hands.
+        p.poly([(129,56),(304,58),(297,226),(124,220)],fill=c['moss'],hatch=True)
+        p.poly([(142,68),(291,71),(286,210),(138,205)],fill=c['stock'],fill_opacity='.87')
+        p.line(209,78,206,194,c['soft'],3)
+        p.rows(155,91,36,3,15)
+        p.rows(226,94,50,3,15)
+        p.line(156,183,192,183,c['soft'],3)
+        p.line(221,184,273,185,c['soft'],3)
+        p.poly([(79,151),(112,135),(132,136),(149,146),(166,150),(169,159),(158,168),
+                (137,162),(122,176),(99,188)],fill=c['stock'],fill_opacity='.94')
+        p.poly([(62,153),(89,144),(107,185),(78,200)],fill=c['moss'],hatch=True)
+        p.poly([(351,142),(319,132),(301,133),(283,143),(265,148),(263,157),(274,166),
+                (296,159),(311,174),(337,180)],fill=c['stock'],fill_opacity='.94')
+        p.poly([(369,143),(341,137),(324,177),(351,191)],fill=c['moss'],hatch=True)
+        p.move((179,144))
+        p.poly([(145,122),(212,120),(216,158),(150,165)],
+               fill=c['stock'],color=c['orange'],width=5,fill_opacity='1')
+        p.rect(158,133,10,10,color=c['orange'],width=3)
+        p.line(175,137,202,135,c['pencil'],3)
+        p.line(159,151,195,148,c['soft'],3)
+        p.endmove()
+    elif kind=='file-index':
+        # File cards in an open index box. The pull tab exposes one citation.
+        p.poly([(108,156),(294,154),(320,135),(338,144),(329,218),(297,239),(114,235)],
+               fill=c['moss'],hatch=True,fill_opacity='.65')
+        p.poly([(293,156),(322,134),(338,144),(329,218),(297,239)],
+               fill=c['moss'],hatch=True)
+        p.poly([(128,155),(127,97),(207,95),(208,79),(263,79),(271,153)],
+               fill=c['wash'],hatch=True,fill_opacity='.8')
+        p.poly([(148,161),(145,110),(170,109),(169,96),(222,94),(229,105),(283,105),(285,162)],
+               fill=c['stock'],fill_opacity='.95')
+        p.move((257,110))
+        p.poly([(185,160),(182,117),(223,116),(224,104),(271,103),(276,114),(302,113),(307,158)],
+               fill=c['stock'],color=c['orange'],fill_opacity='1')
+        p.line(233,109,263,108,c['orange'],4)
+        p.line(203,129,285,126,c['soft'],3)
+        p.line(211,143,267,141,c['soft'],3)
+        p.endmove()
+        p.poly([(107,158),(293,158),(297,239),(114,235)],
+               fill=c['stock'],fill_opacity='1')
+        p.rect(170,179,72,32,fill=c['wash'],width=3)
+        p.line(187,188,183,202,c['green'],3)
+        p.line(197,188,193,202,c['green'],3)
+        p.line(181,192,201,192,c['green'],3)
+        p.line(180,198,200,198,c['green'],3)
+        p.line(210,195,229,195,c['soft'],3)
+    elif kind=='research-notebook':
+        # A lab notebook, with a paper clip indexing successive research stages.
+        p.poly([(88,64),(316,58),(332,73),(331,219),(99,238),(86,224)],
+               fill=c['moss'],hatch=True)
+        p.poly([(103,77),(315,69),(316,214),(104,226)],fill=c['stock'],fill_opacity='.96')
+        for y in (95,123,151,179,207):
+            p.circle(112,y,6,fill=c['ink'],width=2)
+            p.line(94,y-2,111,y,c['ink'],4)
+        p.line(136,101,297,95,c['soft'],3)
+        for x in (167,205,243,281):
+            p.line(x,96,x,105,c['soft'],3)
+        p.rows(136,122,56,4,16)
+        p.line(210,180,210,124,c['soft'],3)
+        p.line(210,180,287,180,c['soft'],3)
+        p.line(219,167,238,151,c['green'],4)
+        p.line(238,151,254,158,c['green'],4)
+        p.line(254,158,279,130,c['green'],4)
+        p.line(135,207,288,198,c['soft'],3)
+        p.move((205,86))
+        p.poly([(194,67),(214,66),(214,99),(204,107),(194,100)],
+               fill=c['orange'],color=c['orange'],width=4,fill_opacity='.95')
+        p.line(200,77,207,77,c['stock'],3)
+        p.endmove()
+    elif kind=='booking-calendar':
+        # Countertop appointment book with a movable marker on the booking grid.
+        p.poly([(103,67),(298,67),(328,217),(120,236)],fill=c['moss'],hatch=True)
+        p.poly([(118,75),(310,72),(324,218),(131,223)],
+               fill=c['stock'],fill_opacity='.96')
+        for x in (153,209,272):
+            p.line(x,77,x,63,c['moss'],9)
+            p.circle(x,60,8,color=c['pencil'],width=3)
+        p.line(130,103,309,99,c['pencil'],4)
+        for x in (181,226,271):
+            p.line(x,105,x+4,200,c['soft'],3)
+        for y in (118,158,199):
+            p.line(139,y,304,y,c['soft'],3)
+        p.line(150,144,169,144,c['green'],4)
+        p.line(282,185,305,185,c['green'],4)
+        p.move((204,138))
+        p.circle(205,137,13,color=c['orange'],width=5)
+        p.line(199,137,204,142,c['orange'],4)
+        p.line(204,142,213,131,c['orange'],4)
+        p.endmove()
+        p.line(145,215,214,213,c['soft'],3)
+    elif kind=='tracing-sheet':
+        # An annotated tracing overlay aligns with the registration marks on a design plate.
+        p.poly([(112,75),(301,68),(320,217),(132,237)],fill=c['moss'],hatch=True)
+        p.poly([(123,84),(291,77),(308,211),(140,228)],
+               fill=c['stock'],fill_opacity='.98')
+        p.rect(149,100,121,99,color=c['soft'],width=3)
+        p.rect(161,112,96,17,fill=c['wash'],width=3)
+        p.rect(161,141,37,44,fill=c['wash'],width=3)
+        p.rows(208,149,40,3,12)
+        p.line(144,100,155,100,c['orange'],3)
+        p.line(149,95,149,105,c['orange'],3)
+        p.line(264,199,276,199,c['orange'],3)
+        p.line(270,193,270,205,c['orange'],3)
+        p.move((232,157))
+        p.poly([(167,108),(287,107),(299,217),(176,230)],
+               fill=c['wash'],color=c['pencil'],width=3,fill_opacity='.5')
+        p.line(174,107,175,118,c['orange'],3)
+        p.line(170,112,181,111,c['orange'],3)
+        p.line(286,216,287,227,c['orange'],3)
+        p.line(281,222,292,221,c['orange'],3)
+        p.line(192,139,220,137,c['orange'],4)
+        p.line(219,137,224,166,c['orange'],4)
+        p.line(224,166,260,163,c['orange'],4)
+        p.endmove()
+    elif kind=='review-slips':
+        # Separate signed checks on three slips and a pencil returning to the final one.
+        p.poly([(106,75),(192,59),(215,176),(125,192)],
+               fill=c['moss'],hatch=True)
+        p.poly([(220,56),(305,74),(281,188),(197,168)],
+               fill=c['wash'],fill_opacity='.92')
+        p.line(125,95,181,86,c['soft'],4)
+        p.line(235,84,290,95,c['soft'],4)
+        p.line(130,127,140,135,c['green'],5)
+        p.line(140,135,156,111,c['green'],5)
+        p.line(250,122,258,133,c['green'],5)
+        p.line(258,133,278,112,c['green'],5)
+        p.poly([(164,123),(252,118),(260,233),(170,238)],
+               fill=c['stock'],fill_opacity='1')
+        p.line(180,146,238,142,c['soft'],4)
+        p.circle(213,190,23,color=c['orange'],width=4)
+        p.line(199,190,210,200,c['green'],5)
+        p.line(210,200,226,180,c['green'],5)
+        p.move((301,159))
+        p.poly([(240,185),(255,167),(318,136),(326,152),(263,183)],
+               fill=c['orange'],hatch=True,fill_opacity='.88')
+        p.line(240,185,250,181,c['ink'],5)
+        p.line(257,170,317,141,c['stock'],3)
+        p.endmove()
 
 class Glyphs:
     def __init__(self):self.defs={};self.metrics=[]
@@ -176,6 +351,12 @@ class Glyphs:
         self.metrics.append(dict(text=txt,role=role,sourceSize=size,displaySizeAt108=size/4,advanceWidth=round(width,2),baseline=baseline))
         return f'<g class="static-text {role}" data-text="{esc(txt)}" data-size="{size}" aria-label="{esc(txt)}" fill="{color}" transform="translate({num(x)} {baseline}) scale({scale:.6f} {-scale:.6f})">'+''.join(uses)+'</g>'
 
+def write_svg(filename, content):
+    path = ROOT / filename
+    # Keep an unchanged checkout intact even when Git uses CRLF on disk.
+    if not path.exists() or path.read_text(encoding='utf-8') != content:
+        path.write_text(content, encoding='utf-8', newline='\n')
+
 def create(item,theme,index):
     ident,name,names,purpose,lines,kind,motion=item;c=THEMES[theme];p=Pencil(ident,c);g=Glyphs()
     if ' '.join(lines)!=purpose:raise ValueError('Purpose altered')
@@ -191,22 +372,31 @@ def create(item,theme,index):
     tape=[(19,281),(54,278),(64,282),(366,280),(412,286),(408,305),(413,328),(409,352),(412,379),(405,398),(53,397),(21,401),(24,376),(19,350),(22,322)]
     points=' '.join(f'{x},{y}' for x,y in tape)
     labels=f'<polygon points="{points}" fill="{c["tape"]}"/>'
-    bases=[357] if len(names)==1 else [327,384]
-    for txt,y in zip(names,bases):labels+=g.line('mono',txt,56,y,c['tapeInk'],'name')
+    if len(names)==3:
+        bases=[311,347,383]
+        name_size=46
+    else:
+        bases=[357] if len(names)==1 else [327,384]
+        name_size=52 if max(map(len,names))>=12 else 56
+    for txt,y in zip(names,bases):labels+=g.line('mono',txt,name_size,y,c['tapeInk'],'name')
     bases=[463,531] if len(lines)==2 else [455,514,573]
     for txt,y in zip(lines,bases):labels+=g.line('hand',txt,60,y,c['ink'],'purpose')
     duration=7.6+(index%4)*.4;delay=-(index*.67)%duration
     # Long still intervals, one small gesture per cycle, staggered by tool.
-    css=f'.moving{{transform-box:view-box;animation:gesture {duration:.1f}s cubic-bezier(.2,.8,.2,1) {-delay:.2f}s infinite}}@keyframes gesture{{0%,65%,84%,100%{{transform:none}}74%{{transform:{motion}}}}}@media(prefers-reduced-motion:reduce){{*{{animation:none!important;transition:none!important}}}}'
+    start,arrival,release,end=GESTURE_TIMING.get(kind,(65,74,74,84))
+    rest=f'0%,{start}%,{end}%,100%'
+    engaged=f'{arrival}%' if arrival==release else f'{arrival}%,{release}%'
+    css=f'.moving{{transform-box:view-box;animation:gesture {duration:.1f}s cubic-bezier(.2,.8,.2,1) {-delay:.2f}s infinite}}@keyframes gesture{{{rest}{{transform:none}}{engaged}{{transform:{motion}}}}}@media(prefers-reduced-motion:reduce){{*{{animation:none!important;transition:none!important}}}}'
+    active_fraction=(end-start)/100
     desc=purpose+' Original pencil illustration. Text remains still; one small object part moves slowly. Motion is disabled when reduced motion is preferred.'
     result=f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="title desc"><title id="title">{esc(name)}</title><desc id="desc">{esc(desc)}</desc><metadata>Original art, inspired by sketchy and sketch-board. Caveat and Courier Prime outlines under SIL OFL1.1; bundled notices in fonts/.</metadata><style>{css}</style><defs>'+''.join(p.defs)+''.join(g.defs.values())+'</defs>'+f'<rect width="{W}" height="{H}" fill="{c["paper"]}"/>'+''.join(fibers)+''.join(p.parts)+labels+'</svg>\n'
-    filename=f'tile-{ident}-{theme}.svg';(ROOT/filename).write_text(result,encoding='utf-8',newline='\n')
+    filename=f'tile-{ident}-{theme}.svg';write_svg(filename,result)
     static=re.sub(r'<style>.*?</style>','',result)
     static=re.sub(r'<g class="moving" style="[^"]*">','<g class="mechanism">',static)
     static=static.replace(esc(desc),esc(purpose+' Original pencil illustration. Reduced-motion variant: all text and artwork remain still.'))
-    staticname=f'tile-{ident}-static-{theme}.svg';(ROOT/staticname).write_text(static,encoding='utf-8',newline='\n')
+    staticname=f'tile-{ident}-static-{theme}.svg';write_svg(staticname,static)
     common=dict(name=name,purpose=purpose,width=W,height=H,text=g.metrics)
-    return [dict(**common,filename=filename,bytes=len(result.encode()),static=False,motion=dict(durationSeconds=duration,activeFraction=.19,gesture=motion,groupCount=1)),dict(**common,filename=staticname,bytes=len(static.encode()),static=True,motion=dict(groupCount=0))]
+    return [dict(**common,filename=filename,bytes=len(result.encode()),static=False,motion=dict(durationSeconds=duration,activeFraction=active_fraction,gesture=motion,groupCount=1)),dict(**common,filename=staticname,bytes=len(static.encode()),static=True,motion=dict(groupCount=0))]
 
 manifest=[]
 for theme in THEMES:
