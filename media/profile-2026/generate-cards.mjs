@@ -99,6 +99,21 @@ function stateassure(c) {
   return s;
 }
 
+function mdAudio(c) {
+  let s=sheet(80,144,210,164,c);
+  s+=line('M109 170L104 194M122 170L117 194M103 178H126M100 186H123',c.accent,3);
+  s+=line('M140 183H249',c.accent,4);
+  s+=line('M104 215H259M104 234H233M104 253H247M104 272H209',c.line,4);
+  s+=line('M319 226H421M409 214L421 226L409 238',c.accent,3);
+  s+=`<rect x="457" y="167" width="285" height="130" rx="10" fill="${c.shadow}" opacity=".07"/><rect x="452" y="161" width="285" height="130" rx="10" fill="${c.paper}" stroke="${c.rule}" stroke-width="2"/><circle cx="495" cy="226" r="20" fill="${c.soft}"/><path d="M491 216L505 226L491 236Z" fill="${c.accent}"/>`;
+  const bars=[9,20,34,22,12,24,39,30,18,24,13,7];
+  for(const [i,height] of bars.entries()){
+    const x=539+i*15;
+    s+=line(`M${x} ${226-height}V${226+height}`,c.accent,4);
+  }
+  return s;
+}
+
 const projects=[
   {id:'pwf',name:'Planning with Files',purpose:'A persistent working record for coding agents.',type:'Markdown · Agent skill',draw:pwf},
   {id:'zero-to',name:'zero-to',purpose:'Learning roadmaps you can walk through.',type:'TypeScript · Learning roadmaps',draw:zero},
@@ -106,6 +121,7 @@ const projects=[
   {id:'sketchy',name:'sketchy',purpose:'Hand-drawn explanations from plain HTML.',type:'Agent skill · HTML / PDF / PPTX / MP4',draw:sketchy},
   {id:'plandeck',name:'Plandeck',purpose:'Dependencies, ready tasks, and the next action.',type:'JavaScript · Plans stored as YAML',draw:plandeck},
   {id:'stateassure',name:'StateAssure',purpose:'Inspect Windows filesystem metadata.',type:'C++20 · Windows CLI',draw:stateassure},
+  {id:'md-audio',name:'md-audio',purpose:'Read Markdown aloud with local voices and save WAV audio.',type:'Browser reader · Windows app · Rust CLI',draw:mdAudio},
 ];
 
 const quotes=[

@@ -2,37 +2,37 @@
 
 <samp>SENIOR APPLIED AI ENGINEER · BERLIN</samp>
 
-### I build agent tools, enterprise software and learning applications. Creator and maintainer of **Planning with Files**.
+### I built Planning with Files so a coding agent can pick up an unfinished task in a fresh session.
 
-Open to senior AI engineering roles and hands-on technical leadership, including founding-engineer work.
+At migRaven I build software for administrators working with identity and access data. I also teach programming, from a first Python class to building and testing agents.
 
-[Repositories](#user-content-open-repositories) · [Professional work](#user-content-professional-work) · [Teaching and programmes](#user-content-teaching-and-programmes) · [Public evidence](#user-content-public-evidence) · [Discuss a role](mailto:adiatwork@outlook.com)
+I’m open to senior and founding engineering roles. If you’re hiring or planning a hands-on course for your team, [email me](mailto:adiatwork@outlook.com).
 
-Berlin · [LinkedIn](https://www.linkedin.com/in/codingwithadi) · [Writing on dev.to](https://dev.to/othmanadi) · [Support my open-source work](https://github.com/sponsors/OthmanAdi)
+[Repositories](#user-content-open-repositories) · [Professional work](#user-content-professional-work) · [Teaching and programmes](#user-content-teaching-and-programmes) · [Public evidence](#user-content-public-evidence)
+
+[LinkedIn](https://www.linkedin.com/in/codingwithadi) · [Writing on dev.to](https://dev.to/othmanadi) · [Sponsor my open-source work](https://github.com/sponsors/OthmanAdi)
 
 ## Open repositories
 
-Every project card opens its source. Live examples and descriptions follow each pair.
-
 <p>
-<a href="https://github.com/OthmanAdi/planning-with-files" title="Open Planning with Files"><picture><source media="(prefers-color-scheme: dark)" srcset="./media/profile-2026/card-pwf-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./media/profile-2026/card-pwf-light.svg"><img src="./media/profile-2026/card-pwf-light.svg" width="410" alt="Planning with Files: persistent Markdown plans, findings and progress for long-running coding agents."></picture></a>
-<a href="https://github.com/OthmanAdi/zero-to" title="Open zero-to"><picture><source media="(prefers-color-scheme: dark)" srcset="./media/profile-2026/card-zero-to-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./media/profile-2026/card-zero-to-light.svg"><img src="./media/profile-2026/card-zero-to-light.svg" width="410" alt="zero-to: researched learning roadmaps drawn as interactive 3D trails, with tasks and checkpoints."></picture></a>
+<a href="https://github.com/OthmanAdi/planning-with-files" title="Open Planning with Files"><picture><source media="(prefers-color-scheme: dark)" srcset="./media/profile-2026/card-pwf-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./media/profile-2026/card-pwf-light.svg"><img src="./media/profile-2026/card-pwf-light.svg" width="410" alt="Planning with Files: a plan, findings and progress saved with the code."></picture></a>
+<a href="https://github.com/OthmanAdi/md-audio" title="Open md-audio"><picture><source media="(prefers-color-scheme: dark)" srcset="./media/profile-2026/card-md-audio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./media/profile-2026/card-md-audio-light.svg"><img src="./media/profile-2026/card-md-audio-light.svg" width="410" alt="md-audio: read a Markdown document aloud with a local voice."></picture></a>
 </p>
 
-[**Planning with Files**](https://github.com/OthmanAdi/planning-with-files) · **28K+ GitHub stars**, checked 13 November 2026. I created this open-source skill for long-running coding agents and maintain its releases and outside contributions. It keeps `task_plan.md`, `findings.md` and `progress.md` on disk so an agent can pick up work after context loss, a crash or compaction. [Getting started](https://planningwithfiles.tech/) · [Recovery exercise](https://github.com/OthmanAdi/planning-with-files/tree/v3.28.1/examples/file-only-recovery).
+[**Planning with Files**](https://github.com/OthmanAdi/planning-with-files) keeps the plan, findings and progress in three Markdown files beside the code. In the [recovery exercise](https://github.com/OthmanAdi/planning-with-files/tree/v3.29.5/examples/file-only-recovery), one Python function works and two are still missing. A fresh session gets the files and has to finish the job. I maintain the skill and review outside contributions. [28K+ GitHub stars](https://github.com/OthmanAdi/planning-with-files).
 
-[**zero-to**](https://github.com/OthmanAdi/zero-to) turns a researched study plan into an interactive 3D trail. Its skill checks sources; the roadmap gives learners practical tasks and checkpoints. [Walk an example](https://othmanadi.github.io/zero-to/gallery/).
+[**md-audio**](https://github.com/OthmanAdi/md-audio) reads Markdown aloud. Open a draft in the browser, choose whether to include code blocks, and save the result as a WAV file. The voice runs on your device after the model downloads. The Windows app and Rust CLI can also render a whole folder. [Open the reader](https://othmanadi.github.io/md-audio/) · [Windows release](https://github.com/OthmanAdi/md-audio/releases/latest).
 
 <p>
-<a href="https://github.com/OthmanAdi/bookmark-bookshelf" title="Open Bookmark Bookshelf"><picture><source media="(prefers-color-scheme: dark)" srcset="./media/profile-2026/card-bookshelf-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./media/profile-2026/card-bookshelf-light.svg"><img src="./media/profile-2026/card-bookshelf-light.svg" width="410" alt="Bookmark Bookshelf: a local browser bookmark library, with 3D books, a reader and saved reading progress."></picture></a>
-<a href="https://github.com/OthmanAdi/sketchy" title="Open sketchy"><picture><source media="(prefers-color-scheme: dark)" srcset="./media/profile-2026/card-sketchy-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./media/profile-2026/card-sketchy-light.svg"><img src="./media/profile-2026/card-sketchy-light.svg" width="410" alt="sketchy: an agent skill for hand-drawn slides, charts, lessons and explainers."></picture></a>
+<a href="https://github.com/OthmanAdi/StateAssure" title="Open StateAssure"><picture><source media="(prefers-color-scheme: dark)" srcset="./media/profile-2026/card-stateassure-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./media/profile-2026/card-stateassure-light.svg"><img src="./media/profile-2026/card-stateassure-light.svg" width="410" alt="StateAssure: locate agent memory and index stores on Windows using filesystem metadata."></picture></a>
+<a href="https://github.com/OthmanAdi/zero-to" title="Open zero-to"><picture><source media="(prefers-color-scheme: dark)" srcset="./media/profile-2026/card-zero-to-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./media/profile-2026/card-zero-to-light.svg"><img src="./media/profile-2026/card-zero-to-light.svg" width="410" alt="zero-to: follow a learning roadmap with tasks and checkpoints."></picture></a>
 </p>
 
-[**Bookmark Bookshelf**](https://github.com/OthmanAdi/bookmark-bookshelf) makes saved links into books you can browse and read. Your library, notes and reading position stay in the browser. Classic uses CSS; optional Studio adds WebGL materials. [Open the bookshelf](https://othmanadi.github.io/bookmark-bookshelf/).
+[**StateAssure**](https://github.com/OthmanAdi/StateAssure) answers a question I run into on Windows: where have my coding agents stored their memory? It uses filesystem metadata to locate known stores and reports their paths, sizes and which parts of the scan it could complete. [Windows CLI release](https://github.com/OthmanAdi/StateAssure/releases/latest).
 
-[**sketchy**](https://github.com/OthmanAdi/sketchy) makes hand-drawn slides, charts, lessons and explainers as HTML, with PDF, PowerPoint and video export workflows. [Browse example outputs](https://othmanadi.github.io/sketchy/).
+[**zero-to**](https://github.com/OthmanAdi/zero-to) builds a learning roadmap around what someone already knows. The [Rust trail for Python developers](https://othmanadi.github.io/zero-to/roadmaps/rust-for-a-python-dev/) pairs reading with practical tasks and checkpoints you can work through in the browser.
 
-### Planning with Files: historical achievements
+### Planning with Files on Trendshift
 
 <p>
 <a href="https://trendshift.io/repositories/17191" title="Trendshift: #1 daily across all languages, 6 January 2026"><img src="https://trendshift.io/api/badge/trendshift/repositories/17191/daily" width="250" height="55" alt="Trendshift #1 Repository of the Day, all languages, 6 January 2026"></a>
@@ -44,19 +44,19 @@ Every project card opens its source. Live examples and descriptions follow each 
 <a href="https://trendshift.io/repositories/17191" title="Trendshift: #1 weekly for Python, week 2 of 2026"><img src="https://trendshift.io/api/badge/trendshift/repositories/17191/weekly?language=Python" width="250" height="55" alt="Trendshift #1 Python Repository of the Week, week 2 of 2026"></a>
 </p>
 
-[Browse the complete project catalogue](./PROJECTS.md): agent tooling, desktop applications, Rust systems, graph infrastructure, media tools and web products.
+[More projects, including Bookmark Bookshelf and sketchy](./PROJECTS.md)
 
 ## Professional work
 
-At [migRaven](https://www.migraven.com) in Berlin, I work on agent infrastructure and graph-backed identity, data and access systems. I make architecture decisions and implement them, including the integrations and interfaces people need to use the result.
+My work at [migRaven](https://www.migraven.com) spans the agent runtime and the software an administrator actually uses.
 
-**[migRaven.MAX](https://max.migraven.com/): agent architecture and implementation.** I work on Rust orchestration, tool use, context management, and internal workflow and script-orchestration systems. The product connects Neo4j, enterprise connectors and LLM-assisted querying to identity, data and access management.
+**[migRaven.MAX](https://max.migraven.com/)** lets administrators query identity and access data held in Neo4j. I work on the Rust code that gives an agent its context, runs its tools and coordinates scripts.
 
-**[aikux.Brain](https://www.aikux.com/produkte/aikux-brain/): enterprise knowledge software.** My work includes agent orchestration, retrieval, product interfaces, integration, testing and release packaging. I also built its Windows installer. The product uses enterprise knowledge graphs and GraphRAG to make organizational knowledge accessible.
+**[aikux.Brain](https://www.aikux.com/produkte/aikux-brain/)** uses a knowledge graph to retrieve information from across an organisation. I worked on retrieval, agent orchestration and the product interface, and built the Windows installer.
 
-**[Archiver for Teams](https://www.migraven.com/webinar-migraven-archiver-fuer-teams/): integration through operation.** I built the Microsoft Graph integration and archive administration workflow, and handled tests, builds and operation. The end-to-end check was whether an administrator could find and open the archived files. The product also provides visibility into external permissions.
+**[Archiver for Teams](https://www.migraven.com/webinar-migraven-archiver-fuer-teams/)** uses Microsoft Graph to archive Teams files. I built the integration and the administration workflow. To test it end to end, I followed the administrator’s path back into the archive and opened the files.
 
-[Public product context and launch coverage](./PROOF.md#product-launch-coverage)
+[Product launches and coverage](./PROOF.md#product-launch-coverage)
 
 <details>
 <summary><strong>Engineering focus and the systems behind the work</strong></summary>
@@ -71,18 +71,14 @@ At [migRaven](https://www.migraven.com) in Berlin, I work on agent infrastructur
 
 ## Teaching and programmes
 
-I've taught programming since 2020. My work has included developing curricula and learning applications, leading courses, reviewing code and helping learners turn projects into a professional portfolio. I was among the early mentors at Berlitz Digital School and StartSteps, and built curricula and learning software for those programmes and MindRefined.
+I’ve taught programming since 2020 and built curricula for Berlitz Digital School, StartSteps and MindRefined. One exercise I use is [Request-Labor](https://github.com/OthmanAdi/laravel-request-pipeline-warmup): learners follow a Laravel request through the application, predict the HTTP response and explain the code behind it.
 
-- **Berlitz Digital School:** programming for children and young people. I led digital programming courses Monday through Saturday for more than three years.
-- **StartSteps:** individual and group instruction in coding, web design, app development and cyber security, with live coding, code reviews, portfolio work and career coaching.
-- **MindRefined:** networks, IT security and Linux for jobseekers, with interactive explanations and support adapted to the learners.
-- **Morphos / ADZ:** technical curricula, projects and homework, learning applications and a classroom platform. I also prepare runnable examples, instructor guides and troubleshooting material for a co-instructor.
+- At **Berlitz Digital School**, I taught programming to children and teenagers. My March 2024 reference records 2,521 teaching units.
+- At **StartSteps**, I taught coding, web design, app development and cybersecurity. I reviewed learners’ code and helped them choose projects for their portfolios.
+- At **MindRefined**, I taught networks, IT security and Linux to people preparing for work in IT.
+- For **Morphos / ADZ**, I build teaching applications and prepare coding projects, homework and instructor guides that a colleague can run with their own class.
 
-[Institutional references, dates and scope](./PROOF.md#institutional-references)
-
-That work continues in software people can inspect. [Die Begriffsakte](https://github.com/OthmanAdi/laravel-ai-begriffsatlas) connects Laravel and Applied AI concepts through four depths of study, transfer questions and reflection. [Request-Labor](https://github.com/OthmanAdi/laravel-request-pipeline-warmup) asks learners to trace a request, predict HTTP responses and explain code. The newer [zero-to](https://github.com/OthmanAdi/zero-to) turns a study plan into a route with tasks and checkpoints.
-
-I teach Python, agent-system design and production engineering practices. Developing and teaching these materials has shaped how I document systems, explain tradeoffs and work with people at different levels of technical experience.
+[Explore the Laravel and Applied AI concept atlas](https://github.com/OthmanAdi/laravel-ai-begriffsatlas) · [Teaching references and dates](./PROOF.md#institutional-references)
 
 ### From the people who worked with me
 
@@ -157,11 +153,11 @@ João Teixeira describes how I worked with different experience levels in one cl
 
 ## Public evidence
 
-The work has received recognition, been credited downstream and contributed fixes to other projects. Each source below establishes a specific connection. The [full evidence record](./PROOF.md) adds direct downstream credit, related implementations, merged contributions, product launch coverage and teaching references. Related implementations are kept separate from projects that explicitly attribute the work.
+CCteam Creator credits Planning with Files for its three-file workflow. The links below include that attribution, two articles that featured the skill, and OpenUI’s listing for another of my projects. [Full source record](./PROOF.md).
 
 | Source | What it records |
 |---|---|
-| [Snyk: Top 8 Claude Skills for Developers](https://snyk.io/articles/top-claude-skills-developers/) | Lists Planning with Files first and labels its `SKILL.md` verified. That describes the article's order and label, not a security certification. |
+| [Snyk: Top 8 Claude Skills for Developers](https://snyk.io/articles/top-claude-skills-developers/) | Features Planning with Files in its developer guide. |
 | [OpenUI Lab](https://www.openui.com/lab) | Lists OpenUI Forge as a “Tool by Community.” |
 | [Daily Dose of Data Science](https://blog.dailydoseofds.com/p/the-next-step-after-karpathys-wiki) | Includes Planning with Files among 16 AI Agent Skills for AI engineers. |
 | [CCteam Creator](https://github.com/jessepwj/CCteam-creator) | Explicitly credits Planning with Files for its persistent three-file planning model. |
@@ -172,21 +168,20 @@ The work has received recognition, been credited downstream and contributed fixe
 - [Composio #21](https://github.com/ComposioHQ/awesome-claude-skills/pull/21): merged LangSmith trace retrieval for debugging LangChain and LangGraph agents.
 - [uberSKILLS #67](https://github.com/uberskillsdev/uberSKILLS/pull/67): merged support for importing Claude Code skills without a required `trigger` field.
 
-The [contribution record](./PROOF.md#nine-merged-upstream-contributions) keeps nine selected merged pull requests across six external repositories, including Windows safety, agent observability, platform compatibility and German-language career tooling.
+[Nine of my merged pull requests across six projects](./PROOF.md#nine-merged-upstream-contributions)
 
 <details>
-<summary><strong>A maintenance decision: following a Windows compatibility fix through completion</strong></summary>
+<summary><strong>Why I reopened a Windows compatibility issue</strong></summary>
 
-After the first initializer fix in Planning with Files, I reopened the issue because Windows PowerShell 5.1 still failed to display the requested help. I verified the remaining cases with contributors, documented the compatibility tradeoff, and merged the follow-up after its Windows, macOS, Linux and plugin checks passed.
+The first initializer fix still left PowerShell 5.1 users without help output. I reopened the issue, checked the remaining cases with contributors and merged Eapp1e’s follow-up after the cross-platform tests passed.
 
 [Read my review comment](https://github.com/OthmanAdi/planning-with-files/pull/368#issuecomment-6774601294) · [Contributor's merged patch](https://github.com/OthmanAdi/planning-with-files/pull/368) · [Checks for that commit](https://github.com/OthmanAdi/planning-with-files/actions/runs/42403479195)
 
-The patch was authored by Eapp1e. My part in this example was the maintenance decision, verification and merge.
 
 </details>
 
 <details>
-<summary><strong>Contribution and downstream-credit cards</strong></summary>
+<summary><strong>Contributions and reuse</strong></summary>
 
 <p>
 <a href="./PROOF.md#verified-downstream-credit" title="Inspect the verified downstream credit"><img src="./media/v2/impact-direct-credit.jpg" width="410" alt="CCteam Creator explicitly credits Planning with Files as a source for its three-file planning model."></a>
@@ -197,7 +192,7 @@ The patch was authored by Eapp1e. My part in this example was the maintenance de
 
 ## Currently in rotation
 
-[Commit FM](https://github.com/OthmanAdi/commit-fm) reads my public push history and shows the repository currently in rotation, with the queue behind it. Its update workflow is scheduled every thirty minutes.
+I built [Commit FM](https://github.com/OthmanAdi/commit-fm) to show what I’ve been pushing to GitHub lately. The banner refreshes on a half-hour schedule.
 
 <a href="https://github.com/OthmanAdi/commit-fm" title="Open Commit FM"><img src="https://raw.githubusercontent.com/OthmanAdi/OthmanAdi/main/commit-fm.svg" width="820" alt="Commit FM, the original terminal-style now-playing banner showing recent public repository activity and the queue behind it."></a>
 
