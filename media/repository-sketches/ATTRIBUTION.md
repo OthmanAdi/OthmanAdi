@@ -4,7 +4,7 @@ These original SVG drawings adapt the paper, seeded double-pencil strokes, hatch
 
 The generator converts the type to SVG paths. Each drawing renders without installed fonts or network requests.
 
-`gallery.json` records the public repository names, groups, order and star counts for the date printed in the gallery. The extra projects include earlier sketches that have no stars. Forks have their own disclosure. The Python drawing modules supply the captions, geometry and motion for each repository.
+`gallery.json` records the public repository names, groups, order and star counts for the date printed in the gallery. The first two groups cover original projects with stars. Hidden gems is a curated set of the author’s projects with no stars at the snapshot date. An outlined star marks a zero count. The Python drawing modules supply the captions, geometry and motion for each repository.
 
 Use Python 3.10 or later. Install `requirements.txt` and run `python -B generate.py` from this directory. The generator updates the pictures, manifest and the gallery portion of `Readme.md`. Run `python -B generate.py --check` to verify them without rewriting the outputs.
 

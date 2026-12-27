@@ -6,7 +6,7 @@
     {
       "repository": "planning-with-files",
       "name": "Planning with Files",
-      "stars": 28822,
+      "stars": 28823,
       "purpose": "Keep your plan across sessions",
       "width": 432,
       "height": 600,
@@ -69,7 +69,7 @@
     {
       "repository": "planning-with-files",
       "name": "Planning with Files",
-      "stars": 28822,
+      "stars": 28823,
       "purpose": "Keep your plan across sessions",
       "width": 432,
       "height": 600,
@@ -5659,6 +5659,1166 @@
       }
     },
     {
+      "repository": "yearcut",
+      "name": "Yearcut",
+      "stars": 0,
+      "purpose": "Turn photos into a year recap",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Yearcut",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 235.05,
+          "baseline": 357
+        },
+        {
+          "text": "Turn photos into",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 342.66,
+          "baseline": 463
+        },
+        {
+          "text": "a year recap",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 256.5,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-yearcut-light.svg",
+      "bytes": 52111,
+      "static": false,
+      "motion": {
+        "durationSeconds": 4.685,
+        "delaySeconds": -1.351,
+        "actions": {
+          "moving": "translate(78px, -67px) rotate(12deg) scale(1.48)",
+          "accent": "translate(-43px, 22px) rotate(-13deg)"
+        },
+        "groupCount": 2
+      }
+    },
+    {
+      "repository": "yearcut",
+      "name": "Yearcut",
+      "stars": 0,
+      "purpose": "Turn photos into a year recap",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Yearcut",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 235.05,
+          "baseline": 357
+        },
+        {
+          "text": "Turn photos into",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 342.66,
+          "baseline": 463
+        },
+        {
+          "text": "a year recap",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 256.5,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-yearcut-static-light.svg",
+      "bytes": 51503,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "windowlight",
+      "name": "Windowlight",
+      "stars": 0,
+      "purpose": "Steer light with a window",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Windowlight",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 369.36,
+          "baseline": 357
+        },
+        {
+          "text": "Steer light with",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 322.2,
+          "baseline": 463
+        },
+        {
+          "text": "a window",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 187.56,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-windowlight-light.svg",
+      "bytes": 43882,
+      "static": false,
+      "motion": {
+        "durationSeconds": 4.225,
+        "delaySeconds": -2.832,
+        "actions": {
+          "moving": "rotate(-26deg)",
+          "accent": "scale(1.65)",
+          "echo": "translateX(32px)"
+        },
+        "groupCount": 3
+      }
+    },
+    {
+      "repository": "windowlight",
+      "name": "Windowlight",
+      "stars": 0,
+      "purpose": "Steer light with a window",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Windowlight",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 369.36,
+          "baseline": 357
+        },
+        {
+          "text": "Steer light with",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 322.2,
+          "baseline": 463
+        },
+        {
+          "text": "a window",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 187.56,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-windowlight-static-light.svg",
+      "bytes": 43107,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "md-audio",
+      "name": "md-audio",
+      "stars": 0,
+      "purpose": "Hear Markdown read aloud",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "md-audio",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 268.62,
+          "baseline": 357
+        },
+        {
+          "text": "Hear Markdown",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 334.62,
+          "baseline": 463
+        },
+        {
+          "text": "read aloud",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 211.26,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-md-audio-light.svg",
+      "bytes": 39597,
+      "static": false,
+      "motion": {
+        "durationSeconds": 3.765,
+        "delaySeconds": -0.197,
+        "actions": {
+          "moving": "translateY(58px)",
+          "accent": "translateX(13px) scale(1.25)",
+          "echo": "translateX(27px) scale(1.26)"
+        },
+        "groupCount": 3
+      }
+    },
+    {
+      "repository": "md-audio",
+      "name": "md-audio",
+      "stars": 0,
+      "purpose": "Hear Markdown read aloud",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "md-audio",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 268.62,
+          "baseline": 357
+        },
+        {
+          "text": "Hear Markdown",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 334.62,
+          "baseline": 463
+        },
+        {
+          "text": "read aloud",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 211.26,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-md-audio-static-light.svg",
+      "bytes": 38789,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "zero-to",
+      "name": "zero-to",
+      "stars": 0,
+      "purpose": "Map a learning path in 3D",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "zero-to",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 235.05,
+          "baseline": 357
+        },
+        {
+          "text": "Map a learning",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 314.94,
+          "baseline": 463
+        },
+        {
+          "text": "path in 3D",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 227.34,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-zero-to-light.svg",
+      "bytes": 43686,
+      "static": false,
+      "motion": {
+        "durationSeconds": 4.57,
+        "delaySeconds": -1.984,
+        "actions": {
+          "moving": "translate(73px, -38px)",
+          "accent": "skewY(19deg) scaleX(.68)"
+        },
+        "groupCount": 2
+      }
+    },
+    {
+      "repository": "zero-to",
+      "name": "zero-to",
+      "stars": 0,
+      "purpose": "Map a learning path in 3D",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "zero-to",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 235.05,
+          "baseline": 357
+        },
+        {
+          "text": "Map a learning",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 314.94,
+          "baseline": 463
+        },
+        {
+          "text": "path in 3D",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 227.34,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-zero-to-static-light.svg",
+      "bytes": 43118,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "paris-or-rome",
+      "name": "Paris or Rome?",
+      "stars": 0,
+      "purpose": "Solve a puzzle with a table",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Paris",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 167.89,
+          "baseline": 327
+        },
+        {
+          "text": "or Rome?",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 268.62,
+          "baseline": 384
+        },
+        {
+          "text": "Solve a puzzle",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 269.94,
+          "baseline": 463
+        },
+        {
+          "text": "with a table",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 249.54,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-paris-or-rome-light.svg",
+      "bytes": 48832,
+      "static": false,
+      "motion": {
+        "durationSeconds": 4.11,
+        "delaySeconds": -3.354,
+        "actions": {
+          "moving": "translateX(86px)",
+          "accent": "rotate(175deg)"
+        },
+        "groupCount": 2
+      }
+    },
+    {
+      "repository": "paris-or-rome",
+      "name": "Paris or Rome?",
+      "stars": 0,
+      "purpose": "Solve a puzzle with a table",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Paris",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 167.89,
+          "baseline": 327
+        },
+        {
+          "text": "or Rome?",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 268.62,
+          "baseline": 384
+        },
+        {
+          "text": "Solve a puzzle",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 269.94,
+          "baseline": 463
+        },
+        {
+          "text": "with a table",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 249.54,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-paris-or-rome-static-light.svg",
+      "bytes": 48279,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "celebrate",
+      "name": "celebrate",
+      "stars": 0,
+      "purpose": "Turn wins into shareable images",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "celebrate",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 302.2,
+          "baseline": 357
+        },
+        {
+          "text": "Turn wins into",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 298.8,
+          "baseline": 463
+        },
+        {
+          "text": "shareable images",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 349.44,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-celebrate-light.svg",
+      "bytes": 43280,
+      "static": false,
+      "motion": {
+        "durationSeconds": 3.65,
+        "delaySeconds": -0.723,
+        "actions": {
+          "moving": "translate(0px,-28px) rotate(-6deg)",
+          "accent": "translate(-29px,-7px) rotate(-18deg)",
+          "echo": "translate(24px,-38px) rotate(20deg)"
+        },
+        "groupCount": 3
+      }
+    },
+    {
+      "repository": "celebrate",
+      "name": "celebrate",
+      "stars": 0,
+      "purpose": "Turn wins into shareable images",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "celebrate",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 302.2,
+          "baseline": 357
+        },
+        {
+          "text": "Turn wins into",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 298.8,
+          "baseline": 463
+        },
+        {
+          "text": "shareable images",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 349.44,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-celebrate-static-light.svg",
+      "bytes": 42439,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "margin",
+      "name": "margin",
+      "stars": 0,
+      "purpose": "Rate an agent as it works",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "margin",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 201.47,
+          "baseline": 357
+        },
+        {
+          "text": "Rate an agent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 297.12,
+          "baseline": 463
+        },
+        {
+          "text": "as it works",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 225.12,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-margin-light.svg",
+      "bytes": 38146,
+      "static": false,
+      "motion": {
+        "durationSeconds": 4.455,
+        "delaySeconds": -2.584,
+        "actions": {
+          "moving": "translateY(31px)",
+          "accent": "translate(18px,-32px) rotate(5deg)",
+          "echo": "scale(1.48)"
+        },
+        "groupCount": 3
+      }
+    },
+    {
+      "repository": "margin",
+      "name": "margin",
+      "stars": 0,
+      "purpose": "Rate an agent as it works",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "margin",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 201.47,
+          "baseline": 357
+        },
+        {
+          "text": "Rate an agent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 297.12,
+          "baseline": 463
+        },
+        {
+          "text": "as it works",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 225.12,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-margin-static-light.svg",
+      "bytes": 37350,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "patchbay",
+      "name": "Patchbay",
+      "stars": 0,
+      "purpose": "Switch agent personas",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Patchbay",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 268.62,
+          "baseline": 357
+        },
+        {
+          "text": "Switch agent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 271.68,
+          "baseline": 463
+        },
+        {
+          "text": "personas",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 181.26,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-patchbay-light.svg",
+      "bytes": 60095,
+      "static": false,
+      "motion": {
+        "durationSeconds": 3.995,
+        "delaySeconds": -3.843,
+        "actions": {
+          "moving": "rotate(-25deg)",
+          "accent": "rotate(105deg)",
+          "echo": "translateX(32px)"
+        },
+        "groupCount": 3
+      }
+    },
+    {
+      "repository": "patchbay",
+      "name": "Patchbay",
+      "stars": 0,
+      "purpose": "Switch agent personas",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Patchbay",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 268.62,
+          "baseline": 357
+        },
+        {
+          "text": "Switch agent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 271.68,
+          "baseline": 463
+        },
+        {
+          "text": "personas",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 181.26,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-patchbay-static-light.svg",
+      "bytes": 59316,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "which-revision",
+      "name": "Which Revision?",
+      "stars": 0,
+      "purpose": "Check which revision passed",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Which",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 167.89,
+          "baseline": 327
+        },
+        {
+          "text": "Revision?",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 302.2,
+          "baseline": 384
+        },
+        {
+          "text": "Check which",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 255.66,
+          "baseline": 463
+        },
+        {
+          "text": "revision passed",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 303.42,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-which-revision-light.svg",
+      "bytes": 44515,
+      "static": false,
+      "motion": {
+        "durationSeconds": 4.8,
+        "delaySeconds": -1.651,
+        "actions": {
+          "moving": "translate(115px,-8px) rotate(-8deg)",
+          "accent": "translateY(-21px) rotate(7deg)"
+        },
+        "groupCount": 2
+      }
+    },
+    {
+      "repository": "which-revision",
+      "name": "Which Revision?",
+      "stars": 0,
+      "purpose": "Check which revision passed",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Which",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 167.89,
+          "baseline": 327
+        },
+        {
+          "text": "Revision?",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 302.2,
+          "baseline": 384
+        },
+        {
+          "text": "Check which",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 255.66,
+          "baseline": 463
+        },
+        {
+          "text": "revision passed",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 303.42,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-which-revision-static-light.svg",
+      "bytes": 43927,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "openui-forge-wirebench",
+      "name": "Wirebench",
+      "stars": 0,
+      "purpose": "Replay OpenUI streams",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Wirebench",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 302.2,
+          "baseline": 357
+        },
+        {
+          "text": "Replay OpenUI",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 300.42,
+          "baseline": 463
+        },
+        {
+          "text": "streams",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 163.5,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-openui-forge-wirebench-light.svg",
+      "bytes": 42051,
+      "static": false,
+      "motion": {
+        "durationSeconds": 4.34,
+        "delaySeconds": -3.151,
+        "actions": {
+          "moving": "translateX(118px)",
+          "accent": "translate(-33px,-28px)",
+          "echo": "scaleX(1.86)"
+        },
+        "groupCount": 3
+      }
+    },
+    {
+      "repository": "openui-forge-wirebench",
+      "name": "Wirebench",
+      "stars": 0,
+      "purpose": "Replay OpenUI streams",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Wirebench",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 302.2,
+          "baseline": 357
+        },
+        {
+          "text": "Replay OpenUI",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 300.42,
+          "baseline": 463
+        },
+        {
+          "text": "streams",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 163.5,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-openui-forge-wirebench-static-light.svg",
+      "bytes": 41264,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "StateAssure",
+      "name": "StateAssure",
+      "stars": 0,
+      "purpose": "Find agent memory stores",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "StateAssure",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 369.36,
+          "baseline": 357
+        },
+        {
+          "text": "Find agent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 220.44,
+          "baseline": 463
+        },
+        {
+          "text": "memory stores",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 290.4,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-stateassure-light.svg",
+      "bytes": 38126,
+      "static": false,
+      "motion": {
+        "durationSeconds": 3.88,
+        "delaySeconds": -0.419,
+        "actions": {
+          "moving": "translate(-91px,-29px) rotate(-10deg)",
+          "accent": "translate(0px,20px)"
+        },
+        "groupCount": 2
+      }
+    },
+    {
+      "repository": "StateAssure",
+      "name": "StateAssure",
+      "stars": 0,
+      "purpose": "Find agent memory stores",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "StateAssure",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 369.36,
+          "baseline": 357
+        },
+        {
+          "text": "Find agent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 220.44,
+          "baseline": 463
+        },
+        {
+          "text": "memory stores",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 290.4,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-stateassure-static-light.svg",
+      "bytes": 37547,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
       "repository": "bunbite",
       "name": "BunBite",
       "stars": 0,
@@ -5704,7 +6864,7 @@
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
-        "delaySeconds": -1.351,
+        "delaySeconds": -2.295,
         "actions": {
           "moving": "translateY(52px)",
           "accent": "scaleY(.5)",
@@ -5762,2094 +6922,9 @@
       }
     },
     {
-      "repository": "StateAssure",
-      "name": "StateAssure",
-      "stars": 0,
-      "purpose": "Find agent memory stores",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "0",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "StateAssure",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 369.36,
-          "baseline": 357
-        },
-        {
-          "text": "Find agent",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 220.44,
-          "baseline": 463
-        },
-        {
-          "text": "memory stores",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 290.4,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-stateassure-light.svg",
-      "bytes": 38126,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.225,
-        "delaySeconds": -2.832,
-        "actions": {
-          "moving": "translate(-91px,-29px) rotate(-10deg)",
-          "accent": "translate(0px,20px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "StateAssure",
-      "name": "StateAssure",
-      "stars": 0,
-      "purpose": "Find agent memory stores",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "0",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "StateAssure",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 369.36,
-          "baseline": 357
-        },
-        {
-          "text": "Find agent",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 220.44,
-          "baseline": 463
-        },
-        {
-          "text": "memory stores",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 290.4,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-stateassure-static-light.svg",
-      "bytes": 37547,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "agentcn",
-      "name": "agentcn",
-      "stars": 1,
-      "purpose": "Build agents from recipes",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "agentcn",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 357
-        },
-        {
-          "text": "Build agents",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 250.2,
-          "baseline": 463
-        },
-        {
-          "text": "from recipes",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 247.5,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-agentcn-light.svg",
-      "bytes": 47247,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.765,
-        "delaySeconds": -0.197,
-        "actions": {
-          "moving": "translateY(-26px) rotate(7deg)",
-          "accent": "rotate(-33deg)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "agentcn",
-      "name": "agentcn",
-      "stars": 1,
-      "purpose": "Build agents from recipes",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "agentcn",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 357
-        },
-        {
-          "text": "Build agents",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 250.2,
-          "baseline": 463
-        },
-        {
-          "text": "from recipes",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 247.5,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-agentcn-static-light.svg",
-      "bytes": 46680,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "ai-doc-gen",
-      "name": "AI Doc Gen",
-      "stars": 1,
-      "purpose": "Turn code into project docs",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "AI Doc Gen",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 335.78,
-          "baseline": 357
-        },
-        {
-          "text": "Turn code into",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 295.02,
-          "baseline": 463
-        },
-        {
-          "text": "project docs",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 242.28,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-ai-doc-gen-light.svg",
-      "bytes": 37368,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.57,
-        "delaySeconds": -1.984,
-        "actions": {
-          "moving": "translateY(-49px)",
-          "accent": "translateX(89px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "ai-doc-gen",
-      "name": "AI Doc Gen",
-      "stars": 1,
-      "purpose": "Turn code into project docs",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "AI Doc Gen",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 335.78,
-          "baseline": 357
-        },
-        {
-          "text": "Turn code into",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 295.02,
-          "baseline": 463
-        },
-        {
-          "text": "project docs",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 242.28,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-ai-doc-gen-static-light.svg",
-      "bytes": 36812,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "ai-engineer-jobs",
-      "name": "AI Engineer Jobs",
-      "stars": 1,
-      "purpose": "Find companies hiring for AI",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "AI Engineer",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 369.36,
-          "baseline": 327
-        },
-        {
-          "text": "Jobs",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 134.31,
-          "baseline": 384
-        },
-        {
-          "text": "Find companies",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 311.16,
-          "baseline": 463
-        },
-        {
-          "text": "hiring for AI",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 266.82,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-ai-engineer-jobs-light.svg",
-      "bytes": 51512,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.11,
-        "delaySeconds": -3.354,
-        "actions": {
-          "moving": "rotate(-14deg)",
-          "accent": "translateY(-59px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "ai-engineer-jobs",
-      "name": "AI Engineer Jobs",
-      "stars": 1,
-      "purpose": "Find companies hiring for AI",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "AI Engineer",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 369.36,
-          "baseline": 327
-        },
-        {
-          "text": "Jobs",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 134.31,
-          "baseline": 384
-        },
-        {
-          "text": "Find companies",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 311.16,
-          "baseline": 463
-        },
-        {
-          "text": "hiring for AI",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 266.82,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-ai-engineer-jobs-static-light.svg",
-      "bytes": 50959,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "ai-job-hunter",
-      "name": "AI Job Hunter",
-      "stars": 1,
-      "purpose": "Match AI jobs to your skills",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "AI Job",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 327
-        },
-        {
-          "text": "Hunter",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 384
-        },
-        {
-          "text": "Match AI jobs",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 305.16,
-          "baseline": 463
-        },
-        {
-          "text": "to your skills",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 252.72,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-ai-job-hunter-light.svg",
-      "bytes": 46759,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.65,
-        "delaySeconds": -0.723,
-        "actions": {
-          "moving": "translate(-58px, 33px)",
-          "accent": "scale(1.34)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "ai-job-hunter",
-      "name": "AI Job Hunter",
-      "stars": 1,
-      "purpose": "Match AI jobs to your skills",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "AI Job",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 327
-        },
-        {
-          "text": "Hunter",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 384
-        },
-        {
-          "text": "Match AI jobs",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 305.16,
-          "baseline": 463
-        },
-        {
-          "text": "to your skills",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 252.72,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-ai-job-hunter-static-light.svg",
-      "bytes": 46203,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "analyzeRepo",
-      "name": "analyzeRepo",
-      "stars": 1,
-      "purpose": "Map a repo for newcomers",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "analyzeRepo",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 369.36,
-          "baseline": 357
-        },
-        {
-          "text": "Map a repo",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 234.12,
-          "baseline": 463
-        },
-        {
-          "text": "for newcomers",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 293.16,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-analyzerepo-light.svg",
-      "bytes": 41499,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.455,
-        "delaySeconds": -2.584,
-        "actions": {
-          "moving": "translate(-62px, 26px)",
-          "accent": "translateY(-41px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "analyzeRepo",
-      "name": "analyzeRepo",
-      "stars": 1,
-      "purpose": "Map a repo for newcomers",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "analyzeRepo",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 369.36,
-          "baseline": 357
-        },
-        {
-          "text": "Map a repo",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 234.12,
-          "baseline": 463
-        },
-        {
-          "text": "for newcomers",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 293.16,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-analyzerepo-static-light.svg",
-      "bytes": 40937,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "awesome-agent-skills",
-      "name": "Awesome Agent Skills",
-      "stars": 1,
-      "purpose": "Find skills for coding agents",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Awesome",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 193.07,
-          "baseline": 311
-        },
-        {
-          "text": "Agent",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 137.91,
-          "baseline": 347
-        },
-        {
-          "text": "Skills",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 165.49,
-          "baseline": 383
-        },
-        {
-          "text": "Find skills for",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 277.08,
-          "baseline": 463
-        },
-        {
-          "text": "coding agents",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 278.4,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-awesome-agent-skills-light.svg",
-      "bytes": 43086,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.995,
-        "delaySeconds": -3.843,
-        "actions": {
-          "moving": "translateY(-38px) rotate(9deg)",
-          "accent": "rotate(-20deg)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "awesome-agent-skills",
-      "name": "Awesome Agent Skills",
-      "stars": 1,
-      "purpose": "Find skills for coding agents",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Awesome",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 193.07,
-          "baseline": 311
-        },
-        {
-          "text": "Agent",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 137.91,
-          "baseline": 347
-        },
-        {
-          "text": "Skills",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 165.49,
-          "baseline": 383
-        },
-        {
-          "text": "Find skills for",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 277.08,
-          "baseline": 463
-        },
-        {
-          "text": "coding agents",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 278.4,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-awesome-agent-skills-static-light.svg",
-      "bytes": 42519,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "awesome-claude-skills-karanb192",
-      "name": "Awesome Claude Skills",
-      "stars": 1,
-      "purpose": "Browse skills for Claude",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Awesome",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 193.07,
-          "baseline": 311
-        },
-        {
-          "text": "Claude",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 165.49,
-          "baseline": 347
-        },
-        {
-          "text": "Skills",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 165.49,
-          "baseline": 383
-        },
-        {
-          "text": "Browse skills",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 257.16,
-          "baseline": 463
-        },
-        {
-          "text": "for Claude",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 207.06,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-awesome-claude-skills-karanb192-light.svg",
-      "bytes": 44043,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.8,
-        "delaySeconds": -1.651,
-        "actions": {
-          "moving": "translateX(51px)",
-          "accent": "rotate(21deg)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "awesome-claude-skills-karanb192",
-      "name": "Awesome Claude Skills",
-      "stars": 1,
-      "purpose": "Browse skills for Claude",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Awesome",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 193.07,
-          "baseline": 311
-        },
-        {
-          "text": "Claude",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 165.49,
-          "baseline": 347
-        },
-        {
-          "text": "Skills",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 165.49,
-          "baseline": 383
-        },
-        {
-          "text": "Browse skills",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 257.16,
-          "baseline": 463
-        },
-        {
-          "text": "for Claude",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 207.06,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-awesome-claude-skills-karanb192-static-light.svg",
-      "bytes": 43493,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "career-ops",
-      "name": "Career Ops",
-      "stars": 1,
-      "purpose": "Track your job applications",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Career Ops",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 335.78,
-          "baseline": 357
-        },
-        {
-          "text": "Track your job",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 295.02,
-          "baseline": 463
-        },
-        {
-          "text": "applications",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 243.42,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-career-ops-light.svg",
-      "bytes": 43000,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.34,
-        "delaySeconds": -3.151,
-        "actions": {
-          "moving": "translate(-18px, -38px) rotate(-8deg)",
-          "accent": "translateY(31px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "career-ops",
-      "name": "Career Ops",
-      "stars": 1,
-      "purpose": "Track your job applications",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Career Ops",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 335.78,
-          "baseline": 357
-        },
-        {
-          "text": "Track your job",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 295.02,
-          "baseline": 463
-        },
-        {
-          "text": "applications",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 243.42,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-career-ops-static-light.svg",
-      "bytes": 42424,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "flutter-examples",
-      "name": "Flutter Examples",
-      "stars": 1,
-      "purpose": "Explore Flutter UI layouts",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Flutter",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 327
-        },
-        {
-          "text": "Examples",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 268.62,
-          "baseline": 384
-        },
-        {
-          "text": "Explore Flutter",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 304.8,
-          "baseline": 463
-        },
-        {
-          "text": "UI layouts",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 209.76,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-flutter-examples-light.svg",
-      "bytes": 45545,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.88,
-        "delaySeconds": -0.419,
-        "actions": {
-          "moving": "translateX(-73px)",
-          "accent": "translateX(-33px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "flutter-examples",
-      "name": "Flutter Examples",
-      "stars": 1,
-      "purpose": "Explore Flutter UI layouts",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Flutter",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 327
-        },
-        {
-          "text": "Examples",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 268.62,
-          "baseline": 384
-        },
-        {
-          "text": "Explore Flutter",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 304.8,
-          "baseline": 463
-        },
-        {
-          "text": "UI layouts",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 209.76,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-flutter-examples-static-light.svg",
-      "bytes": 44988,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "kickbacks.ai",
-      "name": "Kickbacks.ai",
-      "stars": 1,
-      "purpose": "Run sponsored status lines",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Kickbacks",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 302.2,
-          "baseline": 327
-        },
-        {
-          "text": ".ai",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 100.73,
-          "baseline": 384
-        },
-        {
-          "text": "Run sponsored",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 296.76,
-          "baseline": 463
-        },
-        {
-          "text": "status lines",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 234.78,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-kickbacks.ai-light.svg",
-      "bytes": 42005,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.685,
-        "delaySeconds": -2.295,
-        "actions": {
-          "moving": "rotate(180deg)",
-          "accent": "translateY(58px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "kickbacks.ai",
-      "name": "Kickbacks.ai",
-      "stars": 1,
-      "purpose": "Run sponsored status lines",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Kickbacks",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 302.2,
-          "baseline": 327
-        },
-        {
-          "text": ".ai",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 100.73,
-          "baseline": 384
-        },
-        {
-          "text": "Run sponsored",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 296.76,
-          "baseline": 463
-        },
-        {
-          "text": "status lines",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 234.78,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-kickbacks.ai-static-light.svg",
-      "bytes": 41452,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "latent",
-      "name": "Latent",
-      "stars": 1,
-      "purpose": "Learn to code with agents",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Latent",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 357
-        },
-        {
-          "text": "Learn to code",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 278.4,
-          "baseline": 463
-        },
-        {
-          "text": "with agents",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 241.32,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-latent-light.svg",
-      "bytes": 38134,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.225,
-        "delaySeconds": -3.684,
-        "actions": {
-          "moving": "translateY(-42px) rotate(5deg)",
-          "accent": "rotate(-29deg)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "latent",
-      "name": "Latent",
-      "stars": 1,
-      "purpose": "Learn to code with agents",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Latent",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 357
-        },
-        {
-          "text": "Learn to code",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 278.4,
-          "baseline": 463
-        },
-        {
-          "text": "with agents",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 241.32,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-latent-static-light.svg",
-      "bytes": 37567,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "openmind",
-      "name": "OpenMind",
-      "stars": 1,
-      "purpose": "Keep AI memory on your device",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "OpenMind",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 268.62,
-          "baseline": 357
-        },
-        {
-          "text": "Keep AI memory",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 327.96,
-          "baseline": 463
-        },
-        {
-          "text": "on your device",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 280.5,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-openmind-light.svg",
-      "bytes": 47645,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.765,
-        "delaySeconds": -0.956,
-        "actions": {
-          "moving": "rotate(146deg)",
-          "accent": "rotate(-26deg)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "openmind",
-      "name": "OpenMind",
-      "stars": 1,
-      "purpose": "Keep AI memory on your device",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "OpenMind",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 268.62,
-          "baseline": 357
-        },
-        {
-          "text": "Keep AI memory",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 327.96,
-          "baseline": 463
-        },
-        {
-          "text": "on your device",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 280.5,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-openmind-static-light.svg",
-      "bytes": 47094,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "openui",
-      "name": "OpenUI",
-      "stars": 1,
-      "purpose": "Generate UIs from prompts",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "OpenUI",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 357
-        },
-        {
-          "text": "Generate UIs",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 273.12,
-          "baseline": 463
-        },
-        {
-          "text": "from prompts",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 272.58,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-openui-light.svg",
-      "bytes": 38462,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.57,
-        "delaySeconds": -2.906,
-        "actions": {
-          "moving": "translate(-58px, 42px)",
-          "accent": "translate(-43px, 23px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "openui",
-      "name": "OpenUI",
-      "stars": 1,
-      "purpose": "Generate UIs from prompts",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "OpenUI",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 357
-        },
-        {
-          "text": "Generate UIs",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 273.12,
-          "baseline": 463
-        },
-        {
-          "text": "from prompts",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 272.58,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-openui-static-light.svg",
-      "bytes": 37896,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "rea",
-      "name": "REA",
-      "stars": 1,
-      "purpose": "Study how apps work",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "REA",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 100.73,
-          "baseline": 357
-        },
-        {
-          "text": "Study how",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 211.26,
-          "baseline": 463
-        },
-        {
-          "text": "apps work",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 203.7,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-rea-light.svg",
-      "bytes": 38814,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.11,
-        "delaySeconds": -0.073,
-        "actions": {
-          "moving": "translate(-65px, 17px)",
-          "accent": "translateX(42px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "rea",
-      "name": "REA",
-      "stars": 1,
-      "purpose": "Study how apps work",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "REA",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 100.73,
-          "baseline": 357
-        },
-        {
-          "text": "Study how",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 211.26,
-          "baseline": 463
-        },
-        {
-          "text": "apps work",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 203.7,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-rea-static-light.svg",
-      "bytes": 38254,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "simple-turtle-tutorial-for-python",
-      "name": "Python Turtle",
-      "stars": 1,
-      "purpose": "Draw in Python with a turtle",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Python",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 327
-        },
-        {
-          "text": "Turtle",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 384
-        },
-        {
-          "text": "Draw in Python",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 327.66,
-          "baseline": 463
-        },
-        {
-          "text": "with a turtle",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 260.16,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-simple-turtle-tutorial-for-python-light.svg",
-      "bytes": 44946,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.65,
-        "delaySeconds": -1.459,
-        "actions": {
-          "moving": "translateX(54px)",
-          "accent": "rotate(-30deg)",
-          "echo": "rotate(28deg)"
-        },
-        "groupCount": 3
-      }
-    },
-    {
-      "repository": "simple-turtle-tutorial-for-python",
-      "name": "Python Turtle",
-      "stars": 1,
-      "purpose": "Draw in Python with a turtle",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Python",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 327
-        },
-        {
-          "text": "Turtle",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 384
-        },
-        {
-          "text": "Draw in Python",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 327.66,
-          "baseline": 463
-        },
-        {
-          "text": "with a turtle",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 260.16,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-simple-turtle-tutorial-for-python-static-light.svg",
-      "bytes": 44167,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "skillss",
-      "name": "Skillss",
-      "stars": 1,
-      "purpose": "Plan and review agent work",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Skillss",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 357
-        },
-        {
-          "text": "Plan and review",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 323.16,
-          "baseline": 463
-        },
-        {
-          "text": "agent work",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 226.26,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-skillss-light.svg",
-      "bytes": 36802,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.455,
-        "delaySeconds": -3.483,
-        "actions": {
-          "moving": "translateY(-46px) rotate(-6deg)",
-          "accent": "translateY(-29px) rotate(12deg)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "skillss",
-      "name": "Skillss",
-      "stars": 1,
-      "purpose": "Plan and review agent work",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Skillss",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 357
-        },
-        {
-          "text": "Plan and review",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 323.16,
-          "baseline": 463
-        },
-        {
-          "text": "agent work",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 226.26,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-skillss-static-light.svg",
-      "bytes": 36217,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "T3MP3ST",
-      "name": "T3MP3ST",
-      "stars": 1,
-      "purpose": "Multi-agent testing",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "T3MP3ST",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 357
-        },
-        {
-          "text": "Multi-agent",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 242.58,
-          "baseline": 463
-        },
-        {
-          "text": "testing",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 141.0,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-t3mp3st-light.svg",
-      "bytes": 30688,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.995,
-        "delaySeconds": -0.654,
-        "actions": {
-          "moving": "translate(-14px, 37px)",
-          "accent": "translateX(28px)",
-          "echo": "translate(-10px, 25px)"
-        },
-        "groupCount": 3
-      }
-    },
-    {
-      "repository": "T3MP3ST",
-      "name": "T3MP3ST",
-      "stars": 1,
-      "purpose": "Multi-agent testing",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "T3MP3ST",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 357
-        },
-        {
-          "text": "Multi-agent",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 242.58,
-          "baseline": 463
-        },
-        {
-          "text": "testing",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 141.0,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-t3mp3st-static-light.svg",
-      "bytes": 29892,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "uisfx",
-      "name": "UI SFX",
-      "stars": 1,
-      "purpose": "Add sounds to UI controls",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "UI SFX",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 357
-        },
-        {
-          "text": "Add sounds to",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 285.48,
-          "baseline": 463
-        },
-        {
-          "text": "UI controls",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 232.68,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-uisfx-light.svg",
-      "bytes": 33129,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.8,
-        "delaySeconds": -2.619,
-        "actions": {
-          "moving": "translateX(36px)",
-          "accent": "translateX(19px)",
-          "echo": "rotate(-10deg)"
-        },
-        "groupCount": 3
-      }
-    },
-    {
-      "repository": "uisfx",
-      "name": "UI SFX",
-      "stars": 1,
-      "purpose": "Add sounds to UI controls",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "UI SFX",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 357
-        },
-        {
-          "text": "Add sounds to",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 285.48,
-          "baseline": 463
-        },
-        {
-          "text": "UI controls",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 232.68,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-uisfx-static-light.svg",
-      "bytes": 32347,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
       "repository": "planning-with-files",
       "name": "Planning with Files",
-      "stars": 28822,
+      "stars": 28823,
       "purpose": "Keep your plan across sessions",
       "width": 432,
       "height": 600,
@@ -7912,7 +6987,7 @@
     {
       "repository": "planning-with-files",
       "name": "Planning with Files",
-      "stars": 28822,
+      "stars": 28823,
       "purpose": "Keep your plan across sessions",
       "width": 432,
       "height": 600,
@@ -13502,10 +12577,10 @@
       }
     },
     {
-      "repository": "bunbite",
-      "name": "BunBite",
+      "repository": "yearcut",
+      "name": "Yearcut",
       "stars": 0,
-      "purpose": "Shrink images. Stay local.",
+      "purpose": "Turn photos into a year recap",
       "width": 432,
       "height": 600,
       "text": [
@@ -13518,7 +12593,7 @@
           "baseline": 49
         },
         {
-          "text": "BunBite",
+          "text": "Yearcut",
           "role": "name",
           "sourceSize": 56,
           "displaySize": 16.07,
@@ -13526,41 +12601,40 @@
           "baseline": 357
         },
         {
-          "text": "Shrink images.",
+          "text": "Turn photos into",
           "role": "purpose",
           "sourceSize": 60,
           "displaySize": 17.22,
-          "advanceWidth": 301.38,
+          "advanceWidth": 342.66,
           "baseline": 463
         },
         {
-          "text": "Stay local.",
+          "text": "a year recap",
           "role": "purpose",
           "sourceSize": 60,
           "displaySize": 17.22,
-          "advanceWidth": 213.6,
+          "advanceWidth": 256.5,
           "baseline": 531
         }
       ],
-      "filename": "tile-bunbite-dark.svg",
-      "bytes": 45743,
+      "filename": "tile-yearcut-dark.svg",
+      "bytes": 52111,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
         "delaySeconds": -1.351,
         "actions": {
-          "moving": "translateY(52px)",
-          "accent": "scaleY(.5)",
-          "echo": "translateY(39px)"
+          "moving": "translate(78px, -67px) rotate(12deg) scale(1.48)",
+          "accent": "translate(-43px, 22px) rotate(-13deg)"
         },
-        "groupCount": 3
+        "groupCount": 2
       }
     },
     {
-      "repository": "bunbite",
-      "name": "BunBite",
+      "repository": "yearcut",
+      "name": "Yearcut",
       "stars": 0,
-      "purpose": "Shrink images. Stay local.",
+      "purpose": "Turn photos into a year recap",
       "width": 432,
       "height": 600,
       "text": [
@@ -13573,7 +12647,7 @@
           "baseline": 49
         },
         {
-          "text": "BunBite",
+          "text": "Yearcut",
           "role": "name",
           "sourceSize": 56,
           "displaySize": 16.07,
@@ -13581,24 +12655,980 @@
           "baseline": 357
         },
         {
-          "text": "Shrink images.",
+          "text": "Turn photos into",
           "role": "purpose",
           "sourceSize": 60,
           "displaySize": 17.22,
-          "advanceWidth": 301.38,
+          "advanceWidth": 342.66,
           "baseline": 463
         },
         {
-          "text": "Stay local.",
+          "text": "a year recap",
           "role": "purpose",
           "sourceSize": 60,
           "displaySize": 17.22,
-          "advanceWidth": 213.6,
+          "advanceWidth": 256.5,
           "baseline": 531
         }
       ],
-      "filename": "tile-bunbite-static-dark.svg",
-      "bytes": 44966,
+      "filename": "tile-yearcut-static-dark.svg",
+      "bytes": 51503,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "windowlight",
+      "name": "Windowlight",
+      "stars": 0,
+      "purpose": "Steer light with a window",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Windowlight",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 369.36,
+          "baseline": 357
+        },
+        {
+          "text": "Steer light with",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 322.2,
+          "baseline": 463
+        },
+        {
+          "text": "a window",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 187.56,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-windowlight-dark.svg",
+      "bytes": 43882,
+      "static": false,
+      "motion": {
+        "durationSeconds": 4.225,
+        "delaySeconds": -2.832,
+        "actions": {
+          "moving": "rotate(-26deg)",
+          "accent": "scale(1.65)",
+          "echo": "translateX(32px)"
+        },
+        "groupCount": 3
+      }
+    },
+    {
+      "repository": "windowlight",
+      "name": "Windowlight",
+      "stars": 0,
+      "purpose": "Steer light with a window",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Windowlight",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 369.36,
+          "baseline": 357
+        },
+        {
+          "text": "Steer light with",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 322.2,
+          "baseline": 463
+        },
+        {
+          "text": "a window",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 187.56,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-windowlight-static-dark.svg",
+      "bytes": 43107,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "md-audio",
+      "name": "md-audio",
+      "stars": 0,
+      "purpose": "Hear Markdown read aloud",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "md-audio",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 268.62,
+          "baseline": 357
+        },
+        {
+          "text": "Hear Markdown",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 334.62,
+          "baseline": 463
+        },
+        {
+          "text": "read aloud",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 211.26,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-md-audio-dark.svg",
+      "bytes": 39597,
+      "static": false,
+      "motion": {
+        "durationSeconds": 3.765,
+        "delaySeconds": -0.197,
+        "actions": {
+          "moving": "translateY(58px)",
+          "accent": "translateX(13px) scale(1.25)",
+          "echo": "translateX(27px) scale(1.26)"
+        },
+        "groupCount": 3
+      }
+    },
+    {
+      "repository": "md-audio",
+      "name": "md-audio",
+      "stars": 0,
+      "purpose": "Hear Markdown read aloud",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "md-audio",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 268.62,
+          "baseline": 357
+        },
+        {
+          "text": "Hear Markdown",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 334.62,
+          "baseline": 463
+        },
+        {
+          "text": "read aloud",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 211.26,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-md-audio-static-dark.svg",
+      "bytes": 38789,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "zero-to",
+      "name": "zero-to",
+      "stars": 0,
+      "purpose": "Map a learning path in 3D",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "zero-to",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 235.05,
+          "baseline": 357
+        },
+        {
+          "text": "Map a learning",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 314.94,
+          "baseline": 463
+        },
+        {
+          "text": "path in 3D",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 227.34,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-zero-to-dark.svg",
+      "bytes": 43686,
+      "static": false,
+      "motion": {
+        "durationSeconds": 4.57,
+        "delaySeconds": -1.984,
+        "actions": {
+          "moving": "translate(73px, -38px)",
+          "accent": "skewY(19deg) scaleX(.68)"
+        },
+        "groupCount": 2
+      }
+    },
+    {
+      "repository": "zero-to",
+      "name": "zero-to",
+      "stars": 0,
+      "purpose": "Map a learning path in 3D",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "zero-to",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 235.05,
+          "baseline": 357
+        },
+        {
+          "text": "Map a learning",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 314.94,
+          "baseline": 463
+        },
+        {
+          "text": "path in 3D",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 227.34,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-zero-to-static-dark.svg",
+      "bytes": 43118,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "paris-or-rome",
+      "name": "Paris or Rome?",
+      "stars": 0,
+      "purpose": "Solve a puzzle with a table",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Paris",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 167.89,
+          "baseline": 327
+        },
+        {
+          "text": "or Rome?",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 268.62,
+          "baseline": 384
+        },
+        {
+          "text": "Solve a puzzle",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 269.94,
+          "baseline": 463
+        },
+        {
+          "text": "with a table",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 249.54,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-paris-or-rome-dark.svg",
+      "bytes": 48832,
+      "static": false,
+      "motion": {
+        "durationSeconds": 4.11,
+        "delaySeconds": -3.354,
+        "actions": {
+          "moving": "translateX(86px)",
+          "accent": "rotate(175deg)"
+        },
+        "groupCount": 2
+      }
+    },
+    {
+      "repository": "paris-or-rome",
+      "name": "Paris or Rome?",
+      "stars": 0,
+      "purpose": "Solve a puzzle with a table",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Paris",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 167.89,
+          "baseline": 327
+        },
+        {
+          "text": "or Rome?",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 268.62,
+          "baseline": 384
+        },
+        {
+          "text": "Solve a puzzle",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 269.94,
+          "baseline": 463
+        },
+        {
+          "text": "with a table",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 249.54,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-paris-or-rome-static-dark.svg",
+      "bytes": 48279,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "celebrate",
+      "name": "celebrate",
+      "stars": 0,
+      "purpose": "Turn wins into shareable images",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "celebrate",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 302.2,
+          "baseline": 357
+        },
+        {
+          "text": "Turn wins into",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 298.8,
+          "baseline": 463
+        },
+        {
+          "text": "shareable images",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 349.44,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-celebrate-dark.svg",
+      "bytes": 43280,
+      "static": false,
+      "motion": {
+        "durationSeconds": 3.65,
+        "delaySeconds": -0.723,
+        "actions": {
+          "moving": "translate(0px,-28px) rotate(-6deg)",
+          "accent": "translate(-29px,-7px) rotate(-18deg)",
+          "echo": "translate(24px,-38px) rotate(20deg)"
+        },
+        "groupCount": 3
+      }
+    },
+    {
+      "repository": "celebrate",
+      "name": "celebrate",
+      "stars": 0,
+      "purpose": "Turn wins into shareable images",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "celebrate",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 302.2,
+          "baseline": 357
+        },
+        {
+          "text": "Turn wins into",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 298.8,
+          "baseline": 463
+        },
+        {
+          "text": "shareable images",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 349.44,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-celebrate-static-dark.svg",
+      "bytes": 42439,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "margin",
+      "name": "margin",
+      "stars": 0,
+      "purpose": "Rate an agent as it works",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "margin",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 201.47,
+          "baseline": 357
+        },
+        {
+          "text": "Rate an agent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 297.12,
+          "baseline": 463
+        },
+        {
+          "text": "as it works",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 225.12,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-margin-dark.svg",
+      "bytes": 38146,
+      "static": false,
+      "motion": {
+        "durationSeconds": 4.455,
+        "delaySeconds": -2.584,
+        "actions": {
+          "moving": "translateY(31px)",
+          "accent": "translate(18px,-32px) rotate(5deg)",
+          "echo": "scale(1.48)"
+        },
+        "groupCount": 3
+      }
+    },
+    {
+      "repository": "margin",
+      "name": "margin",
+      "stars": 0,
+      "purpose": "Rate an agent as it works",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "margin",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 201.47,
+          "baseline": 357
+        },
+        {
+          "text": "Rate an agent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 297.12,
+          "baseline": 463
+        },
+        {
+          "text": "as it works",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 225.12,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-margin-static-dark.svg",
+      "bytes": 37350,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "patchbay",
+      "name": "Patchbay",
+      "stars": 0,
+      "purpose": "Switch agent personas",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Patchbay",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 268.62,
+          "baseline": 357
+        },
+        {
+          "text": "Switch agent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 271.68,
+          "baseline": 463
+        },
+        {
+          "text": "personas",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 181.26,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-patchbay-dark.svg",
+      "bytes": 60095,
+      "static": false,
+      "motion": {
+        "durationSeconds": 3.995,
+        "delaySeconds": -3.843,
+        "actions": {
+          "moving": "rotate(-25deg)",
+          "accent": "rotate(105deg)",
+          "echo": "translateX(32px)"
+        },
+        "groupCount": 3
+      }
+    },
+    {
+      "repository": "patchbay",
+      "name": "Patchbay",
+      "stars": 0,
+      "purpose": "Switch agent personas",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Patchbay",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 268.62,
+          "baseline": 357
+        },
+        {
+          "text": "Switch agent",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 271.68,
+          "baseline": 463
+        },
+        {
+          "text": "personas",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 181.26,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-patchbay-static-dark.svg",
+      "bytes": 59316,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "which-revision",
+      "name": "Which Revision?",
+      "stars": 0,
+      "purpose": "Check which revision passed",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Which",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 167.89,
+          "baseline": 327
+        },
+        {
+          "text": "Revision?",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 302.2,
+          "baseline": 384
+        },
+        {
+          "text": "Check which",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 255.66,
+          "baseline": 463
+        },
+        {
+          "text": "revision passed",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 303.42,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-which-revision-dark.svg",
+      "bytes": 44515,
+      "static": false,
+      "motion": {
+        "durationSeconds": 4.8,
+        "delaySeconds": -1.651,
+        "actions": {
+          "moving": "translate(115px,-8px) rotate(-8deg)",
+          "accent": "translateY(-21px) rotate(7deg)"
+        },
+        "groupCount": 2
+      }
+    },
+    {
+      "repository": "which-revision",
+      "name": "Which Revision?",
+      "stars": 0,
+      "purpose": "Check which revision passed",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Which",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 167.89,
+          "baseline": 327
+        },
+        {
+          "text": "Revision?",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 302.2,
+          "baseline": 384
+        },
+        {
+          "text": "Check which",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 255.66,
+          "baseline": 463
+        },
+        {
+          "text": "revision passed",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 303.42,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-which-revision-static-dark.svg",
+      "bytes": 43927,
+      "static": true,
+      "motion": {
+        "groupCount": 0
+      }
+    },
+    {
+      "repository": "openui-forge-wirebench",
+      "name": "Wirebench",
+      "stars": 0,
+      "purpose": "Replay OpenUI streams",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Wirebench",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 302.2,
+          "baseline": 357
+        },
+        {
+          "text": "Replay OpenUI",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 300.42,
+          "baseline": 463
+        },
+        {
+          "text": "streams",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 163.5,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-openui-forge-wirebench-dark.svg",
+      "bytes": 42051,
+      "static": false,
+      "motion": {
+        "durationSeconds": 4.34,
+        "delaySeconds": -3.151,
+        "actions": {
+          "moving": "translateX(118px)",
+          "accent": "translate(-33px,-28px)",
+          "echo": "scaleX(1.86)"
+        },
+        "groupCount": 3
+      }
+    },
+    {
+      "repository": "openui-forge-wirebench",
+      "name": "Wirebench",
+      "stars": 0,
+      "purpose": "Replay OpenUI streams",
+      "width": 432,
+      "height": 600,
+      "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
+        {
+          "text": "Wirebench",
+          "role": "name",
+          "sourceSize": 56,
+          "displaySize": 16.07,
+          "advanceWidth": 302.2,
+          "baseline": 357
+        },
+        {
+          "text": "Replay OpenUI",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 300.42,
+          "baseline": 463
+        },
+        {
+          "text": "streams",
+          "role": "purpose",
+          "sourceSize": 60,
+          "displaySize": 17.22,
+          "advanceWidth": 163.5,
+          "baseline": 531
+        }
+      ],
+      "filename": "tile-openui-forge-wirebench-static-dark.svg",
+      "bytes": 41264,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -13649,8 +13679,8 @@
       "bytes": 38126,
       "static": false,
       "motion": {
-        "durationSeconds": 4.225,
-        "delaySeconds": -2.832,
+        "durationSeconds": 3.88,
+        "delaySeconds": -0.419,
         "actions": {
           "moving": "translate(-91px,-29px) rotate(-10deg)",
           "accent": "translate(0px,20px)"
@@ -13707,15 +13737,15 @@
       }
     },
     {
-      "repository": "agentcn",
-      "name": "agentcn",
-      "stars": 1,
-      "purpose": "Build agents from recipes",
+      "repository": "bunbite",
+      "name": "BunBite",
+      "stars": 0,
+      "purpose": "Shrink images. Stay local.",
       "width": 432,
       "height": 600,
       "text": [
         {
-          "text": "1",
+          "text": "0",
           "role": "stars",
           "sourceSize": 44,
           "displaySize": 12.63,
@@ -13723,7 +13753,7 @@
           "baseline": 49
         },
         {
-          "text": "agentcn",
+          "text": "BunBite",
           "role": "name",
           "sourceSize": 56,
           "displaySize": 16.07,
@@ -13731,1610 +13761,46 @@
           "baseline": 357
         },
         {
-          "text": "Build agents",
+          "text": "Shrink images.",
           "role": "purpose",
           "sourceSize": 60,
           "displaySize": 17.22,
-          "advanceWidth": 250.2,
+          "advanceWidth": 301.38,
           "baseline": 463
         },
         {
-          "text": "from recipes",
+          "text": "Stay local.",
           "role": "purpose",
           "sourceSize": 60,
           "displaySize": 17.22,
-          "advanceWidth": 247.5,
+          "advanceWidth": 213.6,
           "baseline": 531
         }
       ],
-      "filename": "tile-agentcn-dark.svg",
-      "bytes": 47247,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.765,
-        "delaySeconds": -0.197,
-        "actions": {
-          "moving": "translateY(-26px) rotate(7deg)",
-          "accent": "rotate(-33deg)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "agentcn",
-      "name": "agentcn",
-      "stars": 1,
-      "purpose": "Build agents from recipes",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "agentcn",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 357
-        },
-        {
-          "text": "Build agents",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 250.2,
-          "baseline": 463
-        },
-        {
-          "text": "from recipes",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 247.5,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-agentcn-static-dark.svg",
-      "bytes": 46680,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "ai-doc-gen",
-      "name": "AI Doc Gen",
-      "stars": 1,
-      "purpose": "Turn code into project docs",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "AI Doc Gen",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 335.78,
-          "baseline": 357
-        },
-        {
-          "text": "Turn code into",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 295.02,
-          "baseline": 463
-        },
-        {
-          "text": "project docs",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 242.28,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-ai-doc-gen-dark.svg",
-      "bytes": 37368,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.57,
-        "delaySeconds": -1.984,
-        "actions": {
-          "moving": "translateY(-49px)",
-          "accent": "translateX(89px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "ai-doc-gen",
-      "name": "AI Doc Gen",
-      "stars": 1,
-      "purpose": "Turn code into project docs",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "AI Doc Gen",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 335.78,
-          "baseline": 357
-        },
-        {
-          "text": "Turn code into",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 295.02,
-          "baseline": 463
-        },
-        {
-          "text": "project docs",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 242.28,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-ai-doc-gen-static-dark.svg",
-      "bytes": 36812,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "ai-engineer-jobs",
-      "name": "AI Engineer Jobs",
-      "stars": 1,
-      "purpose": "Find companies hiring for AI",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "AI Engineer",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 369.36,
-          "baseline": 327
-        },
-        {
-          "text": "Jobs",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 134.31,
-          "baseline": 384
-        },
-        {
-          "text": "Find companies",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 311.16,
-          "baseline": 463
-        },
-        {
-          "text": "hiring for AI",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 266.82,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-ai-engineer-jobs-dark.svg",
-      "bytes": 51512,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.11,
-        "delaySeconds": -3.354,
-        "actions": {
-          "moving": "rotate(-14deg)",
-          "accent": "translateY(-59px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "ai-engineer-jobs",
-      "name": "AI Engineer Jobs",
-      "stars": 1,
-      "purpose": "Find companies hiring for AI",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "AI Engineer",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 369.36,
-          "baseline": 327
-        },
-        {
-          "text": "Jobs",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 134.31,
-          "baseline": 384
-        },
-        {
-          "text": "Find companies",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 311.16,
-          "baseline": 463
-        },
-        {
-          "text": "hiring for AI",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 266.82,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-ai-engineer-jobs-static-dark.svg",
-      "bytes": 50959,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "ai-job-hunter",
-      "name": "AI Job Hunter",
-      "stars": 1,
-      "purpose": "Match AI jobs to your skills",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "AI Job",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 327
-        },
-        {
-          "text": "Hunter",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 384
-        },
-        {
-          "text": "Match AI jobs",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 305.16,
-          "baseline": 463
-        },
-        {
-          "text": "to your skills",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 252.72,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-ai-job-hunter-dark.svg",
-      "bytes": 46759,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.65,
-        "delaySeconds": -0.723,
-        "actions": {
-          "moving": "translate(-58px, 33px)",
-          "accent": "scale(1.34)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "ai-job-hunter",
-      "name": "AI Job Hunter",
-      "stars": 1,
-      "purpose": "Match AI jobs to your skills",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "AI Job",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 327
-        },
-        {
-          "text": "Hunter",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 384
-        },
-        {
-          "text": "Match AI jobs",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 305.16,
-          "baseline": 463
-        },
-        {
-          "text": "to your skills",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 252.72,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-ai-job-hunter-static-dark.svg",
-      "bytes": 46203,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "analyzeRepo",
-      "name": "analyzeRepo",
-      "stars": 1,
-      "purpose": "Map a repo for newcomers",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "analyzeRepo",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 369.36,
-          "baseline": 357
-        },
-        {
-          "text": "Map a repo",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 234.12,
-          "baseline": 463
-        },
-        {
-          "text": "for newcomers",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 293.16,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-analyzerepo-dark.svg",
-      "bytes": 41499,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.455,
-        "delaySeconds": -2.584,
-        "actions": {
-          "moving": "translate(-62px, 26px)",
-          "accent": "translateY(-41px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "analyzeRepo",
-      "name": "analyzeRepo",
-      "stars": 1,
-      "purpose": "Map a repo for newcomers",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "analyzeRepo",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 369.36,
-          "baseline": 357
-        },
-        {
-          "text": "Map a repo",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 234.12,
-          "baseline": 463
-        },
-        {
-          "text": "for newcomers",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 293.16,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-analyzerepo-static-dark.svg",
-      "bytes": 40937,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "awesome-agent-skills",
-      "name": "Awesome Agent Skills",
-      "stars": 1,
-      "purpose": "Find skills for coding agents",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Awesome",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 193.07,
-          "baseline": 311
-        },
-        {
-          "text": "Agent",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 137.91,
-          "baseline": 347
-        },
-        {
-          "text": "Skills",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 165.49,
-          "baseline": 383
-        },
-        {
-          "text": "Find skills for",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 277.08,
-          "baseline": 463
-        },
-        {
-          "text": "coding agents",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 278.4,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-awesome-agent-skills-dark.svg",
-      "bytes": 43086,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.995,
-        "delaySeconds": -3.843,
-        "actions": {
-          "moving": "translateY(-38px) rotate(9deg)",
-          "accent": "rotate(-20deg)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "awesome-agent-skills",
-      "name": "Awesome Agent Skills",
-      "stars": 1,
-      "purpose": "Find skills for coding agents",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Awesome",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 193.07,
-          "baseline": 311
-        },
-        {
-          "text": "Agent",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 137.91,
-          "baseline": 347
-        },
-        {
-          "text": "Skills",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 165.49,
-          "baseline": 383
-        },
-        {
-          "text": "Find skills for",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 277.08,
-          "baseline": 463
-        },
-        {
-          "text": "coding agents",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 278.4,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-awesome-agent-skills-static-dark.svg",
-      "bytes": 42519,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "awesome-claude-skills-karanb192",
-      "name": "Awesome Claude Skills",
-      "stars": 1,
-      "purpose": "Browse skills for Claude",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Awesome",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 193.07,
-          "baseline": 311
-        },
-        {
-          "text": "Claude",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 165.49,
-          "baseline": 347
-        },
-        {
-          "text": "Skills",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 165.49,
-          "baseline": 383
-        },
-        {
-          "text": "Browse skills",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 257.16,
-          "baseline": 463
-        },
-        {
-          "text": "for Claude",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 207.06,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-awesome-claude-skills-karanb192-dark.svg",
-      "bytes": 44043,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.8,
-        "delaySeconds": -1.651,
-        "actions": {
-          "moving": "translateX(51px)",
-          "accent": "rotate(21deg)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "awesome-claude-skills-karanb192",
-      "name": "Awesome Claude Skills",
-      "stars": 1,
-      "purpose": "Browse skills for Claude",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Awesome",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 193.07,
-          "baseline": 311
-        },
-        {
-          "text": "Claude",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 165.49,
-          "baseline": 347
-        },
-        {
-          "text": "Skills",
-          "role": "name",
-          "sourceSize": 46,
-          "displaySize": 13.2,
-          "advanceWidth": 165.49,
-          "baseline": 383
-        },
-        {
-          "text": "Browse skills",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 257.16,
-          "baseline": 463
-        },
-        {
-          "text": "for Claude",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 207.06,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-awesome-claude-skills-karanb192-static-dark.svg",
-      "bytes": 43493,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "career-ops",
-      "name": "Career Ops",
-      "stars": 1,
-      "purpose": "Track your job applications",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Career Ops",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 335.78,
-          "baseline": 357
-        },
-        {
-          "text": "Track your job",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 295.02,
-          "baseline": 463
-        },
-        {
-          "text": "applications",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 243.42,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-career-ops-dark.svg",
-      "bytes": 43000,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.34,
-        "delaySeconds": -3.151,
-        "actions": {
-          "moving": "translate(-18px, -38px) rotate(-8deg)",
-          "accent": "translateY(31px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "career-ops",
-      "name": "Career Ops",
-      "stars": 1,
-      "purpose": "Track your job applications",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Career Ops",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 335.78,
-          "baseline": 357
-        },
-        {
-          "text": "Track your job",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 295.02,
-          "baseline": 463
-        },
-        {
-          "text": "applications",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 243.42,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-career-ops-static-dark.svg",
-      "bytes": 42424,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "flutter-examples",
-      "name": "Flutter Examples",
-      "stars": 1,
-      "purpose": "Explore Flutter UI layouts",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Flutter",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 327
-        },
-        {
-          "text": "Examples",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 268.62,
-          "baseline": 384
-        },
-        {
-          "text": "Explore Flutter",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 304.8,
-          "baseline": 463
-        },
-        {
-          "text": "UI layouts",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 209.76,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-flutter-examples-dark.svg",
-      "bytes": 45545,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.88,
-        "delaySeconds": -0.419,
-        "actions": {
-          "moving": "translateX(-73px)",
-          "accent": "translateX(-33px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "flutter-examples",
-      "name": "Flutter Examples",
-      "stars": 1,
-      "purpose": "Explore Flutter UI layouts",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Flutter",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 327
-        },
-        {
-          "text": "Examples",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 268.62,
-          "baseline": 384
-        },
-        {
-          "text": "Explore Flutter",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 304.8,
-          "baseline": 463
-        },
-        {
-          "text": "UI layouts",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 209.76,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-flutter-examples-static-dark.svg",
-      "bytes": 44988,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "kickbacks.ai",
-      "name": "Kickbacks.ai",
-      "stars": 1,
-      "purpose": "Run sponsored status lines",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Kickbacks",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 302.2,
-          "baseline": 327
-        },
-        {
-          "text": ".ai",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 100.73,
-          "baseline": 384
-        },
-        {
-          "text": "Run sponsored",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 296.76,
-          "baseline": 463
-        },
-        {
-          "text": "status lines",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 234.78,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-kickbacks.ai-dark.svg",
-      "bytes": 42005,
+      "filename": "tile-bunbite-dark.svg",
+      "bytes": 45743,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
         "delaySeconds": -2.295,
         "actions": {
-          "moving": "rotate(180deg)",
-          "accent": "translateY(58px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "kickbacks.ai",
-      "name": "Kickbacks.ai",
-      "stars": 1,
-      "purpose": "Run sponsored status lines",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Kickbacks",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 302.2,
-          "baseline": 327
-        },
-        {
-          "text": ".ai",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 100.73,
-          "baseline": 384
-        },
-        {
-          "text": "Run sponsored",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 296.76,
-          "baseline": 463
-        },
-        {
-          "text": "status lines",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 234.78,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-kickbacks.ai-static-dark.svg",
-      "bytes": 41452,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "latent",
-      "name": "Latent",
-      "stars": 1,
-      "purpose": "Learn to code with agents",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Latent",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 357
-        },
-        {
-          "text": "Learn to code",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 278.4,
-          "baseline": 463
-        },
-        {
-          "text": "with agents",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 241.32,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-latent-dark.svg",
-      "bytes": 38134,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.225,
-        "delaySeconds": -3.684,
-        "actions": {
-          "moving": "translateY(-42px) rotate(5deg)",
-          "accent": "rotate(-29deg)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "latent",
-      "name": "Latent",
-      "stars": 1,
-      "purpose": "Learn to code with agents",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Latent",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 357
-        },
-        {
-          "text": "Learn to code",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 278.4,
-          "baseline": 463
-        },
-        {
-          "text": "with agents",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 241.32,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-latent-static-dark.svg",
-      "bytes": 37567,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "openmind",
-      "name": "OpenMind",
-      "stars": 1,
-      "purpose": "Keep AI memory on your device",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "OpenMind",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 268.62,
-          "baseline": 357
-        },
-        {
-          "text": "Keep AI memory",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 327.96,
-          "baseline": 463
-        },
-        {
-          "text": "on your device",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 280.5,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-openmind-dark.svg",
-      "bytes": 47645,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.765,
-        "delaySeconds": -0.956,
-        "actions": {
-          "moving": "rotate(146deg)",
-          "accent": "rotate(-26deg)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "openmind",
-      "name": "OpenMind",
-      "stars": 1,
-      "purpose": "Keep AI memory on your device",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "OpenMind",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 268.62,
-          "baseline": 357
-        },
-        {
-          "text": "Keep AI memory",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 327.96,
-          "baseline": 463
-        },
-        {
-          "text": "on your device",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 280.5,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-openmind-static-dark.svg",
-      "bytes": 47094,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "openui",
-      "name": "OpenUI",
-      "stars": 1,
-      "purpose": "Generate UIs from prompts",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "OpenUI",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 357
-        },
-        {
-          "text": "Generate UIs",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 273.12,
-          "baseline": 463
-        },
-        {
-          "text": "from prompts",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 272.58,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-openui-dark.svg",
-      "bytes": 38462,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.57,
-        "delaySeconds": -2.906,
-        "actions": {
-          "moving": "translate(-58px, 42px)",
-          "accent": "translate(-43px, 23px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "openui",
-      "name": "OpenUI",
-      "stars": 1,
-      "purpose": "Generate UIs from prompts",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "OpenUI",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 357
-        },
-        {
-          "text": "Generate UIs",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 273.12,
-          "baseline": 463
-        },
-        {
-          "text": "from prompts",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 272.58,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-openui-static-dark.svg",
-      "bytes": 37896,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "rea",
-      "name": "REA",
-      "stars": 1,
-      "purpose": "Study how apps work",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "REA",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 100.73,
-          "baseline": 357
-        },
-        {
-          "text": "Study how",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 211.26,
-          "baseline": 463
-        },
-        {
-          "text": "apps work",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 203.7,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-rea-dark.svg",
-      "bytes": 38814,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.11,
-        "delaySeconds": -0.073,
-        "actions": {
-          "moving": "translate(-65px, 17px)",
-          "accent": "translateX(42px)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "rea",
-      "name": "REA",
-      "stars": 1,
-      "purpose": "Study how apps work",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "REA",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 100.73,
-          "baseline": 357
-        },
-        {
-          "text": "Study how",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 211.26,
-          "baseline": 463
-        },
-        {
-          "text": "apps work",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 203.7,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-rea-static-dark.svg",
-      "bytes": 38254,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "simple-turtle-tutorial-for-python",
-      "name": "Python Turtle",
-      "stars": 1,
-      "purpose": "Draw in Python with a turtle",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Python",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 327
-        },
-        {
-          "text": "Turtle",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 384
-        },
-        {
-          "text": "Draw in Python",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 327.66,
-          "baseline": 463
-        },
-        {
-          "text": "with a turtle",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 260.16,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-simple-turtle-tutorial-for-python-dark.svg",
-      "bytes": 44946,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.65,
-        "delaySeconds": -1.459,
-        "actions": {
-          "moving": "translateX(54px)",
-          "accent": "rotate(-30deg)",
-          "echo": "rotate(28deg)"
+          "moving": "translateY(52px)",
+          "accent": "scaleY(.5)",
+          "echo": "translateY(39px)"
         },
         "groupCount": 3
       }
     },
     {
-      "repository": "simple-turtle-tutorial-for-python",
-      "name": "Python Turtle",
-      "stars": 1,
-      "purpose": "Draw in Python with a turtle",
+      "repository": "bunbite",
+      "name": "BunBite",
+      "stars": 0,
+      "purpose": "Shrink images. Stay local.",
       "width": 432,
       "height": 600,
       "text": [
         {
-          "text": "1",
+          "text": "0",
           "role": "stars",
           "sourceSize": 44,
           "displaySize": 12.63,
@@ -15342,63 +13808,7 @@
           "baseline": 49
         },
         {
-          "text": "Python",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 327
-        },
-        {
-          "text": "Turtle",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 384
-        },
-        {
-          "text": "Draw in Python",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 327.66,
-          "baseline": 463
-        },
-        {
-          "text": "with a turtle",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 260.16,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-simple-turtle-tutorial-for-python-static-dark.svg",
-      "bytes": 44167,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "skillss",
-      "name": "Skillss",
-      "stars": 1,
-      "purpose": "Plan and review agent work",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Skillss",
+          "text": "BunBite",
           "role": "name",
           "sourceSize": 56,
           "displaySize": 16.07,
@@ -15406,284 +13816,24 @@
           "baseline": 357
         },
         {
-          "text": "Plan and review",
+          "text": "Shrink images.",
           "role": "purpose",
           "sourceSize": 60,
           "displaySize": 17.22,
-          "advanceWidth": 323.16,
+          "advanceWidth": 301.38,
           "baseline": 463
         },
         {
-          "text": "agent work",
+          "text": "Stay local.",
           "role": "purpose",
           "sourceSize": 60,
           "displaySize": 17.22,
-          "advanceWidth": 226.26,
+          "advanceWidth": 213.6,
           "baseline": 531
         }
       ],
-      "filename": "tile-skillss-dark.svg",
-      "bytes": 36802,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.455,
-        "delaySeconds": -3.483,
-        "actions": {
-          "moving": "translateY(-46px) rotate(-6deg)",
-          "accent": "translateY(-29px) rotate(12deg)"
-        },
-        "groupCount": 2
-      }
-    },
-    {
-      "repository": "skillss",
-      "name": "Skillss",
-      "stars": 1,
-      "purpose": "Plan and review agent work",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "Skillss",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 357
-        },
-        {
-          "text": "Plan and review",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 323.16,
-          "baseline": 463
-        },
-        {
-          "text": "agent work",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 226.26,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-skillss-static-dark.svg",
-      "bytes": 36217,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "T3MP3ST",
-      "name": "T3MP3ST",
-      "stars": 1,
-      "purpose": "Multi-agent testing",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "T3MP3ST",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 357
-        },
-        {
-          "text": "Multi-agent",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 242.58,
-          "baseline": 463
-        },
-        {
-          "text": "testing",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 141.0,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-t3mp3st-dark.svg",
-      "bytes": 30688,
-      "static": false,
-      "motion": {
-        "durationSeconds": 3.995,
-        "delaySeconds": -0.654,
-        "actions": {
-          "moving": "translate(-14px, 37px)",
-          "accent": "translateX(28px)",
-          "echo": "translate(-10px, 25px)"
-        },
-        "groupCount": 3
-      }
-    },
-    {
-      "repository": "T3MP3ST",
-      "name": "T3MP3ST",
-      "stars": 1,
-      "purpose": "Multi-agent testing",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "T3MP3ST",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 235.05,
-          "baseline": 357
-        },
-        {
-          "text": "Multi-agent",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 242.58,
-          "baseline": 463
-        },
-        {
-          "text": "testing",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 141.0,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-t3mp3st-static-dark.svg",
-      "bytes": 29892,
-      "static": true,
-      "motion": {
-        "groupCount": 0
-      }
-    },
-    {
-      "repository": "uisfx",
-      "name": "UI SFX",
-      "stars": 1,
-      "purpose": "Add sounds to UI controls",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "UI SFX",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 357
-        },
-        {
-          "text": "Add sounds to",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 285.48,
-          "baseline": 463
-        },
-        {
-          "text": "UI controls",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 232.68,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-uisfx-dark.svg",
-      "bytes": 33129,
-      "static": false,
-      "motion": {
-        "durationSeconds": 4.8,
-        "delaySeconds": -2.619,
-        "actions": {
-          "moving": "translateX(36px)",
-          "accent": "translateX(19px)",
-          "echo": "rotate(-10deg)"
-        },
-        "groupCount": 3
-      }
-    },
-    {
-      "repository": "uisfx",
-      "name": "UI SFX",
-      "stars": 1,
-      "purpose": "Add sounds to UI controls",
-      "width": 432,
-      "height": 600,
-      "text": [
-        {
-          "text": "1",
-          "role": "stars",
-          "sourceSize": 44,
-          "displaySize": 12.63,
-          "advanceWidth": 26.38,
-          "baseline": 49
-        },
-        {
-          "text": "UI SFX",
-          "role": "name",
-          "sourceSize": 56,
-          "displaySize": 16.07,
-          "advanceWidth": 201.47,
-          "baseline": 357
-        },
-        {
-          "text": "Add sounds to",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 285.48,
-          "baseline": 463
-        },
-        {
-          "text": "UI controls",
-          "role": "purpose",
-          "sourceSize": 60,
-          "displaySize": 17.22,
-          "advanceWidth": 232.68,
-          "baseline": 531
-        }
-      ],
-      "filename": "tile-uisfx-static-dark.svg",
-      "bytes": 32347,
+      "filename": "tile-bunbite-static-dark.svg",
+      "bytes": 44966,
       "static": true,
       "motion": {
         "groupCount": 0

@@ -7,7 +7,7 @@ from datetime import date
 from pathlib import Path
 import argparse, hashlib, html, json, math, random, re
 
-import collections_art, labs_art, projects_art, studio_art, tools_art
+import collections_art, creative_art, labs_art, projects_art, studio_art, tools_art, workshop_art
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -484,6 +484,7 @@ def star_stamp(ident, c, g, stars):
 
 # Clearance for the star stamp, including the widest moving poses.
 ART_PLACEMENT = {
+    'patchbay': (0, 19, 1),
     'planning-with-files': (12, 27, .94),
     'OpenMark': (0, 15, 1),
     'plan-it': (0, 15, 1),
@@ -594,7 +595,7 @@ def update_footer(gallery, artists, check):
     recorded=date.fromisoformat(gallery['date'])
     stamp=f'{recorded.day} {recorded:%B %Y}'
     lines=['', f'<sub>GitHub stars on {stamp}. Select a sketch to open the repository.</sub>', '']
-    for group,summary in [('featured',''),('more','More of my projects'),('forks','Starred forks')]:
+    for group,summary in [('featured',''),('more','More of my projects'),('hidden_gems','Hidden gems')]:
         if summary:
             lines.extend(['<details>',f'<summary><strong>{summary} ({len(gallery[group])})</strong></summary>',''])
         lines.append('<p align="center">')
@@ -610,10 +611,10 @@ def main():
     parser.add_argument('--check', action='store_true',help='Check the generated files without writing')
     check=parser.parse_args().check
     gallery=json.loads((ROOT/'gallery.json').read_text(encoding='utf-8'))
-    repos=[(repo,n) for group in ('featured','more','forks') for repo,n in gallery[group].items()]
+    repos=[(repo,n) for group in ('featured','more','hidden_gems') for repo,n in gallery[group].items()]
     artists={}
     for items,artist in [(SKETCHES,draw)]+[(m.SKETCHES,m.draw) for m in (
-            tools_art,studio_art,projects_art,collections_art,labs_art)]:
+            tools_art,studio_art,projects_art,creative_art,workshop_art)]:
         for item in items:
             if item[0] in artists:
                 raise ValueError(f'Duplicate drawing for {item[0]}')
@@ -627,7 +628,13 @@ def main():
     filenames={m['filename'] for m in manifest}
     if len(filenames)!=len(manifest):
         raise ValueError('Two drawings have the same filename')
-    if filenames!={p.name for p in ROOT.glob('tile-*.svg')}:
+    # Keep retired artwork available at its existing URLs, outside the gallery.
+    retired = {
+        f'tile-{item[0].lower()}{suffix}-{theme}.svg'
+        for module in (collections_art, labs_art) for item in module.SKETCHES
+        for suffix in ('', '-static') for theme in THEMES
+    }
+    if filenames!={p.name for p in ROOT.glob('tile-*.svg') if p.name not in retired}:
         raise ValueError('Unexpected SVG inventory. Review unreferenced drawings before proceeding.')
     info=dict(displayWidth=DISPLAY_WIDTH,displayHeight=round(DISPLAY_WIDTH*H/W,2),
               recorded=gallery['date'],files=manifest)
