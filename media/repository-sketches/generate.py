@@ -472,18 +472,14 @@ def motion_css(actions, index):
 
 def star_stamp(ident, c, g, stars):
     stamp = Pencil(ident+'-stamp',c)
-    if not stars:
-        for i in range(3):
-            stamp.line(29,28+i*8,74,32+i*8,c['soft'],1.8,.4)
-        return ''.join(stamp.parts)
     pts = []
     for i in range(10):
         angle = math.pi*i/5 - 1.68
-        r = 19 if i%2==0 else 9
+        r = 20 if i%2==0 else 10
         pts.append((40+math.cos(angle)*r,36+math.sin(angle)*r))
-    stamp.poly(pts,fill=c['orange'],color=c['ink'],width=2.6,fill_opacity='.93')
+    stamp.poly(pts,fill='#efa934' if stars else c['paper'],color=c['ink'],width=3,fill_opacity='1')
     text = f'{stars/1000:.1f}k' if stars>=1000 else str(stars)
-    return ''.join(stamp.parts)+g.line('mono',text,40,48,c['ink'],'stars',left=65)
+    return ''.join(stamp.parts)+g.line('mono',text,44,49,c['ink'],'stars',left=64)
 
 
 # Clearance for the star stamp, including the widest moving poses.
@@ -541,7 +537,7 @@ def create(item, artist, theme, index, stars, check):
     for txt,y in zip(lines,bases,strict=True):
         labels+=g.line('hand',txt,60,y,c['ink'],'purpose')
     css,duration,delay=motion_css(actions,index)
-    star_label=f" · {stars:,} {'star' if stars==1 else 'stars'}" if stars else ''
+    star_label=f" · {stars:,} {'star' if stars==1 else 'stars'}"
     header=(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" '
             f'viewBox="0 0 {W} {H}" role="img" aria-labelledby="title desc">'
             f'<title id="title">{esc(name+star_label)}</title><desc id="desc">{esc(purpose)}</desc>'
@@ -561,19 +557,30 @@ def create(item, artist, theme, index, stars, check):
             dict(**common,filename=staticname,bytes=len(static.encode()),static=True,motion=dict(groupCount=0))]
 
 
+def asset_url(filename):
+    # The profile is served independently of the files on GitHub's image CDN.
+    # Give a changed drawing a new browser cache key, stable for LF and CRLF.
+    content=(ROOT/filename).read_text(encoding='utf-8')
+    version=hashlib.sha256(content.encode()).hexdigest()[:12]
+    return ('https://raw.githubusercontent.com/OthmanAdi/OthmanAdi/refs/heads/main/'
+            f'media/repository-sketches/{filename}?v={version}')
+
+
 def link(item, stars):
     repo,_,_,lines,_,_=item
     slug=ASSET_NAMES.get(repo,repo.lower())
-    path=f'./media/repository-sketches/tile-{slug}'
+    path=f'tile-{slug}'
     label=esc(f"{repo} · {' '.join(lines)}")
-    count=f" · {stars:,} {'star' if stars==1 else 'stars'}" if stars else ''
+    count=f" · {stars:,} {'star' if stars==1 else 'stars'}"
     srcs=[]
     for static in (True,False):
         for theme in ('dark','light'):
             media=('(prefers-reduced-motion: reduce) and ' if static else '')+f'(prefers-color-scheme: {theme})'
-            srcs.append(f'<source media="{media}" srcset="{path}{"-static" if static else ""}-{theme}.svg">')
+            filename=f'{path}{"-static" if static else ""}-{theme}.svg'
+            srcs.append(f'<source media="{media}" srcset="{asset_url(filename)}">')
+    fallback=asset_url(f'{path}-light.svg')
     return (f'<a href="https://github.com/OthmanAdi/{repo}" title="{label}{count}"><picture>'
-            +''.join(srcs)+f'<img src="{path}-light.svg" width="{DISPLAY_WIDTH}" alt="{label}{count}"></picture></a>')
+            +''.join(srcs)+f'<img src="{fallback}" width="{DISPLAY_WIDTH}" alt="{label}{count}"></picture></a>')
 
 
 def update_footer(gallery, artists, check):

@@ -11,6 +11,7 @@ Planning with Files passed 28,000 GitHub stars in the November 2026 snapshot.
 
 | Project | What it does | Open it |
 |---|---|---|
+| [md-audio](https://github.com/OthmanAdi/md-audio) | Read Markdown aloud on your device or export a folder of WAV files. | [Open the reader](https://othmanadi.github.io/md-audio/) · [Windows release](https://github.com/OthmanAdi/md-audio/releases/latest) |
 | [zero-to](https://github.com/OthmanAdi/zero-to) | An agent skill that researches a topic, checks resources and builds an interactive learning roadmap. | [Live gallery](https://othmanadi.github.io/zero-to/gallery/) |
 | [Bookmark Bookshelf](https://github.com/OthmanAdi/bookmark-bookshelf) | Local-first bookmark and reading software, with saved links represented as books. | [Live app](https://othmanadi.github.io/bookmark-bookshelf/) |
 | [sketchy](https://github.com/OthmanAdi/sketchy) | Hand-drawn slides, charts and teaching explainers as self-contained HTML, with export tools. Demo figures in its gallery are fictional examples. | [Live examples](https://othmanadi.github.io/sketchy/) |

@@ -24,7 +24,9 @@
     "YouTube-Clipper": 6,
     "appwrite-keepalive": 5,
     "commit-fm": 5,
-    "kickbacks-kit": 5,
+    "kickbacks-kit": 5
+  },
+  "more": {
     "agent-blueprint": 3,
     "bookmark-bookshelf": 3,
     "chronos": 3,
@@ -36,9 +38,7 @@
     "Mystic-Portfolio": 2,
     "pr-perfect": 2,
     "sketchy": 2,
-    "vibe-skills": 2
-  },
-  "more": {
+    "vibe-skills": 2,
     "12-days-of-claude-widgets": 1,
     "ai-model-directory-router-rs": 1,
     "casebound": 1,

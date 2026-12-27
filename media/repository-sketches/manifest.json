@@ -14,10 +14,10 @@
         {
           "text": "28.8k",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 119.92,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 131.91,
+          "baseline": 49
         },
         {
           "text": "Planning",
@@ -53,7 +53,7 @@
         }
       ],
       "filename": "tile-planning-with-files-light.svg",
-      "bytes": 49387,
+      "bytes": 49380,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -77,10 +77,10 @@
         {
           "text": "28.8k",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 119.92,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 131.91,
+          "baseline": 49
         },
         {
           "text": "Planning",
@@ -116,7 +116,7 @@
         }
       ],
       "filename": "tile-planning-with-files-static-light.svg",
-      "bytes": 48607,
+      "bytes": 48600,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -133,10 +133,10 @@
         {
           "text": "69",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Plandeck",
@@ -164,7 +164,7 @@
         }
       ],
       "filename": "tile-plandeck-light.svg",
-      "bytes": 39837,
+      "bytes": 39835,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -187,10 +187,10 @@
         {
           "text": "69",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Plandeck",
@@ -218,7 +218,7 @@
         }
       ],
       "filename": "tile-plandeck-static-light.svg",
-      "bytes": 39252,
+      "bytes": 39250,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -235,10 +235,10 @@
         {
           "text": "32",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "PromptFusion",
@@ -266,7 +266,7 @@
         }
       ],
       "filename": "tile-promptfusion-light.svg",
-      "bytes": 51576,
+      "bytes": 51570,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -290,10 +290,10 @@
         {
           "text": "32",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "PromptFusion",
@@ -321,7 +321,7 @@
         }
       ],
       "filename": "tile-promptfusion-static-light.svg",
-      "bytes": 50790,
+      "bytes": 50784,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -338,10 +338,10 @@
         {
           "text": "32",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Codebase",
@@ -385,7 +385,7 @@
         }
       ],
       "filename": "tile-codebase-knowledge-builder-light.svg",
-      "bytes": 47400,
+      "bytes": 47392,
       "static": false,
       "motion": {
         "durationSeconds": 4.8,
@@ -408,10 +408,10 @@
         {
           "text": "32",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Codebase",
@@ -455,7 +455,7 @@
         }
       ],
       "filename": "tile-codebase-knowledge-builder-static-light.svg",
-      "bytes": 46807,
+      "bytes": 46799,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -472,10 +472,10 @@
         {
           "text": "30",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "OpenUI",
@@ -542,10 +542,10 @@
         {
           "text": "30",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "OpenUI",
@@ -606,10 +606,10 @@
         {
           "text": "29",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Planning",
@@ -645,7 +645,7 @@
         }
       ],
       "filename": "tile-planning-with-teams-light.svg",
-      "bytes": 46169,
+      "bytes": 46166,
       "static": false,
       "motion": {
         "durationSeconds": 3.88,
@@ -669,10 +669,10 @@
         {
           "text": "29",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Planning",
@@ -708,7 +708,7 @@
         }
       ],
       "filename": "tile-planning-with-teams-static-light.svg",
-      "bytes": 45360,
+      "bytes": 45357,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -725,10 +725,10 @@
         {
           "text": "28",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "LangSmith",
@@ -764,7 +764,7 @@
         }
       ],
       "filename": "tile-langsmith-fetch-light.svg",
-      "bytes": 41026,
+      "bytes": 41024,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
@@ -787,10 +787,10 @@
         {
           "text": "28",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "LangSmith",
@@ -826,7 +826,7 @@
         }
       ],
       "filename": "tile-langsmith-fetch-static-light.svg",
-      "bytes": 40475,
+      "bytes": 40473,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -843,10 +843,10 @@
         {
           "text": "28",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "ResearchClaw",
@@ -882,7 +882,7 @@
         }
       ],
       "filename": "tile-researchclaw-skill-light.svg",
-      "bytes": 58035,
+      "bytes": 58031,
       "static": false,
       "motion": {
         "durationSeconds": 4.225,
@@ -905,10 +905,10 @@
         {
           "text": "28",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "ResearchClaw",
@@ -944,7 +944,7 @@
         }
       ],
       "filename": "tile-researchclaw-skill-static-light.svg",
-      "bytes": 57486,
+      "bytes": 57482,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -961,10 +961,10 @@
         {
           "text": "26",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Loophole",
@@ -992,7 +992,7 @@
         }
       ],
       "filename": "tile-loophole-light.svg",
-      "bytes": 39654,
+      "bytes": 39649,
       "static": false,
       "motion": {
         "durationSeconds": 3.765,
@@ -1016,10 +1016,10 @@
         {
           "text": "26",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Loophole",
@@ -1047,7 +1047,7 @@
         }
       ],
       "filename": "tile-loophole-static-light.svg",
-      "bytes": 38832,
+      "bytes": 38827,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -1064,10 +1064,10 @@
         {
           "text": "22",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Barbers",
@@ -1103,7 +1103,7 @@
         }
       ],
       "filename": "tile-barbersbuddies-light.svg",
-      "bytes": 44759,
+      "bytes": 44755,
       "static": false,
       "motion": {
         "durationSeconds": 4.57,
@@ -1126,10 +1126,10 @@
         {
           "text": "22",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Barbers",
@@ -1165,7 +1165,7 @@
         }
       ],
       "filename": "tile-barbersbuddies-static-light.svg",
-      "bytes": 44186,
+      "bytes": 44182,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -1182,10 +1182,10 @@
         {
           "text": "20",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "AI Docs",
@@ -1221,7 +1221,7 @@
         }
       ],
       "filename": "tile-ai-docs-copier-light.svg",
-      "bytes": 45864,
+      "bytes": 45863,
       "static": false,
       "motion": {
         "durationSeconds": 4.11,
@@ -1244,10 +1244,10 @@
         {
           "text": "20",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "AI Docs",
@@ -1283,7 +1283,7 @@
         }
       ],
       "filename": "tile-ai-docs-copier-static-light.svg",
-      "bytes": 45308,
+      "bytes": 45307,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -1300,10 +1300,10 @@
         {
           "text": "14",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Humanizer",
@@ -1339,7 +1339,7 @@
         }
       ],
       "filename": "tile-humanizer-semitic-light.svg",
-      "bytes": 46291,
+      "bytes": 46282,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -1362,10 +1362,10 @@
         {
           "text": "14",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Humanizer",
@@ -1401,7 +1401,7 @@
         }
       ],
       "filename": "tile-humanizer-semitic-static-light.svg",
-      "bytes": 45727,
+      "bytes": 45718,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -1418,10 +1418,10 @@
         {
           "text": "14",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "MDDesign",
@@ -1449,7 +1449,7 @@
         }
       ],
       "filename": "tile-mddesign-light.svg",
-      "bytes": 39790,
+      "bytes": 39787,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -1472,10 +1472,10 @@
         {
           "text": "14",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "MDDesign",
@@ -1503,7 +1503,7 @@
         }
       ],
       "filename": "tile-mddesign-static-light.svg",
-      "bytes": 39220,
+      "bytes": 39217,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -1520,10 +1520,10 @@
         {
           "text": "13",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "OthmanAdi",
@@ -1551,7 +1551,7 @@
         }
       ],
       "filename": "tile-othmanadi-light.svg",
-      "bytes": 51889,
+      "bytes": 51887,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -1574,10 +1574,10 @@
         {
           "text": "13",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "OthmanAdi",
@@ -1605,7 +1605,7 @@
         }
       ],
       "filename": "tile-othmanadi-static-light.svg",
-      "bytes": 51340,
+      "bytes": 51338,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -1622,10 +1622,10 @@
         {
           "text": "12",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Skill Deck",
@@ -1653,7 +1653,7 @@
         }
       ],
       "filename": "tile-skill-deck-light.svg",
-      "bytes": 38070,
+      "bytes": 38062,
       "static": false,
       "motion": {
         "durationSeconds": 4.8,
@@ -1677,10 +1677,10 @@
         {
           "text": "12",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Skill Deck",
@@ -1708,7 +1708,7 @@
         }
       ],
       "filename": "tile-skill-deck-static-light.svg",
-      "bytes": 37273,
+      "bytes": 37265,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -1725,10 +1725,10 @@
         {
           "text": "11",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "OpenMark",
@@ -1764,7 +1764,7 @@
         }
       ],
       "filename": "tile-openmark-light.svg",
-      "bytes": 44873,
+      "bytes": 44864,
       "static": false,
       "motion": {
         "durationSeconds": 4.34,
@@ -1787,10 +1787,10 @@
         {
           "text": "11",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "OpenMark",
@@ -1826,7 +1826,7 @@
         }
       ],
       "filename": "tile-openmark-static-light.svg",
-      "bytes": 44325,
+      "bytes": 44316,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -1843,10 +1843,10 @@
         {
           "text": "10",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Plan It",
@@ -1874,7 +1874,7 @@
         }
       ],
       "filename": "tile-plan-it-light.svg",
-      "bytes": 45714,
+      "bytes": 45712,
       "static": false,
       "motion": {
         "durationSeconds": 3.88,
@@ -1897,10 +1897,10 @@
         {
           "text": "10",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Plan It",
@@ -1928,7 +1928,7 @@
         }
       ],
       "filename": "tile-plan-it-static-light.svg",
-      "bytes": 45157,
+      "bytes": 45155,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -1945,10 +1945,10 @@
         {
           "text": "9",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Cowork",
@@ -1984,7 +1984,7 @@
         }
       ],
       "filename": "tile-cowork-workflows-light.svg",
-      "bytes": 43524,
+      "bytes": 43521,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
@@ -2007,10 +2007,10 @@
         {
           "text": "9",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Cowork",
@@ -2046,7 +2046,7 @@
         }
       ],
       "filename": "tile-cowork-workflows-static-light.svg",
-      "bytes": 42950,
+      "bytes": 42947,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -2063,10 +2063,10 @@
         {
           "text": "8",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Startsteps",
@@ -2110,7 +2110,7 @@
         }
       ],
       "filename": "tile-startstepsstartertemplate-light.svg",
-      "bytes": 40587,
+      "bytes": 40582,
       "static": false,
       "motion": {
         "durationSeconds": 4.225,
@@ -2133,10 +2133,10 @@
         {
           "text": "8",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Startsteps",
@@ -2180,7 +2180,7 @@
         }
       ],
       "filename": "tile-startstepsstartertemplate-static-light.svg",
-      "bytes": 40030,
+      "bytes": 40025,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -2197,10 +2197,10 @@
         {
           "text": "6",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Code Memory",
@@ -2236,7 +2236,7 @@
         }
       ],
       "filename": "tile-code-memory-router-light.svg",
-      "bytes": 44386,
+      "bytes": 44374,
       "static": false,
       "motion": {
         "durationSeconds": 3.765,
@@ -2259,10 +2259,10 @@
         {
           "text": "6",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Code Memory",
@@ -2298,7 +2298,7 @@
         }
       ],
       "filename": "tile-code-memory-router-static-light.svg",
-      "bytes": 43835,
+      "bytes": 43823,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -2315,10 +2315,10 @@
         {
           "text": "6",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "YouTube",
@@ -2354,7 +2354,7 @@
         }
       ],
       "filename": "tile-youtube-clipper-light.svg",
-      "bytes": 50566,
+      "bytes": 50562,
       "static": false,
       "motion": {
         "durationSeconds": 4.57,
@@ -2377,10 +2377,10 @@
         {
           "text": "6",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "YouTube",
@@ -2416,7 +2416,7 @@
         }
       ],
       "filename": "tile-youtube-clipper-static-light.svg",
-      "bytes": 49996,
+      "bytes": 49992,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -2433,10 +2433,10 @@
         {
           "text": "5",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Appwrite",
@@ -2472,7 +2472,7 @@
         }
       ],
       "filename": "tile-appwrite-keepalive-light.svg",
-      "bytes": 45431,
+      "bytes": 45423,
       "static": false,
       "motion": {
         "durationSeconds": 4.11,
@@ -2495,10 +2495,10 @@
         {
           "text": "5",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Appwrite",
@@ -2534,7 +2534,7 @@
         }
       ],
       "filename": "tile-appwrite-keepalive-static-light.svg",
-      "bytes": 44880,
+      "bytes": 44872,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -2551,10 +2551,10 @@
         {
           "text": "5",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Commit FM",
@@ -2582,7 +2582,7 @@
         }
       ],
       "filename": "tile-commit-fm-light.svg",
-      "bytes": 45160,
+      "bytes": 45154,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -2606,10 +2606,10 @@
         {
           "text": "5",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Commit FM",
@@ -2637,7 +2637,7 @@
         }
       ],
       "filename": "tile-commit-fm-static-light.svg",
-      "bytes": 44381,
+      "bytes": 44375,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -2654,10 +2654,10 @@
         {
           "text": "5",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Kickbacks",
@@ -2693,7 +2693,7 @@
         }
       ],
       "filename": "tile-kickbacks-kit-light.svg",
-      "bytes": 42420,
+      "bytes": 42419,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -2716,10 +2716,10 @@
         {
           "text": "5",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Kickbacks",
@@ -2755,7 +2755,7 @@
         }
       ],
       "filename": "tile-kickbacks-kit-static-light.svg",
-      "bytes": 41832,
+      "bytes": 41831,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -2772,10 +2772,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Agent",
@@ -2811,7 +2811,7 @@
         }
       ],
       "filename": "tile-agent-blueprint-light.svg",
-      "bytes": 54843,
+      "bytes": 54840,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -2834,10 +2834,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Agent",
@@ -2873,7 +2873,7 @@
         }
       ],
       "filename": "tile-agent-blueprint-static-light.svg",
-      "bytes": 54293,
+      "bytes": 54290,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -2890,10 +2890,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Bookmark",
@@ -2929,7 +2929,7 @@
         }
       ],
       "filename": "tile-bookmark-bookshelf-light.svg",
-      "bytes": 52473,
+      "bytes": 52469,
       "static": false,
       "motion": {
         "durationSeconds": 4.8,
@@ -2952,10 +2952,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Bookmark",
@@ -2991,7 +2991,7 @@
         }
       ],
       "filename": "tile-bookmark-bookshelf-static-light.svg",
-      "bytes": 51907,
+      "bytes": 51903,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -3008,10 +3008,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "chronos",
@@ -3039,7 +3039,7 @@
         }
       ],
       "filename": "tile-chronos-light.svg",
-      "bytes": 38002,
+      "bytes": 37999,
       "static": false,
       "motion": {
         "durationSeconds": 4.34,
@@ -3062,10 +3062,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "chronos",
@@ -3093,7 +3093,7 @@
         }
       ],
       "filename": "tile-chronos-static-light.svg",
-      "bytes": 37452,
+      "bytes": 37449,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -3110,10 +3110,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Open",
@@ -3157,7 +3157,7 @@
         }
       ],
       "filename": "tile-open-responses-agent-skill-light.svg",
-      "bytes": 51152,
+      "bytes": 51146,
       "static": false,
       "motion": {
         "durationSeconds": 3.88,
@@ -3180,10 +3180,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Open",
@@ -3227,7 +3227,7 @@
         }
       ],
       "filename": "tile-open-responses-agent-skill-static-light.svg",
-      "bytes": 50571,
+      "bytes": 50565,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -3244,10 +3244,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "APEX",
@@ -3275,7 +3275,7 @@
         }
       ],
       "filename": "tile-apex-light.svg",
-      "bytes": 40173,
+      "bytes": 40176,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
@@ -3298,10 +3298,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "APEX",
@@ -3329,7 +3329,7 @@
         }
       ],
       "filename": "tile-apex-static-light.svg",
-      "bytes": 39615,
+      "bytes": 39618,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -3346,10 +3346,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Awesome",
@@ -3385,7 +3385,7 @@
         }
       ],
       "filename": "tile-awesome-here-now-light.svg",
-      "bytes": 41088,
+      "bytes": 41085,
       "static": false,
       "motion": {
         "durationSeconds": 4.225,
@@ -3409,10 +3409,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Awesome",
@@ -3448,7 +3448,7 @@
         }
       ],
       "filename": "tile-awesome-here-now-static-light.svg",
-      "bytes": 40308,
+      "bytes": 40305,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -3465,10 +3465,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Council",
@@ -3496,7 +3496,7 @@
         }
       ],
       "filename": "tile-named-council-light.svg",
-      "bytes": 37541,
+      "bytes": 37539,
       "static": false,
       "motion": {
         "durationSeconds": 3.765,
@@ -3519,10 +3519,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Council",
@@ -3550,7 +3550,7 @@
         }
       ],
       "filename": "tile-named-council-static-light.svg",
-      "bytes": 36956,
+      "bytes": 36954,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -3567,10 +3567,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "haircut",
@@ -3598,7 +3598,7 @@
         }
       ],
       "filename": "tile-haircut-light.svg",
-      "bytes": 46322,
+      "bytes": 46317,
       "static": false,
       "motion": {
         "durationSeconds": 4.57,
@@ -3622,10 +3622,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "haircut",
@@ -3653,7 +3653,7 @@
         }
       ],
       "filename": "tile-haircut-static-light.svg",
-      "bytes": 45526,
+      "bytes": 45521,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -3670,10 +3670,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Mystic",
@@ -3709,7 +3709,7 @@
         }
       ],
       "filename": "tile-mystic-portfolio-light.svg",
-      "bytes": 50383,
+      "bytes": 50378,
       "static": false,
       "motion": {
         "durationSeconds": 4.11,
@@ -3732,10 +3732,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Mystic",
@@ -3771,7 +3771,7 @@
         }
       ],
       "filename": "tile-mystic-portfolio-static-light.svg",
-      "bytes": 49810,
+      "bytes": 49805,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -3788,10 +3788,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "PR Perfect",
@@ -3819,7 +3819,7 @@
         }
       ],
       "filename": "tile-pr-perfect-light.svg",
-      "bytes": 48107,
+      "bytes": 48100,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -3842,10 +3842,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "PR Perfect",
@@ -3873,7 +3873,7 @@
         }
       ],
       "filename": "tile-pr-perfect-static-light.svg",
-      "bytes": 47558,
+      "bytes": 47551,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -3890,10 +3890,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Sketchy",
@@ -3921,7 +3921,7 @@
         }
       ],
       "filename": "tile-sketchy-light.svg",
-      "bytes": 37165,
+      "bytes": 37163,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -3944,10 +3944,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Sketchy",
@@ -3975,7 +3975,7 @@
         }
       ],
       "filename": "tile-sketchy-static-light.svg",
-      "bytes": 36598,
+      "bytes": 36596,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -3992,10 +3992,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Vibe Skills",
@@ -4023,7 +4023,7 @@
         }
       ],
       "filename": "tile-vibe-skills-light.svg",
-      "bytes": 42033,
+      "bytes": 42028,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -4047,10 +4047,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Vibe Skills",
@@ -4078,7 +4078,7 @@
         }
       ],
       "filename": "tile-vibe-skills-static-light.svg",
-      "bytes": 41242,
+      "bytes": 41237,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -4095,10 +4095,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "12 Days of",
@@ -4142,7 +4142,7 @@
         }
       ],
       "filename": "tile-12-days-of-claude-widgets-light.svg",
-      "bytes": 43359,
+      "bytes": 43358,
       "static": false,
       "motion": {
         "durationSeconds": 4.8,
@@ -4165,10 +4165,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "12 Days of",
@@ -4212,7 +4212,7 @@
         }
       ],
       "filename": "tile-12-days-of-claude-widgets-static-light.svg",
-      "bytes": 42792,
+      "bytes": 42791,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -4229,10 +4229,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Model",
@@ -4268,7 +4268,7 @@
         }
       ],
       "filename": "tile-ai-model-directory-router-rs-light.svg",
-      "bytes": 41187,
+      "bytes": 41183,
       "static": false,
       "motion": {
         "durationSeconds": 4.34,
@@ -4291,10 +4291,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Model",
@@ -4330,7 +4330,7 @@
         }
       ],
       "filename": "tile-ai-model-directory-router-rs-static-light.svg",
-      "bytes": 40630,
+      "bytes": 40626,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -4347,10 +4347,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "casebound",
@@ -4378,7 +4378,7 @@
         }
       ],
       "filename": "tile-casebound-light.svg",
-      "bytes": 43479,
+      "bytes": 43477,
       "static": false,
       "motion": {
         "durationSeconds": 3.88,
@@ -4401,10 +4401,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "casebound",
@@ -4432,7 +4432,7 @@
         }
       ],
       "filename": "tile-casebound-static-light.svg",
-      "bytes": 42923,
+      "bytes": 42921,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -4449,10 +4449,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Contractor",
@@ -4488,7 +4488,7 @@
         }
       ],
       "filename": "tile-contractor-first-execution-light.svg",
-      "bytes": 40856,
+      "bytes": 40851,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
@@ -4511,10 +4511,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Contractor",
@@ -4550,7 +4550,7 @@
         }
       ],
       "filename": "tile-contractor-first-execution-static-light.svg",
-      "bytes": 40292,
+      "bytes": 40287,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -4567,10 +4567,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "gandalf",
@@ -4598,7 +4598,7 @@
         }
       ],
       "filename": "tile-gandalf-light.svg",
-      "bytes": 41143,
+      "bytes": 41138,
       "static": false,
       "motion": {
         "durationSeconds": 4.225,
@@ -4621,10 +4621,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "gandalf",
@@ -4652,7 +4652,7 @@
         }
       ],
       "filename": "tile-gandalf-static-light.svg",
-      "bytes": 40584,
+      "bytes": 40579,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -4669,10 +4669,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "gmira",
@@ -4700,7 +4700,7 @@
         }
       ],
       "filename": "tile-gmira-light.svg",
-      "bytes": 40260,
+      "bytes": 40256,
       "static": false,
       "motion": {
         "durationSeconds": 3.765,
@@ -4723,10 +4723,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "gmira",
@@ -4754,7 +4754,7 @@
         }
       ],
       "filename": "tile-gmira-static-light.svg",
-      "bytes": 39710,
+      "bytes": 39706,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -4771,10 +4771,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "hf-exit",
@@ -4802,7 +4802,7 @@
         }
       ],
       "filename": "tile-hf-exit-light.svg",
-      "bytes": 44465,
+      "bytes": 44458,
       "static": false,
       "motion": {
         "durationSeconds": 4.57,
@@ -4825,10 +4825,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "hf-exit",
@@ -4856,7 +4856,7 @@
         }
       ],
       "filename": "tile-hf-exit-static-light.svg",
-      "bytes": 43900,
+      "bytes": 43893,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -4873,10 +4873,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "INDEX",
@@ -4904,7 +4904,7 @@
         }
       ],
       "filename": "tile-index-light.svg",
-      "bytes": 42408,
+      "bytes": 42403,
       "static": false,
       "motion": {
         "durationSeconds": 4.11,
@@ -4928,10 +4928,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "INDEX",
@@ -4959,7 +4959,7 @@
         }
       ],
       "filename": "tile-index-static-light.svg",
-      "bytes": 41616,
+      "bytes": 41611,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -4976,10 +4976,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "LangGraph",
@@ -5015,7 +5015,7 @@
         }
       ],
       "filename": "tile-langgraph-checkpoint-neo4j-js-light.svg",
-      "bytes": 52604,
+      "bytes": 52607,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -5038,10 +5038,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "LangGraph",
@@ -5077,7 +5077,7 @@
         }
       ],
       "filename": "tile-langgraph-checkpoint-neo4j-js-static-light.svg",
-      "bytes": 52039,
+      "bytes": 52042,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -5094,10 +5094,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Laravel",
@@ -5133,7 +5133,7 @@
         }
       ],
       "filename": "tile-laravel-task-management-system-light.svg",
-      "bytes": 39308,
+      "bytes": 39297,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -5156,10 +5156,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Laravel",
@@ -5195,7 +5195,7 @@
         }
       ],
       "filename": "tile-laravel-task-management-system-static-light.svg",
-      "bytes": 38745,
+      "bytes": 38734,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -5212,10 +5212,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Motion",
@@ -5251,7 +5251,7 @@
         }
       ],
       "filename": "tile-motion-day-3-cursor-and-tabs-light.svg",
-      "bytes": 38972,
+      "bytes": 38970,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -5274,10 +5274,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Motion",
@@ -5313,7 +5313,7 @@
         }
       ],
       "filename": "tile-motion-day-3-cursor-and-tabs-static-light.svg",
-      "bytes": 38407,
+      "bytes": 38405,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -5330,10 +5330,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Schema",
@@ -5369,7 +5369,7 @@
         }
       ],
       "filename": "tile-schema-architect-light.svg",
-      "bytes": 44832,
+      "bytes": 44828,
       "static": false,
       "motion": {
         "durationSeconds": 4.8,
@@ -5392,10 +5392,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Schema",
@@ -5431,7 +5431,7 @@
         }
       ],
       "filename": "tile-schema-architect-static-light.svg",
-      "bytes": 44276,
+      "bytes": 44272,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -5448,10 +5448,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "swarm",
@@ -5479,7 +5479,7 @@
         }
       ],
       "filename": "tile-swarm-light.svg",
-      "bytes": 47102,
+      "bytes": 47094,
       "static": false,
       "motion": {
         "durationSeconds": 4.34,
@@ -5503,10 +5503,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "swarm",
@@ -5534,7 +5534,7 @@
         }
       ],
       "filename": "tile-swarm-static-light.svg",
-      "bytes": 46260,
+      "bytes": 46252,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -5551,10 +5551,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Todo List",
@@ -5590,7 +5590,7 @@
         }
       ],
       "filename": "tile-todolistlaravel-light.svg",
-      "bytes": 43261,
+      "bytes": 43252,
       "static": false,
       "motion": {
         "durationSeconds": 3.88,
@@ -5613,10 +5613,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Todo List",
@@ -5652,7 +5652,7 @@
         }
       ],
       "filename": "tile-todolistlaravel-static-light.svg",
-      "bytes": 42697,
+      "bytes": 42688,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -5666,6 +5666,14 @@
       "width": 432,
       "height": 600,
       "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
         {
           "text": "BunBite",
           "role": "name",
@@ -5692,7 +5700,7 @@
         }
       ],
       "filename": "tile-bunbite-light.svg",
-      "bytes": 45321,
+      "bytes": 45743,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
@@ -5713,6 +5721,14 @@
       "width": 432,
       "height": 600,
       "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
         {
           "text": "BunBite",
           "role": "name",
@@ -5739,7 +5755,7 @@
         }
       ],
       "filename": "tile-bunbite-static-light.svg",
-      "bytes": 44544,
+      "bytes": 44966,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -5753,6 +5769,14 @@
       "width": 432,
       "height": 600,
       "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
         {
           "text": "StateAssure",
           "role": "name",
@@ -5779,7 +5803,7 @@
         }
       ],
       "filename": "tile-stateassure-light.svg",
-      "bytes": 37704,
+      "bytes": 38126,
       "static": false,
       "motion": {
         "durationSeconds": 4.225,
@@ -5799,6 +5823,14 @@
       "width": 432,
       "height": 600,
       "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
         {
           "text": "StateAssure",
           "role": "name",
@@ -5825,7 +5857,7 @@
         }
       ],
       "filename": "tile-stateassure-static-light.svg",
-      "bytes": 37125,
+      "bytes": 37547,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -5842,10 +5874,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "agentcn",
@@ -5873,7 +5905,7 @@
         }
       ],
       "filename": "tile-agentcn-light.svg",
-      "bytes": 47253,
+      "bytes": 47247,
       "static": false,
       "motion": {
         "durationSeconds": 3.765,
@@ -5896,10 +5928,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "agentcn",
@@ -5927,7 +5959,7 @@
         }
       ],
       "filename": "tile-agentcn-static-light.svg",
-      "bytes": 46686,
+      "bytes": 46680,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -5944,10 +5976,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Doc Gen",
@@ -5975,7 +6007,7 @@
         }
       ],
       "filename": "tile-ai-doc-gen-light.svg",
-      "bytes": 37370,
+      "bytes": 37368,
       "static": false,
       "motion": {
         "durationSeconds": 4.57,
@@ -5998,10 +6030,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Doc Gen",
@@ -6029,7 +6061,7 @@
         }
       ],
       "filename": "tile-ai-doc-gen-static-light.svg",
-      "bytes": 36814,
+      "bytes": 36812,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -6046,10 +6078,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Engineer",
@@ -6085,7 +6117,7 @@
         }
       ],
       "filename": "tile-ai-engineer-jobs-light.svg",
-      "bytes": 51519,
+      "bytes": 51512,
       "static": false,
       "motion": {
         "durationSeconds": 4.11,
@@ -6108,10 +6140,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Engineer",
@@ -6147,7 +6179,7 @@
         }
       ],
       "filename": "tile-ai-engineer-jobs-static-light.svg",
-      "bytes": 50966,
+      "bytes": 50959,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -6164,10 +6196,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Job",
@@ -6203,7 +6235,7 @@
         }
       ],
       "filename": "tile-ai-job-hunter-light.svg",
-      "bytes": 46763,
+      "bytes": 46759,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -6226,10 +6258,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Job",
@@ -6265,7 +6297,7 @@
         }
       ],
       "filename": "tile-ai-job-hunter-static-light.svg",
-      "bytes": 46207,
+      "bytes": 46203,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -6282,10 +6314,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "analyzeRepo",
@@ -6313,7 +6345,7 @@
         }
       ],
       "filename": "tile-analyzerepo-light.svg",
-      "bytes": 41505,
+      "bytes": 41499,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -6336,10 +6368,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "analyzeRepo",
@@ -6367,7 +6399,7 @@
         }
       ],
       "filename": "tile-analyzerepo-static-light.svg",
-      "bytes": 40943,
+      "bytes": 40937,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -6384,10 +6416,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Awesome",
@@ -6431,7 +6463,7 @@
         }
       ],
       "filename": "tile-awesome-agent-skills-light.svg",
-      "bytes": 43093,
+      "bytes": 43086,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -6454,10 +6486,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Awesome",
@@ -6501,7 +6533,7 @@
         }
       ],
       "filename": "tile-awesome-agent-skills-static-light.svg",
-      "bytes": 42526,
+      "bytes": 42519,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -6518,10 +6550,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Awesome",
@@ -6565,7 +6597,7 @@
         }
       ],
       "filename": "tile-awesome-claude-skills-karanb192-light.svg",
-      "bytes": 44052,
+      "bytes": 44043,
       "static": false,
       "motion": {
         "durationSeconds": 4.8,
@@ -6588,10 +6620,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Awesome",
@@ -6635,7 +6667,7 @@
         }
       ],
       "filename": "tile-awesome-claude-skills-karanb192-static-light.svg",
-      "bytes": 43502,
+      "bytes": 43493,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -6652,10 +6684,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Career Ops",
@@ -6683,7 +6715,7 @@
         }
       ],
       "filename": "tile-career-ops-light.svg",
-      "bytes": 43002,
+      "bytes": 43000,
       "static": false,
       "motion": {
         "durationSeconds": 4.34,
@@ -6706,10 +6738,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Career Ops",
@@ -6737,7 +6769,7 @@
         }
       ],
       "filename": "tile-career-ops-static-light.svg",
-      "bytes": 42426,
+      "bytes": 42424,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -6754,10 +6786,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Flutter",
@@ -6793,7 +6825,7 @@
         }
       ],
       "filename": "tile-flutter-examples-light.svg",
-      "bytes": 45543,
+      "bytes": 45545,
       "static": false,
       "motion": {
         "durationSeconds": 3.88,
@@ -6816,10 +6848,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Flutter",
@@ -6855,7 +6887,7 @@
         }
       ],
       "filename": "tile-flutter-examples-static-light.svg",
-      "bytes": 44986,
+      "bytes": 44988,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -6872,10 +6904,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Kickbacks",
@@ -6911,7 +6943,7 @@
         }
       ],
       "filename": "tile-kickbacks.ai-light.svg",
-      "bytes": 42002,
+      "bytes": 42005,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
@@ -6934,10 +6966,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Kickbacks",
@@ -6973,7 +7005,7 @@
         }
       ],
       "filename": "tile-kickbacks.ai-static-light.svg",
-      "bytes": 41449,
+      "bytes": 41452,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -6990,10 +7022,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Latent",
@@ -7021,7 +7053,7 @@
         }
       ],
       "filename": "tile-latent-light.svg",
-      "bytes": 38135,
+      "bytes": 38134,
       "static": false,
       "motion": {
         "durationSeconds": 4.225,
@@ -7044,10 +7076,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Latent",
@@ -7075,7 +7107,7 @@
         }
       ],
       "filename": "tile-latent-static-light.svg",
-      "bytes": 37568,
+      "bytes": 37567,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -7092,10 +7124,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "OpenMind",
@@ -7123,7 +7155,7 @@
         }
       ],
       "filename": "tile-openmind-light.svg",
-      "bytes": 47648,
+      "bytes": 47645,
       "static": false,
       "motion": {
         "durationSeconds": 3.765,
@@ -7146,10 +7178,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "OpenMind",
@@ -7177,7 +7209,7 @@
         }
       ],
       "filename": "tile-openmind-static-light.svg",
-      "bytes": 47097,
+      "bytes": 47094,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -7194,10 +7226,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "OpenUI",
@@ -7225,7 +7257,7 @@
         }
       ],
       "filename": "tile-openui-light.svg",
-      "bytes": 38464,
+      "bytes": 38462,
       "static": false,
       "motion": {
         "durationSeconds": 4.57,
@@ -7248,10 +7280,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "OpenUI",
@@ -7279,7 +7311,7 @@
         }
       ],
       "filename": "tile-openui-static-light.svg",
-      "bytes": 37898,
+      "bytes": 37896,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -7296,10 +7328,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "REA",
@@ -7327,7 +7359,7 @@
         }
       ],
       "filename": "tile-rea-light.svg",
-      "bytes": 38815,
+      "bytes": 38814,
       "static": false,
       "motion": {
         "durationSeconds": 4.11,
@@ -7350,10 +7382,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "REA",
@@ -7381,7 +7413,7 @@
         }
       ],
       "filename": "tile-rea-static-light.svg",
-      "bytes": 38255,
+      "bytes": 38254,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -7398,10 +7430,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Python",
@@ -7437,7 +7469,7 @@
         }
       ],
       "filename": "tile-simple-turtle-tutorial-for-python-light.svg",
-      "bytes": 44947,
+      "bytes": 44946,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -7461,10 +7493,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Python",
@@ -7500,7 +7532,7 @@
         }
       ],
       "filename": "tile-simple-turtle-tutorial-for-python-static-light.svg",
-      "bytes": 44168,
+      "bytes": 44167,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -7517,10 +7549,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Skillss",
@@ -7548,7 +7580,7 @@
         }
       ],
       "filename": "tile-skillss-light.svg",
-      "bytes": 36808,
+      "bytes": 36802,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -7571,10 +7603,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Skillss",
@@ -7602,7 +7634,7 @@
         }
       ],
       "filename": "tile-skillss-static-light.svg",
-      "bytes": 36223,
+      "bytes": 36217,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -7619,10 +7651,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "T3MP3ST",
@@ -7650,7 +7682,7 @@
         }
       ],
       "filename": "tile-t3mp3st-light.svg",
-      "bytes": 30691,
+      "bytes": 30688,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -7674,10 +7706,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "T3MP3ST",
@@ -7705,7 +7737,7 @@
         }
       ],
       "filename": "tile-t3mp3st-static-light.svg",
-      "bytes": 29895,
+      "bytes": 29892,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -7722,10 +7754,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "UI SFX",
@@ -7777,10 +7809,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "UI SFX",
@@ -7825,10 +7857,10 @@
         {
           "text": "28.8k",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 119.92,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 131.91,
+          "baseline": 49
         },
         {
           "text": "Planning",
@@ -7864,7 +7896,7 @@
         }
       ],
       "filename": "tile-planning-with-files-dark.svg",
-      "bytes": 49387,
+      "bytes": 49380,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -7888,10 +7920,10 @@
         {
           "text": "28.8k",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 119.92,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 131.91,
+          "baseline": 49
         },
         {
           "text": "Planning",
@@ -7927,7 +7959,7 @@
         }
       ],
       "filename": "tile-planning-with-files-static-dark.svg",
-      "bytes": 48607,
+      "bytes": 48600,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -7944,10 +7976,10 @@
         {
           "text": "69",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Plandeck",
@@ -7975,7 +8007,7 @@
         }
       ],
       "filename": "tile-plandeck-dark.svg",
-      "bytes": 39837,
+      "bytes": 39835,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -7998,10 +8030,10 @@
         {
           "text": "69",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Plandeck",
@@ -8029,7 +8061,7 @@
         }
       ],
       "filename": "tile-plandeck-static-dark.svg",
-      "bytes": 39252,
+      "bytes": 39250,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -8046,10 +8078,10 @@
         {
           "text": "32",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "PromptFusion",
@@ -8077,7 +8109,7 @@
         }
       ],
       "filename": "tile-promptfusion-dark.svg",
-      "bytes": 51576,
+      "bytes": 51570,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -8101,10 +8133,10 @@
         {
           "text": "32",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "PromptFusion",
@@ -8132,7 +8164,7 @@
         }
       ],
       "filename": "tile-promptfusion-static-dark.svg",
-      "bytes": 50790,
+      "bytes": 50784,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -8149,10 +8181,10 @@
         {
           "text": "32",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Codebase",
@@ -8196,7 +8228,7 @@
         }
       ],
       "filename": "tile-codebase-knowledge-builder-dark.svg",
-      "bytes": 47400,
+      "bytes": 47392,
       "static": false,
       "motion": {
         "durationSeconds": 4.8,
@@ -8219,10 +8251,10 @@
         {
           "text": "32",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Codebase",
@@ -8266,7 +8298,7 @@
         }
       ],
       "filename": "tile-codebase-knowledge-builder-static-dark.svg",
-      "bytes": 46807,
+      "bytes": 46799,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -8283,10 +8315,10 @@
         {
           "text": "30",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "OpenUI",
@@ -8353,10 +8385,10 @@
         {
           "text": "30",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "OpenUI",
@@ -8417,10 +8449,10 @@
         {
           "text": "29",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Planning",
@@ -8456,7 +8488,7 @@
         }
       ],
       "filename": "tile-planning-with-teams-dark.svg",
-      "bytes": 46169,
+      "bytes": 46166,
       "static": false,
       "motion": {
         "durationSeconds": 3.88,
@@ -8480,10 +8512,10 @@
         {
           "text": "29",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Planning",
@@ -8519,7 +8551,7 @@
         }
       ],
       "filename": "tile-planning-with-teams-static-dark.svg",
-      "bytes": 45360,
+      "bytes": 45357,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -8536,10 +8568,10 @@
         {
           "text": "28",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "LangSmith",
@@ -8575,7 +8607,7 @@
         }
       ],
       "filename": "tile-langsmith-fetch-dark.svg",
-      "bytes": 41026,
+      "bytes": 41024,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
@@ -8598,10 +8630,10 @@
         {
           "text": "28",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "LangSmith",
@@ -8637,7 +8669,7 @@
         }
       ],
       "filename": "tile-langsmith-fetch-static-dark.svg",
-      "bytes": 40475,
+      "bytes": 40473,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -8654,10 +8686,10 @@
         {
           "text": "28",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "ResearchClaw",
@@ -8693,7 +8725,7 @@
         }
       ],
       "filename": "tile-researchclaw-skill-dark.svg",
-      "bytes": 58035,
+      "bytes": 58031,
       "static": false,
       "motion": {
         "durationSeconds": 4.225,
@@ -8716,10 +8748,10 @@
         {
           "text": "28",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "ResearchClaw",
@@ -8755,7 +8787,7 @@
         }
       ],
       "filename": "tile-researchclaw-skill-static-dark.svg",
-      "bytes": 57486,
+      "bytes": 57482,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -8772,10 +8804,10 @@
         {
           "text": "26",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Loophole",
@@ -8803,7 +8835,7 @@
         }
       ],
       "filename": "tile-loophole-dark.svg",
-      "bytes": 39654,
+      "bytes": 39649,
       "static": false,
       "motion": {
         "durationSeconds": 3.765,
@@ -8827,10 +8859,10 @@
         {
           "text": "26",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Loophole",
@@ -8858,7 +8890,7 @@
         }
       ],
       "filename": "tile-loophole-static-dark.svg",
-      "bytes": 38832,
+      "bytes": 38827,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -8875,10 +8907,10 @@
         {
           "text": "22",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Barbers",
@@ -8914,7 +8946,7 @@
         }
       ],
       "filename": "tile-barbersbuddies-dark.svg",
-      "bytes": 44759,
+      "bytes": 44755,
       "static": false,
       "motion": {
         "durationSeconds": 4.57,
@@ -8937,10 +8969,10 @@
         {
           "text": "22",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Barbers",
@@ -8976,7 +9008,7 @@
         }
       ],
       "filename": "tile-barbersbuddies-static-dark.svg",
-      "bytes": 44186,
+      "bytes": 44182,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -8993,10 +9025,10 @@
         {
           "text": "20",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "AI Docs",
@@ -9032,7 +9064,7 @@
         }
       ],
       "filename": "tile-ai-docs-copier-dark.svg",
-      "bytes": 45864,
+      "bytes": 45863,
       "static": false,
       "motion": {
         "durationSeconds": 4.11,
@@ -9055,10 +9087,10 @@
         {
           "text": "20",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "AI Docs",
@@ -9094,7 +9126,7 @@
         }
       ],
       "filename": "tile-ai-docs-copier-static-dark.svg",
-      "bytes": 45308,
+      "bytes": 45307,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -9111,10 +9143,10 @@
         {
           "text": "14",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Humanizer",
@@ -9150,7 +9182,7 @@
         }
       ],
       "filename": "tile-humanizer-semitic-dark.svg",
-      "bytes": 46291,
+      "bytes": 46282,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -9173,10 +9205,10 @@
         {
           "text": "14",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Humanizer",
@@ -9212,7 +9244,7 @@
         }
       ],
       "filename": "tile-humanizer-semitic-static-dark.svg",
-      "bytes": 45727,
+      "bytes": 45718,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -9229,10 +9261,10 @@
         {
           "text": "14",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "MDDesign",
@@ -9260,7 +9292,7 @@
         }
       ],
       "filename": "tile-mddesign-dark.svg",
-      "bytes": 39790,
+      "bytes": 39787,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -9283,10 +9315,10 @@
         {
           "text": "14",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "MDDesign",
@@ -9314,7 +9346,7 @@
         }
       ],
       "filename": "tile-mddesign-static-dark.svg",
-      "bytes": 39220,
+      "bytes": 39217,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -9331,10 +9363,10 @@
         {
           "text": "13",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "OthmanAdi",
@@ -9362,7 +9394,7 @@
         }
       ],
       "filename": "tile-othmanadi-dark.svg",
-      "bytes": 51889,
+      "bytes": 51887,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -9385,10 +9417,10 @@
         {
           "text": "13",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "OthmanAdi",
@@ -9416,7 +9448,7 @@
         }
       ],
       "filename": "tile-othmanadi-static-dark.svg",
-      "bytes": 51340,
+      "bytes": 51338,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -9433,10 +9465,10 @@
         {
           "text": "12",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Skill Deck",
@@ -9464,7 +9496,7 @@
         }
       ],
       "filename": "tile-skill-deck-dark.svg",
-      "bytes": 38070,
+      "bytes": 38062,
       "static": false,
       "motion": {
         "durationSeconds": 4.8,
@@ -9488,10 +9520,10 @@
         {
           "text": "12",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Skill Deck",
@@ -9519,7 +9551,7 @@
         }
       ],
       "filename": "tile-skill-deck-static-dark.svg",
-      "bytes": 37273,
+      "bytes": 37265,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -9536,10 +9568,10 @@
         {
           "text": "11",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "OpenMark",
@@ -9575,7 +9607,7 @@
         }
       ],
       "filename": "tile-openmark-dark.svg",
-      "bytes": 44873,
+      "bytes": 44864,
       "static": false,
       "motion": {
         "durationSeconds": 4.34,
@@ -9598,10 +9630,10 @@
         {
           "text": "11",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "OpenMark",
@@ -9637,7 +9669,7 @@
         }
       ],
       "filename": "tile-openmark-static-dark.svg",
-      "bytes": 44325,
+      "bytes": 44316,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -9654,10 +9686,10 @@
         {
           "text": "10",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Plan It",
@@ -9685,7 +9717,7 @@
         }
       ],
       "filename": "tile-plan-it-dark.svg",
-      "bytes": 45714,
+      "bytes": 45712,
       "static": false,
       "motion": {
         "durationSeconds": 3.88,
@@ -9708,10 +9740,10 @@
         {
           "text": "10",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 47.97,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 52.77,
+          "baseline": 49
         },
         {
           "text": "Plan It",
@@ -9739,7 +9771,7 @@
         }
       ],
       "filename": "tile-plan-it-static-dark.svg",
-      "bytes": 45157,
+      "bytes": 45155,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -9756,10 +9788,10 @@
         {
           "text": "9",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Cowork",
@@ -9795,7 +9827,7 @@
         }
       ],
       "filename": "tile-cowork-workflows-dark.svg",
-      "bytes": 43524,
+      "bytes": 43521,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
@@ -9818,10 +9850,10 @@
         {
           "text": "9",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Cowork",
@@ -9857,7 +9889,7 @@
         }
       ],
       "filename": "tile-cowork-workflows-static-dark.svg",
-      "bytes": 42950,
+      "bytes": 42947,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -9874,10 +9906,10 @@
         {
           "text": "8",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Startsteps",
@@ -9921,7 +9953,7 @@
         }
       ],
       "filename": "tile-startstepsstartertemplate-dark.svg",
-      "bytes": 40587,
+      "bytes": 40582,
       "static": false,
       "motion": {
         "durationSeconds": 4.225,
@@ -9944,10 +9976,10 @@
         {
           "text": "8",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Startsteps",
@@ -9991,7 +10023,7 @@
         }
       ],
       "filename": "tile-startstepsstartertemplate-static-dark.svg",
-      "bytes": 40030,
+      "bytes": 40025,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -10008,10 +10040,10 @@
         {
           "text": "6",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Code Memory",
@@ -10047,7 +10079,7 @@
         }
       ],
       "filename": "tile-code-memory-router-dark.svg",
-      "bytes": 44386,
+      "bytes": 44374,
       "static": false,
       "motion": {
         "durationSeconds": 3.765,
@@ -10070,10 +10102,10 @@
         {
           "text": "6",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Code Memory",
@@ -10109,7 +10141,7 @@
         }
       ],
       "filename": "tile-code-memory-router-static-dark.svg",
-      "bytes": 43835,
+      "bytes": 43823,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -10126,10 +10158,10 @@
         {
           "text": "6",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "YouTube",
@@ -10165,7 +10197,7 @@
         }
       ],
       "filename": "tile-youtube-clipper-dark.svg",
-      "bytes": 50566,
+      "bytes": 50562,
       "static": false,
       "motion": {
         "durationSeconds": 4.57,
@@ -10188,10 +10220,10 @@
         {
           "text": "6",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "YouTube",
@@ -10227,7 +10259,7 @@
         }
       ],
       "filename": "tile-youtube-clipper-static-dark.svg",
-      "bytes": 49996,
+      "bytes": 49992,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -10244,10 +10276,10 @@
         {
           "text": "5",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Appwrite",
@@ -10283,7 +10315,7 @@
         }
       ],
       "filename": "tile-appwrite-keepalive-dark.svg",
-      "bytes": 45431,
+      "bytes": 45423,
       "static": false,
       "motion": {
         "durationSeconds": 4.11,
@@ -10306,10 +10338,10 @@
         {
           "text": "5",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Appwrite",
@@ -10345,7 +10377,7 @@
         }
       ],
       "filename": "tile-appwrite-keepalive-static-dark.svg",
-      "bytes": 44880,
+      "bytes": 44872,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -10362,10 +10394,10 @@
         {
           "text": "5",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Commit FM",
@@ -10393,7 +10425,7 @@
         }
       ],
       "filename": "tile-commit-fm-dark.svg",
-      "bytes": 45160,
+      "bytes": 45154,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -10417,10 +10449,10 @@
         {
           "text": "5",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Commit FM",
@@ -10448,7 +10480,7 @@
         }
       ],
       "filename": "tile-commit-fm-static-dark.svg",
-      "bytes": 44381,
+      "bytes": 44375,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -10465,10 +10497,10 @@
         {
           "text": "5",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Kickbacks",
@@ -10504,7 +10536,7 @@
         }
       ],
       "filename": "tile-kickbacks-kit-dark.svg",
-      "bytes": 42420,
+      "bytes": 42419,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -10527,10 +10559,10 @@
         {
           "text": "5",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Kickbacks",
@@ -10566,7 +10598,7 @@
         }
       ],
       "filename": "tile-kickbacks-kit-static-dark.svg",
-      "bytes": 41832,
+      "bytes": 41831,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -10583,10 +10615,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Agent",
@@ -10622,7 +10654,7 @@
         }
       ],
       "filename": "tile-agent-blueprint-dark.svg",
-      "bytes": 54843,
+      "bytes": 54840,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -10645,10 +10677,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Agent",
@@ -10684,7 +10716,7 @@
         }
       ],
       "filename": "tile-agent-blueprint-static-dark.svg",
-      "bytes": 54293,
+      "bytes": 54290,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -10701,10 +10733,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Bookmark",
@@ -10740,7 +10772,7 @@
         }
       ],
       "filename": "tile-bookmark-bookshelf-dark.svg",
-      "bytes": 52473,
+      "bytes": 52469,
       "static": false,
       "motion": {
         "durationSeconds": 4.8,
@@ -10763,10 +10795,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Bookmark",
@@ -10802,7 +10834,7 @@
         }
       ],
       "filename": "tile-bookmark-bookshelf-static-dark.svg",
-      "bytes": 51907,
+      "bytes": 51903,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -10819,10 +10851,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "chronos",
@@ -10850,7 +10882,7 @@
         }
       ],
       "filename": "tile-chronos-dark.svg",
-      "bytes": 38002,
+      "bytes": 37999,
       "static": false,
       "motion": {
         "durationSeconds": 4.34,
@@ -10873,10 +10905,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "chronos",
@@ -10904,7 +10936,7 @@
         }
       ],
       "filename": "tile-chronos-static-dark.svg",
-      "bytes": 37452,
+      "bytes": 37449,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -10921,10 +10953,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Open",
@@ -10968,7 +11000,7 @@
         }
       ],
       "filename": "tile-open-responses-agent-skill-dark.svg",
-      "bytes": 51152,
+      "bytes": 51146,
       "static": false,
       "motion": {
         "durationSeconds": 3.88,
@@ -10991,10 +11023,10 @@
         {
           "text": "3",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Open",
@@ -11038,7 +11070,7 @@
         }
       ],
       "filename": "tile-open-responses-agent-skill-static-dark.svg",
-      "bytes": 50571,
+      "bytes": 50565,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -11055,10 +11087,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "APEX",
@@ -11086,7 +11118,7 @@
         }
       ],
       "filename": "tile-apex-dark.svg",
-      "bytes": 40173,
+      "bytes": 40176,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
@@ -11109,10 +11141,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "APEX",
@@ -11140,7 +11172,7 @@
         }
       ],
       "filename": "tile-apex-static-dark.svg",
-      "bytes": 39615,
+      "bytes": 39618,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -11157,10 +11189,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Awesome",
@@ -11196,7 +11228,7 @@
         }
       ],
       "filename": "tile-awesome-here-now-dark.svg",
-      "bytes": 41088,
+      "bytes": 41085,
       "static": false,
       "motion": {
         "durationSeconds": 4.225,
@@ -11220,10 +11252,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Awesome",
@@ -11259,7 +11291,7 @@
         }
       ],
       "filename": "tile-awesome-here-now-static-dark.svg",
-      "bytes": 40308,
+      "bytes": 40305,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -11276,10 +11308,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Council",
@@ -11307,7 +11339,7 @@
         }
       ],
       "filename": "tile-named-council-dark.svg",
-      "bytes": 37541,
+      "bytes": 37539,
       "static": false,
       "motion": {
         "durationSeconds": 3.765,
@@ -11330,10 +11362,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Council",
@@ -11361,7 +11393,7 @@
         }
       ],
       "filename": "tile-named-council-static-dark.svg",
-      "bytes": 36956,
+      "bytes": 36954,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -11378,10 +11410,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "haircut",
@@ -11409,7 +11441,7 @@
         }
       ],
       "filename": "tile-haircut-dark.svg",
-      "bytes": 46322,
+      "bytes": 46317,
       "static": false,
       "motion": {
         "durationSeconds": 4.57,
@@ -11433,10 +11465,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "haircut",
@@ -11464,7 +11496,7 @@
         }
       ],
       "filename": "tile-haircut-static-dark.svg",
-      "bytes": 45526,
+      "bytes": 45521,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -11481,10 +11513,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Mystic",
@@ -11520,7 +11552,7 @@
         }
       ],
       "filename": "tile-mystic-portfolio-dark.svg",
-      "bytes": 50383,
+      "bytes": 50378,
       "static": false,
       "motion": {
         "durationSeconds": 4.11,
@@ -11543,10 +11575,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Mystic",
@@ -11582,7 +11614,7 @@
         }
       ],
       "filename": "tile-mystic-portfolio-static-dark.svg",
-      "bytes": 49810,
+      "bytes": 49805,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -11599,10 +11631,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "PR Perfect",
@@ -11630,7 +11662,7 @@
         }
       ],
       "filename": "tile-pr-perfect-dark.svg",
-      "bytes": 48107,
+      "bytes": 48100,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -11653,10 +11685,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "PR Perfect",
@@ -11684,7 +11716,7 @@
         }
       ],
       "filename": "tile-pr-perfect-static-dark.svg",
-      "bytes": 47558,
+      "bytes": 47551,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -11701,10 +11733,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Sketchy",
@@ -11732,7 +11764,7 @@
         }
       ],
       "filename": "tile-sketchy-dark.svg",
-      "bytes": 37165,
+      "bytes": 37163,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -11755,10 +11787,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Sketchy",
@@ -11786,7 +11818,7 @@
         }
       ],
       "filename": "tile-sketchy-static-dark.svg",
-      "bytes": 36598,
+      "bytes": 36596,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -11803,10 +11835,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Vibe Skills",
@@ -11834,7 +11866,7 @@
         }
       ],
       "filename": "tile-vibe-skills-dark.svg",
-      "bytes": 42033,
+      "bytes": 42028,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -11858,10 +11890,10 @@
         {
           "text": "2",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Vibe Skills",
@@ -11889,7 +11921,7 @@
         }
       ],
       "filename": "tile-vibe-skills-static-dark.svg",
-      "bytes": 41242,
+      "bytes": 41237,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -11906,10 +11938,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "12 Days of",
@@ -11953,7 +11985,7 @@
         }
       ],
       "filename": "tile-12-days-of-claude-widgets-dark.svg",
-      "bytes": 43359,
+      "bytes": 43358,
       "static": false,
       "motion": {
         "durationSeconds": 4.8,
@@ -11976,10 +12008,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "12 Days of",
@@ -12023,7 +12055,7 @@
         }
       ],
       "filename": "tile-12-days-of-claude-widgets-static-dark.svg",
-      "bytes": 42792,
+      "bytes": 42791,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -12040,10 +12072,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Model",
@@ -12079,7 +12111,7 @@
         }
       ],
       "filename": "tile-ai-model-directory-router-rs-dark.svg",
-      "bytes": 41187,
+      "bytes": 41183,
       "static": false,
       "motion": {
         "durationSeconds": 4.34,
@@ -12102,10 +12134,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Model",
@@ -12141,7 +12173,7 @@
         }
       ],
       "filename": "tile-ai-model-directory-router-rs-static-dark.svg",
-      "bytes": 40630,
+      "bytes": 40626,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -12158,10 +12190,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "casebound",
@@ -12189,7 +12221,7 @@
         }
       ],
       "filename": "tile-casebound-dark.svg",
-      "bytes": 43479,
+      "bytes": 43477,
       "static": false,
       "motion": {
         "durationSeconds": 3.88,
@@ -12212,10 +12244,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "casebound",
@@ -12243,7 +12275,7 @@
         }
       ],
       "filename": "tile-casebound-static-dark.svg",
-      "bytes": 42923,
+      "bytes": 42921,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -12260,10 +12292,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Contractor",
@@ -12299,7 +12331,7 @@
         }
       ],
       "filename": "tile-contractor-first-execution-dark.svg",
-      "bytes": 40856,
+      "bytes": 40851,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
@@ -12322,10 +12354,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Contractor",
@@ -12361,7 +12393,7 @@
         }
       ],
       "filename": "tile-contractor-first-execution-static-dark.svg",
-      "bytes": 40292,
+      "bytes": 40287,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -12378,10 +12410,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "gandalf",
@@ -12409,7 +12441,7 @@
         }
       ],
       "filename": "tile-gandalf-dark.svg",
-      "bytes": 41143,
+      "bytes": 41138,
       "static": false,
       "motion": {
         "durationSeconds": 4.225,
@@ -12432,10 +12464,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "gandalf",
@@ -12463,7 +12495,7 @@
         }
       ],
       "filename": "tile-gandalf-static-dark.svg",
-      "bytes": 40584,
+      "bytes": 40579,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -12480,10 +12512,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "gmira",
@@ -12511,7 +12543,7 @@
         }
       ],
       "filename": "tile-gmira-dark.svg",
-      "bytes": 40260,
+      "bytes": 40256,
       "static": false,
       "motion": {
         "durationSeconds": 3.765,
@@ -12534,10 +12566,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "gmira",
@@ -12565,7 +12597,7 @@
         }
       ],
       "filename": "tile-gmira-static-dark.svg",
-      "bytes": 39710,
+      "bytes": 39706,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -12582,10 +12614,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "hf-exit",
@@ -12613,7 +12645,7 @@
         }
       ],
       "filename": "tile-hf-exit-dark.svg",
-      "bytes": 44465,
+      "bytes": 44458,
       "static": false,
       "motion": {
         "durationSeconds": 4.57,
@@ -12636,10 +12668,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "hf-exit",
@@ -12667,7 +12699,7 @@
         }
       ],
       "filename": "tile-hf-exit-static-dark.svg",
-      "bytes": 43900,
+      "bytes": 43893,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -12684,10 +12716,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "INDEX",
@@ -12715,7 +12747,7 @@
         }
       ],
       "filename": "tile-index-dark.svg",
-      "bytes": 42408,
+      "bytes": 42403,
       "static": false,
       "motion": {
         "durationSeconds": 4.11,
@@ -12739,10 +12771,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "INDEX",
@@ -12770,7 +12802,7 @@
         }
       ],
       "filename": "tile-index-static-dark.svg",
-      "bytes": 41616,
+      "bytes": 41611,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -12787,10 +12819,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "LangGraph",
@@ -12826,7 +12858,7 @@
         }
       ],
       "filename": "tile-langgraph-checkpoint-neo4j-js-dark.svg",
-      "bytes": 52604,
+      "bytes": 52607,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -12849,10 +12881,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "LangGraph",
@@ -12888,7 +12920,7 @@
         }
       ],
       "filename": "tile-langgraph-checkpoint-neo4j-js-static-dark.svg",
-      "bytes": 52039,
+      "bytes": 52042,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -12905,10 +12937,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Laravel",
@@ -12944,7 +12976,7 @@
         }
       ],
       "filename": "tile-laravel-task-management-system-dark.svg",
-      "bytes": 39308,
+      "bytes": 39297,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -12967,10 +12999,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Laravel",
@@ -13006,7 +13038,7 @@
         }
       ],
       "filename": "tile-laravel-task-management-system-static-dark.svg",
-      "bytes": 38745,
+      "bytes": 38734,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -13023,10 +13055,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Motion",
@@ -13062,7 +13094,7 @@
         }
       ],
       "filename": "tile-motion-day-3-cursor-and-tabs-dark.svg",
-      "bytes": 38972,
+      "bytes": 38970,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -13085,10 +13117,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Motion",
@@ -13124,7 +13156,7 @@
         }
       ],
       "filename": "tile-motion-day-3-cursor-and-tabs-static-dark.svg",
-      "bytes": 38407,
+      "bytes": 38405,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -13141,10 +13173,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Schema",
@@ -13180,7 +13212,7 @@
         }
       ],
       "filename": "tile-schema-architect-dark.svg",
-      "bytes": 44832,
+      "bytes": 44828,
       "static": false,
       "motion": {
         "durationSeconds": 4.8,
@@ -13203,10 +13235,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Schema",
@@ -13242,7 +13274,7 @@
         }
       ],
       "filename": "tile-schema-architect-static-dark.svg",
-      "bytes": 44276,
+      "bytes": 44272,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -13259,10 +13291,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "swarm",
@@ -13290,7 +13322,7 @@
         }
       ],
       "filename": "tile-swarm-dark.svg",
-      "bytes": 47102,
+      "bytes": 47094,
       "static": false,
       "motion": {
         "durationSeconds": 4.34,
@@ -13314,10 +13346,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "swarm",
@@ -13345,7 +13377,7 @@
         }
       ],
       "filename": "tile-swarm-static-dark.svg",
-      "bytes": 46260,
+      "bytes": 46252,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -13362,10 +13394,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Todo List",
@@ -13401,7 +13433,7 @@
         }
       ],
       "filename": "tile-todolistlaravel-dark.svg",
-      "bytes": 43261,
+      "bytes": 43252,
       "static": false,
       "motion": {
         "durationSeconds": 3.88,
@@ -13424,10 +13456,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Todo List",
@@ -13463,7 +13495,7 @@
         }
       ],
       "filename": "tile-todolistlaravel-static-dark.svg",
-      "bytes": 42697,
+      "bytes": 42688,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -13477,6 +13509,14 @@
       "width": 432,
       "height": 600,
       "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
         {
           "text": "BunBite",
           "role": "name",
@@ -13503,7 +13543,7 @@
         }
       ],
       "filename": "tile-bunbite-dark.svg",
-      "bytes": 45321,
+      "bytes": 45743,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
@@ -13524,6 +13564,14 @@
       "width": 432,
       "height": 600,
       "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
         {
           "text": "BunBite",
           "role": "name",
@@ -13550,7 +13598,7 @@
         }
       ],
       "filename": "tile-bunbite-static-dark.svg",
-      "bytes": 44544,
+      "bytes": 44966,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -13564,6 +13612,14 @@
       "width": 432,
       "height": 600,
       "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
         {
           "text": "StateAssure",
           "role": "name",
@@ -13590,7 +13646,7 @@
         }
       ],
       "filename": "tile-stateassure-dark.svg",
-      "bytes": 37704,
+      "bytes": 38126,
       "static": false,
       "motion": {
         "durationSeconds": 4.225,
@@ -13610,6 +13666,14 @@
       "width": 432,
       "height": 600,
       "text": [
+        {
+          "text": "0",
+          "role": "stars",
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
+        },
         {
           "text": "StateAssure",
           "role": "name",
@@ -13636,7 +13700,7 @@
         }
       ],
       "filename": "tile-stateassure-static-dark.svg",
-      "bytes": 37125,
+      "bytes": 37547,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -13653,10 +13717,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "agentcn",
@@ -13684,7 +13748,7 @@
         }
       ],
       "filename": "tile-agentcn-dark.svg",
-      "bytes": 47253,
+      "bytes": 47247,
       "static": false,
       "motion": {
         "durationSeconds": 3.765,
@@ -13707,10 +13771,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "agentcn",
@@ -13738,7 +13802,7 @@
         }
       ],
       "filename": "tile-agentcn-static-dark.svg",
-      "bytes": 46686,
+      "bytes": 46680,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -13755,10 +13819,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Doc Gen",
@@ -13786,7 +13850,7 @@
         }
       ],
       "filename": "tile-ai-doc-gen-dark.svg",
-      "bytes": 37370,
+      "bytes": 37368,
       "static": false,
       "motion": {
         "durationSeconds": 4.57,
@@ -13809,10 +13873,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Doc Gen",
@@ -13840,7 +13904,7 @@
         }
       ],
       "filename": "tile-ai-doc-gen-static-dark.svg",
-      "bytes": 36814,
+      "bytes": 36812,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -13857,10 +13921,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Engineer",
@@ -13896,7 +13960,7 @@
         }
       ],
       "filename": "tile-ai-engineer-jobs-dark.svg",
-      "bytes": 51519,
+      "bytes": 51512,
       "static": false,
       "motion": {
         "durationSeconds": 4.11,
@@ -13919,10 +13983,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Engineer",
@@ -13958,7 +14022,7 @@
         }
       ],
       "filename": "tile-ai-engineer-jobs-static-dark.svg",
-      "bytes": 50966,
+      "bytes": 50959,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -13975,10 +14039,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Job",
@@ -14014,7 +14078,7 @@
         }
       ],
       "filename": "tile-ai-job-hunter-dark.svg",
-      "bytes": 46763,
+      "bytes": 46759,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -14037,10 +14101,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "AI Job",
@@ -14076,7 +14140,7 @@
         }
       ],
       "filename": "tile-ai-job-hunter-static-dark.svg",
-      "bytes": 46207,
+      "bytes": 46203,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -14093,10 +14157,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "analyzeRepo",
@@ -14124,7 +14188,7 @@
         }
       ],
       "filename": "tile-analyzerepo-dark.svg",
-      "bytes": 41505,
+      "bytes": 41499,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -14147,10 +14211,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "analyzeRepo",
@@ -14178,7 +14242,7 @@
         }
       ],
       "filename": "tile-analyzerepo-static-dark.svg",
-      "bytes": 40943,
+      "bytes": 40937,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -14195,10 +14259,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Awesome",
@@ -14242,7 +14306,7 @@
         }
       ],
       "filename": "tile-awesome-agent-skills-dark.svg",
-      "bytes": 43093,
+      "bytes": 43086,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -14265,10 +14329,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Awesome",
@@ -14312,7 +14376,7 @@
         }
       ],
       "filename": "tile-awesome-agent-skills-static-dark.svg",
-      "bytes": 42526,
+      "bytes": 42519,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -14329,10 +14393,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Awesome",
@@ -14376,7 +14440,7 @@
         }
       ],
       "filename": "tile-awesome-claude-skills-karanb192-dark.svg",
-      "bytes": 44052,
+      "bytes": 44043,
       "static": false,
       "motion": {
         "durationSeconds": 4.8,
@@ -14399,10 +14463,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Awesome",
@@ -14446,7 +14510,7 @@
         }
       ],
       "filename": "tile-awesome-claude-skills-karanb192-static-dark.svg",
-      "bytes": 43502,
+      "bytes": 43493,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -14463,10 +14527,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Career Ops",
@@ -14494,7 +14558,7 @@
         }
       ],
       "filename": "tile-career-ops-dark.svg",
-      "bytes": 43002,
+      "bytes": 43000,
       "static": false,
       "motion": {
         "durationSeconds": 4.34,
@@ -14517,10 +14581,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Career Ops",
@@ -14548,7 +14612,7 @@
         }
       ],
       "filename": "tile-career-ops-static-dark.svg",
-      "bytes": 42426,
+      "bytes": 42424,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -14565,10 +14629,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Flutter",
@@ -14604,7 +14668,7 @@
         }
       ],
       "filename": "tile-flutter-examples-dark.svg",
-      "bytes": 45543,
+      "bytes": 45545,
       "static": false,
       "motion": {
         "durationSeconds": 3.88,
@@ -14627,10 +14691,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Flutter",
@@ -14666,7 +14730,7 @@
         }
       ],
       "filename": "tile-flutter-examples-static-dark.svg",
-      "bytes": 44986,
+      "bytes": 44988,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -14683,10 +14747,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Kickbacks",
@@ -14722,7 +14786,7 @@
         }
       ],
       "filename": "tile-kickbacks.ai-dark.svg",
-      "bytes": 42002,
+      "bytes": 42005,
       "static": false,
       "motion": {
         "durationSeconds": 4.685,
@@ -14745,10 +14809,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Kickbacks",
@@ -14784,7 +14848,7 @@
         }
       ],
       "filename": "tile-kickbacks.ai-static-dark.svg",
-      "bytes": 41449,
+      "bytes": 41452,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -14801,10 +14865,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Latent",
@@ -14832,7 +14896,7 @@
         }
       ],
       "filename": "tile-latent-dark.svg",
-      "bytes": 38135,
+      "bytes": 38134,
       "static": false,
       "motion": {
         "durationSeconds": 4.225,
@@ -14855,10 +14919,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Latent",
@@ -14886,7 +14950,7 @@
         }
       ],
       "filename": "tile-latent-static-dark.svg",
-      "bytes": 37568,
+      "bytes": 37567,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -14903,10 +14967,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "OpenMind",
@@ -14934,7 +14998,7 @@
         }
       ],
       "filename": "tile-openmind-dark.svg",
-      "bytes": 47648,
+      "bytes": 47645,
       "static": false,
       "motion": {
         "durationSeconds": 3.765,
@@ -14957,10 +15021,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "OpenMind",
@@ -14988,7 +15052,7 @@
         }
       ],
       "filename": "tile-openmind-static-dark.svg",
-      "bytes": 47097,
+      "bytes": 47094,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -15005,10 +15069,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "OpenUI",
@@ -15036,7 +15100,7 @@
         }
       ],
       "filename": "tile-openui-dark.svg",
-      "bytes": 38464,
+      "bytes": 38462,
       "static": false,
       "motion": {
         "durationSeconds": 4.57,
@@ -15059,10 +15123,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "OpenUI",
@@ -15090,7 +15154,7 @@
         }
       ],
       "filename": "tile-openui-static-dark.svg",
-      "bytes": 37898,
+      "bytes": 37896,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -15107,10 +15171,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "REA",
@@ -15138,7 +15202,7 @@
         }
       ],
       "filename": "tile-rea-dark.svg",
-      "bytes": 38815,
+      "bytes": 38814,
       "static": false,
       "motion": {
         "durationSeconds": 4.11,
@@ -15161,10 +15225,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "REA",
@@ -15192,7 +15256,7 @@
         }
       ],
       "filename": "tile-rea-static-dark.svg",
-      "bytes": 38255,
+      "bytes": 38254,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -15209,10 +15273,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Python",
@@ -15248,7 +15312,7 @@
         }
       ],
       "filename": "tile-simple-turtle-tutorial-for-python-dark.svg",
-      "bytes": 44947,
+      "bytes": 44946,
       "static": false,
       "motion": {
         "durationSeconds": 3.65,
@@ -15272,10 +15336,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Python",
@@ -15311,7 +15375,7 @@
         }
       ],
       "filename": "tile-simple-turtle-tutorial-for-python-static-dark.svg",
-      "bytes": 44168,
+      "bytes": 44167,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -15328,10 +15392,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Skillss",
@@ -15359,7 +15423,7 @@
         }
       ],
       "filename": "tile-skillss-dark.svg",
-      "bytes": 36808,
+      "bytes": 36802,
       "static": false,
       "motion": {
         "durationSeconds": 4.455,
@@ -15382,10 +15446,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "Skillss",
@@ -15413,7 +15477,7 @@
         }
       ],
       "filename": "tile-skillss-static-dark.svg",
-      "bytes": 36223,
+      "bytes": 36217,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -15430,10 +15494,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "T3MP3ST",
@@ -15461,7 +15525,7 @@
         }
       ],
       "filename": "tile-t3mp3st-dark.svg",
-      "bytes": 30691,
+      "bytes": 30688,
       "static": false,
       "motion": {
         "durationSeconds": 3.995,
@@ -15485,10 +15549,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "T3MP3ST",
@@ -15516,7 +15580,7 @@
         }
       ],
       "filename": "tile-t3mp3st-static-dark.svg",
-      "bytes": 29895,
+      "bytes": 29892,
       "static": true,
       "motion": {
         "groupCount": 0
@@ -15533,10 +15597,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "UI SFX",
@@ -15588,10 +15652,10 @@
         {
           "text": "1",
           "role": "stars",
-          "sourceSize": 40,
-          "displaySize": 11.48,
-          "advanceWidth": 23.98,
-          "baseline": 48
+          "sourceSize": 44,
+          "displaySize": 12.63,
+          "advanceWidth": 26.38,
+          "baseline": 49
         },
         {
           "text": "UI SFX",
