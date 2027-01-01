@@ -5,29 +5,16 @@ import { fileURLToPath } from 'node:url';
 // Original, dependency-free SVG artwork. No external resources or brand logos.
 const out = dirname(fileURLToPath(import.meta.url));
 const sans = "'Segoe UI', Arial, sans-serif";
-const serif = "Georgia, 'Times New Roman', serif";
 const esc = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const themes = {
-  light: { bg:'#f6f3ed', quote:'#faf7f0', paper:'#fffefb', ink:'#23352e', muted:'#58675f', accent:'#377c67', rule:'#dcdfd5', soft:'#dce7dd', line:'#adc0b2' },
-  dark: { bg:'#1c2420', quote:'#222923', paper:'#28342c', ink:'#f3f2e9', muted:'#b6c6bc', accent:'#8fc7ae', rule:'#435249', soft:'#304a3b', line:'#627e6d' },
+  light: { bg:'#f6f3ed', paper:'#fffefb', ink:'#23352e', muted:'#58675f', accent:'#377c67', rule:'#dcdfd5', soft:'#dce7dd', line:'#adc0b2' },
+  dark: { bg:'#1c2420', paper:'#28342c', ink:'#f3f2e9', muted:'#b6c6bc', accent:'#8fc7ae', rule:'#435249', soft:'#304a3b', line:'#627e6d' },
 };
 const text=(x,y,s,size,c,extra='')=>`<text x="${x}" y="${y}" fill="${c}" font-family="${sans}" font-size="${size}" ${extra}>${esc(s)}</text>`;
 const path=(d,c,w=3,extra='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;
 const rect=(x,y,w,h,c,stroke,r=5)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}" stroke="${stroke}" stroke-width="3"/>`;
 const circle=(x,y,r,c,stroke,w=3)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" stroke="${stroke}" stroke-width="${w}"/>`;
 const svg=(w,h,title,desc,body)=>`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="title desc"><title id="title">${esc(title)}</title><desc id="desc">${esc(desc)}</desc>${body}</svg>\n`;
-
-const references = [
-  { id:'berlitz', institution:'BERLITZ', name:'Heike Ehle', affiliation:'Berlitz Deutschland GmbH', date:'März 2024',
-    desktop:{ size:38, start:130, step:49, lines:['„Herr Adi unterrichtet seine','SchülerInnen mit außerordentlichem','Erfolg.“'] },
-    mobile:{ height:372, start:108, step:38, rule:224, lines:['„Herr Adi unterrichtet seine','SchülerInnen mit','außerordentlichem Erfolg.“'] } },
-  { id:'startsteps', institution:'STARTSTEPS', name:'Dominik Baedorf', affiliation:'StartSteps', date:'28. November 2023',
-    desktop:{ size:34, start:109, step:42, lines:['„Seine Unterrichtsorganisation','und Classroom Management sind','strukturiert und stets auf den','bestmöglichen Lernerfolg unserer','Teilnehmenden ausgerichtet.“'] },
-    mobile:{ height:460, size:28, start:100, step:35, rule:312, lines:['„Seine Unterrichtsorganisation','und Classroom Management','sind strukturiert und stets','auf den bestmöglichen','Lernerfolg unserer','Teilnehmenden ausgerichtet.“'] } },
-  { id:'mindrefined', institution:'MINDREFINED', name:'David Oesinghaus', affiliation:'MindRefined', date:'2. Februar 2024',
-    desktop:{ size:37, start:130, step:49, lines:['„Sein Unterrichtsstil war klar','strukturiert, interaktiv und an die','Bedürfnisse der Lernenden angepasst.“'] },
-    mobile:{ height:410, start:108, step:38, rule:262, lines:['„Sein Unterrichtsstil war','klar strukturiert, interaktiv','und an die Bedürfnisse der','Lernenden angepasst.“'] } },
-];
 
 const tiles=[
   {id:'plandeck',name:'Plandeck',purpose:'Visual dependency-aware planning for agent work.',draw:c=>
@@ -52,29 +39,8 @@ const tiles=[
     path('M113 36V95H127M113 55H129M113 75H143',c.line,3)+rect(128,30,78,13,c.soft,c.accent,3)+rect(130,50,61,13,c.paper,c.line,3)+rect(145,70,47,13,c.paper,c.line,3)+path('M209 74V108M201 100L209 108L217 100',c.accent,3.5)},
 ];
 
-const manifest={references:[],tiles:[],tileDisplay:{width:104,height:75.4,nameSize:13},mobileReferenceDisplay:{width:223,bodySizeMinimum:28*223/440,bodySizeMaximum:30*223/440,authorSize:30*223/440,metadataSize:24*223/440}};
+const manifest={tiles:[],tileDisplay:{width:104,height:75.4,nameSize:13}};
 for(const [theme,c]of Object.entries(themes)){
-  for(const q of references){
-    const quote=q.desktop.lines.join(' ');
-    if(q.mobile.lines.join(' ')!==quote)throw new Error(`Quote line-wrap mismatch: ${q.id}`);
-    const source=`${q.name}, ${q.affiliation}, ${q.date}`;
-    const desktop=svg(820,430,source,`Exact German excerpt from a historical institutional reference letter: ${quote}`,
-      `<rect x=".75" y=".75" width="818.5" height="428.5" rx="5" fill="${c.quote}" stroke="${c.rule}" stroke-width="1.5"/><rect x=".75" y=".75" width="5" height="428.5" fill="${c.accent}"/>`+
-      text(43,49,q.institution,22,c.muted,'font-weight="600" letter-spacing="2.5"')+
-      `<g class="quotation" fill="${c.ink}" font-family="${serif}" font-size="${q.desktop.size}">${q.desktop.lines.map((s,i)=>`<text x="43" y="${q.desktop.start+i*q.desktop.step}">${esc(s)}</text>`).join('')}</g>`+
-      path('M44 320H774',c.rule,1)+text(43,361,q.name,29,c.ink,'font-weight="600"')+text(43,397,`${q.affiliation} · ${q.date}`,23,c.muted));
-    const m=q.mobile;
-    const mobile=svg(440,m.height,source,`Exact German excerpt from a historical institutional reference letter: ${quote}`,
-      `<rect x=".75" y=".75" width="438.5" height="${m.height-1.5}" rx="4" fill="${c.quote}" stroke="${c.rule}" stroke-width="1.5"/><rect x=".75" y=".75" width="4" height="${m.height-1.5}" fill="${c.accent}"/>`+
-      text(28,46,q.institution,26,c.muted,'font-weight="600" letter-spacing="1.2"')+
-      `<g class="quotation" fill="${c.ink}" font-family="${serif}" font-size="${m.size??30}">${m.lines.map((s,i)=>`<text x="28" y="${m.start+i*m.step}">${esc(s)}</text>`).join('')}</g>`+
-      path(`M28 ${m.rule}H411`,c.rule,1)+text(28,m.rule+40,q.name,30,c.ink,'font-weight="600"')+text(28,m.rule+82,q.affiliation,24,c.muted)+text(28,m.rule+116,q.date,24,c.muted));
-    for(const [suffix,data,width,height]of [['',desktop,820,430],['-mobile',mobile,440,m.height]]){
-      const filename=`reference-${q.id}${suffix}-${theme}.svg`;
-      writeFileSync(join(out,filename),data);
-      manifest.references.push({filename,width,height});
-    }
-  }
   for(const p of tiles){
     const filename=`tile-${p.id}-${theme}.svg`;
     const label=p.id==='langsmith-fetch'

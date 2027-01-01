@@ -5,11 +5,10 @@ import { fileURLToPath } from 'node:url';
 // Original, dependency-free SVG illustrations. All artwork is schematic.
 const out = dirname(fileURLToPath(import.meta.url));
 const sans = "'Segoe UI', Arial, sans-serif";
-const serif = "Georgia, 'Times New Roman', serif";
 const mono = "Consolas, 'Liberation Mono', monospace";
 const themes = {
-  light: { bg:'#f6f3ed', paper:'#fffefb', ink:'#23352e', muted:'#58675f', accent:'#377c67', rule:'#dcdfd5', soft:'#dce7dd', line:'#adc0b2', fold:'#e7ede4', red:'#b76350', gold:'#a7834d', shadow:'#172b20', quote:'#faf7f0' },
-  dark: { bg:'#1c2420', paper:'#28342c', ink:'#f3f2e9', muted:'#b6c6bc', accent:'#8fc7ae', rule:'#435249', soft:'#304a3b', line:'#627e6d', fold:'#395341', red:'#d68b73', gold:'#d1b078', shadow:'#000000', quote:'#222923' },
+  light: { bg:'#f6f3ed', paper:'#fffefb', ink:'#23352e', muted:'#58675f', accent:'#377c67', rule:'#dcdfd5', soft:'#dce7dd', line:'#adc0b2', fold:'#e7ede4', red:'#b76350', gold:'#a7834d', shadow:'#172b20' },
+  dark: { bg:'#1c2420', paper:'#28342c', ink:'#f3f2e9', muted:'#b6c6bc', accent:'#8fc7ae', rule:'#435249', soft:'#304a3b', line:'#627e6d', fold:'#395341', red:'#d68b73', gold:'#d1b078', shadow:'#000000' },
 };
 const esc = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const text = (x,y,s,size=24,color='currentColor',extra='') => `<text x="${x}" y="${y}" fill="${color}" font-family="${sans}" font-size="${size}" ${extra}>${esc(s)}</text>`;
@@ -124,20 +123,11 @@ const projects=[
   {id:'md-audio',name:'md-audio',purpose:'Read Markdown aloud with local voices and save WAV audio.',type:'Browser reader · Windows app · Rust CLI',draw:mdAudio},
 ];
 
-const quotes=[
-  {id:'berlitz',institution:'BERLITZ',name:'Heike Ehle',date:'Berlitz Deutschland GmbH · März 2024',size:38,start:130,step:49,lines:['„Herr Adi unterrichtet seine','SchülerInnen mit außerordentlichem','Erfolg.“']},
-  {id:'startsteps',institution:'STARTSTEPS',name:'Dominik Baedorf',date:'StartSteps · 28. November 2023',size:34,start:109,step:42,lines:['„Seine Unterrichtsorganisation','und Classroom Management sind','strukturiert und stets auf den','bestmöglichen Lernerfolg unserer','Teilnehmenden ausgerichtet.“']},
-  {id:'mindrefined',institution:'MINDREFINED',name:'David Oesinghaus',date:'MindRefined · 2. Februar 2024',size:37,start:130,step:49,lines:['„Sein Unterrichtsstil war klar','strukturiert, interaktiv und an die','Bedürfnisse der Lernenden angepasst.“']},
-];
 const files=[];
 function save(name,svg){writeFileSync(join(out,name),svg);files.push(name)}
 for(const [theme,c]of Object.entries(themes)){
   for(const p of projects){
     save(`card-${p.id}-${theme}.svg`,`<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" role="img" aria-labelledby="title desc"><title id="title">${esc(p.name)} — ${esc(p.purpose)}</title><desc id="desc">${esc(p.type)}. Original schematic project illustration; no live results or measured outcomes are depicted. Purpose and technical details are provided as native Markdown beside this image.</desc><rect x=".75" y=".75" width="818.5" height="328.5" rx="18" fill="${c.bg}" stroke="${c.rule}" stroke-width="1.5"/>${text(43,69,p.name,56,c.ink,'font-weight="600" letter-spacing="-.8"')}<g transform="translate(0 -27)">${p.draw(c,theme)}</g></svg>\n`);
-  }
-  for(const q of quotes){
-    const quote=q.lines.join(' ');
-    save(`quote-${q.id}-${theme}.svg`,`<svg xmlns="http://www.w3.org/2000/svg" width="820" height="430" viewBox="0 0 820 430" role="img" aria-labelledby="title desc"><title id="title">${esc(q.name)} · ${esc(q.date)}</title><desc id="desc">Exact German excerpt from a historical institutional reference letter: ${esc(quote)}</desc><rect x=".75" y=".75" width="818.5" height="428.5" rx="5" fill="${c.quote}" stroke="${c.rule}" stroke-width="1.5"/><rect x=".75" y=".75" width="5" height="428.5" fill="${c.accent}"/>${text(43,49,q.institution,22,c.muted,'font-weight="600" letter-spacing="2.5"')}<g fill="${c.ink}" font-family="${serif}" font-size="${q.size}">${q.lines.map((s,i)=>`<text x="43" y="${q.start+i*q.step}">${esc(s)}</text>`).join('')}</g>${line('M44 320H774',c.rule,1)}${text(43,361,q.name,29,c.ink,'font-weight="600"')}${text(43,397,q.date,23,c.muted)}</svg>\n`);
   }
 }
 mkdirSync(join(out,'validation'),{recursive:true});
@@ -148,4 +138,4 @@ for(const [theme,c]of Object.entries(themes)){
     writeFileSync(join(out,'validation',`${theme}-${width}.html`),html);
   }
 }
-writeFileSync(join(out,'manifest.json'),JSON.stringify({width:820,projectHeight:330,quoteHeight:430,projectTitleSize:56,minimumReviewedDisplayWidth:223,files,quoteSource:'../teaching-leadership-evidence.md'},null,2)+'\n');
+writeFileSync(join(out,'manifest.json'),JSON.stringify({width:820,projectHeight:330,projectTitleSize:56,minimumReviewedDisplayWidth:223,files},null,2)+'\n');

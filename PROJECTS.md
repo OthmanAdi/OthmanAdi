@@ -146,4 +146,4 @@ describe product scope, not my individual contributions.
 ## Continue exploring
 
 - **[Return to the profile](./Readme.md)** for the recruiter-facing overview
-- **[Inspect the evidence record](./PROOF.md)** for recognition, merged contributions, downstream credit, launch coverage, and teaching references
+- **[Inspect the evidence record](./PROOF.md)** for recognition, merged contributions, downstream credit, launch coverage, and the AI Developer curriculum
