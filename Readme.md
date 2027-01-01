@@ -2,11 +2,11 @@
 
 <samp>SENIOR APPLIED AI ENGINEER · BERLIN</samp>
 
-I design and build the AI agent layer in [migRaven.MAX](https://max.migraven.com/) and led engineering on [aikux.Brain](https://www.aikux.com/produkte/aikux-brain/). I created and maintain [Planning with Files](https://github.com/OthmanAdi/planning-with-files) so a coding agent can resume work after you close the chat. The project has **28,000+ GitHub stars**.
+I led engineering on [aikux.Brain](https://www.aikux.com/produkte/aikux-brain/) and now design and build the Rust agent layer in [migRaven.MAX](https://max.migraven.com/). I created [Planning with Files](https://github.com/OthmanAdi/planning-with-files) so a coding agent can resume work after you close the chat. It has **28,900+ GitHub stars**.
+
+I’m interested in **Staff or Principal Applied AI Engineer**, **AI Systems Architect**, **AI Solutions Architect** and **hands-on AI Engineering Lead** roles. [Tell me what your team needs to ship](mailto:adiatwork@outlook.com).
 
 You told the agent not to book the room. **Did it stay free?** In my paid three-hour online workshop for engineering teams and coding schools, pairs check the booking records and write a test another pair can reproduce. [Ask about a workshop](mailto:adiatwork@outlook.com?subject=Team%20workshop) with your group size and one decision your agent has to get right.
-
-I’m open to senior, founding and lead engineering roles. [Email me about a role](mailto:adiatwork@outlook.com).
 
 [Repositories](#user-content-open-repositories) · [Project sketches](#user-content-more-repositories) · [Professional work](#user-content-professional-work) · [Teaching and programmes](#user-content-teaching-and-programmes) · [Talks and podcasts](#user-content-talks-and-podcasts) · [Public evidence](#user-content-public-evidence)
 
